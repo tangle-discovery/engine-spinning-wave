@@ -1,0 +1,2164 @@
+[
+ {
+  "name": "Combustion temperature (table-type value)",
+  "value": 3400.0,
+  "units": "K",
+  "formula": "rounded typical value, not derived",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "The printed table could not be opened. The equilibrium estimate made here gives 3412 K. A detonation has much hotter spots for microseconds."
+ },
+ {
+  "name": "Molar mass of the hot gas (table-type value)",
+  "value": 20.0,
+  "units": "g/mol",
+  "formula": "rounded typical value, not derived",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "Equilibrium estimate made here: 20.34 g/mol."
+ },
+ {
+  "name": "Ratio of specific heats for the expansion (table-type value)",
+  "value": 1.15,
+  "units": "-",
+  "formula": "rounded typical value, not derived",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "Equilibrium estimate made here, chamber to throat: 1.136. The layout uses 1.2 for the plug outline only."
+ },
+ {
+  "name": "Combustion temperature, second route",
+  "value": 3412.2,
+  "units": "K",
+  "formula": "enthalpy of products = enthalpy of liquid methane and oxygen, products in equilibrium (8 gases)",
+  "source": "Element balance and equilibrium constants as in S. Gordon and B. J. McBride, NASA RP-1311, 1994 (source not opened; search did not return it); gas data in the 7-coefficient NASA form, typed from memory and checked here against CoolProp up to 1900 K",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "Own small solver, not NASA's program. Valid data range ends at 3500 K."
+ },
+ {
+  "name": "Nozzle area ratio",
+  "value": 7.6409,
+  "units": "-",
+  "formula": "pi R_lip^2 / throat area",
+  "source": "src/layout.py",
+  "inputs": {
+   "R_LIP": 98.0,
+   "G_T": 6.5
+  },
+  "status": "calculated, not tested",
+  "caveat": "Whole lip disc counted as exit area."
+ },
+ {
+  "name": "Throat area",
+  "value": 3948.8,
+  "units": "mm2",
+  "formula": "pi G (R_lip + R_plug)",
+  "source": "src/layout.py",
+  "inputs": {
+   "gap_mm": 6.5,
+   "R_LIP": 98.0,
+   "R_plug": 95.36502024184415
+  },
+  "status": "calculated, not tested",
+  "caveat": "Measured again from the drawn wall lines: 3949 mm2. A gap error of 0.1 mm changes throat area and flow by 1.5 %."
+ },
+ {
+  "name": "Characteristic velocity",
+  "value": 1768.5,
+  "units": "m/s",
+  "formula": "c* = eff sqrt(g R T) / (g (2/(g+1))^((g+1)/(2(g-1))))",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "As if combustion were steady at constant pressure. Efficiencies are assumed, not known. Published methane/oxygen detonation tests reached well below ideal rocket performance (68 to 85 % at sea level in one paper). Ideal value by the second route: 1857 m/s against 1862 m/s here."
+ },
+ {
+  "name": "Thrust coefficient in vacuum",
+  "value": 1.6817,
+  "units": "-",
+  "formula": "eff [sqrt(2g^2/(g-1) (2/(g+1))^((g+1)/(g-1)) (1-(pe/pc)^((g-1)/g))) + eps pe/pc]",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "As if combustion were steady at constant pressure. Efficiencies are assumed, not known. Published methane/oxygen detonation tests reached well below ideal rocket performance (68 to 85 % at sea level in one paper). Ideal by the second route: 1.733 against 1.734 here. The cut plug tip is covered only by the assumed nozzle efficiency."
+ },
+ {
+  "name": "Gas pressure at the nozzle exit",
+  "value": 0.814,
+  "units": "bar",
+  "formula": "pe/pc = (1+(g-1)/2 M^2)^(-g/(g-1))",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "Exit Mach number 2.97. Below sea-level air pressure, so slightly over-expanded at sea level."
+ },
+ {
+  "name": "Total propellant flow",
+  "value": 8.9312,
+  "units": "kg/s",
+  "formula": "pc At / c*",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "As if combustion were steady at constant pressure. Efficiencies are assumed, not known. Published methane/oxygen detonation tests reached well below ideal rocket performance (68 to 85 % at sea level in one paper)."
+ },
+ {
+  "name": "Methane flow",
+  "value": 2.2328,
+  "units": "kg/s",
+  "formula": "total / (1 + ratio)",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "As if combustion were steady at constant pressure. Efficiencies are assumed, not known. Published methane/oxygen detonation tests reached well below ideal rocket performance (68 to 85 % at sea level in one paper)."
+ },
+ {
+  "name": "Oxygen flow",
+  "value": 6.6984,
+  "units": "kg/s",
+  "formula": "total x ratio / (1 + ratio)",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "As if combustion were steady at constant pressure. Efficiencies are assumed, not known. Published methane/oxygen detonation tests reached well below ideal rocket performance (68 to 85 % at sea level in one paper)."
+ },
+ {
+  "name": "Thrust in vacuum",
+  "value": 26.563,
+  "units": "kN",
+  "formula": "Cf pc At",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "As if combustion were steady at constant pressure. Efficiencies are assumed, not known. Published methane/oxygen detonation tests reached well below ideal rocket performance (68 to 85 % at sea level in one paper). Design target 25 kN: met by 6 %."
+ },
+ {
+  "name": "Thrust in vacuum, second route",
+  "value": 26.563,
+  "units": "kN",
+  "formula": "eff (mass flow x exit speed + exit pressure x exit area)",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "Same gas values, different equation: checks the arithmetic, not the physics."
+ },
+ {
+  "name": "Thrust at sea level",
+  "value": 23.506,
+  "units": "kN",
+  "formula": "vacuum thrust - air pressure x exit area",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "Ordinary bell-nozzle correction. A plug nozzle may lose less, but no credit is taken."
+ },
+ {
+  "name": "Specific impulse in vacuum",
+  "value": 303.28,
+  "units": "s",
+  "formula": "thrust / (flow x g0)",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "As if combustion were steady at constant pressure. Efficiencies are assumed, not known. Published methane/oxygen detonation tests reached well below ideal rocket performance (68 to 85 % at sea level in one paper)."
+ },
+ {
+  "name": "Specific impulse at sea level",
+  "value": 268.38,
+  "units": "s",
+  "formula": "thrust / (flow x g0)",
+  "source": "G. P. Sutton and O. Biblarz, Rocket Propulsion Elements, 7th ed., 2001 (book exists, search result seen; source not opened, equation written from memory)",
+  "inputs": {
+   "chamber_pressure_bar": 40.0,
+   "oxygen_to_methane": 3.0,
+   "area_ratio": 7.640851089310081,
+   "throat_mm2": 3948.7559032904405,
+   "Tc_K": 3400.0,
+   "molar_mass_g": 20.0,
+   "gamma": 1.15,
+   "combustion_efficiency": 0.95,
+   "nozzle_efficiency": 0.97
+  },
+  "status": "calculated, not tested",
+  "caveat": "As if combustion were steady at constant pressure. Efficiencies are assumed, not known. Published methane/oxygen detonation tests reached well below ideal rocket performance (68 to 85 % at sea level in one paper)."
+ },
+ {
+  "name": "What detonation might change",
+  "value": "NOT CLAIMED",
+  "units": "-",
+  "formula": "none",
+  "source": "J. W. Bennewitz et al., Experimental validation of rotating detonation for rocket propulsion, Scientific Reports 13, 14204, 2023 (source not opened; search excerpt: waves at 65 to 75 % of the ideal speed, possible thrust gain quoted as up to about 10 %); R. D. Smith and S. B. Stanley, Experimental Investigation of Rotating Detonation Rocket Engines for Space Propulsion, Journal of Propulsion and Power, doi 10.2514/1.B37959 (source not opened; search excerpt of the abstract: 60 to 72 % of ideal wave speed, 5 to 8 waves, 68 to 85 % of ideal sea-level rocket performance)",
+  "inputs": {},
+  "status": "calculated, not tested",
+  "caveat": "In theory a detonation raises pressure as it burns, so the same injection pressure might give more thrust; one paper quotes a possible gain of up to about 10 %. No gain is claimed for this concept and none is in any number here."
+ },
+ {
+  "name": "Ring area divided by throat area",
+  "value": 2.8928,
+  "units": "-",
+  "formula": "pi(Ro^2-Ri^2)/At",
+  "source": "src/layout.py",
+  "inputs": {
+   "RO": 110.0,
+   "RI": 92.0
+  },
+  "status": "calculated, not tested",
+  "caveat": "Geometry only."
+ },
+ {
+  "name": "Ideal detonation wave speed, textbook relation",
+  "value": 2602.4,
+  "units": "m/s",
+  "formula": "D = [sqrt(1+H)+sqrt(H)] sqrt(g R T1), H=(g^2-1)q/(2 g R T1), q = cp (Tc - T1)",
+  "source": "Ideal-gas Chapman-Jouguet relation as in J. H. S. Lee, The Detonation Phenomenon, 2008 (source not opened, equation written from memory)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "gamma": 1.17,
+   "q_MJ_per_kg": 8.875297575885922
+  },
+  "status": "calculated, not tested",
+  "caveat": "One fixed gamma for burnt and unburnt gas is crude; the second route is the better value. Assumes well-mixed gases at 298 K. Here the oxygen arrives as a cold liquid and the methane as warm gas, so mixing and evaporation are real unknowns."
+ },
+ {
+  "name": "Ideal detonation wave speed, second route",
+  "value": 2634.2,
+  "units": "m/s",
+  "formula": "slowest wave satisfying mass, momentum and energy with products in equilibrium",
+  "source": "Element balance and equilibrium constants as in S. Gordon and B. J. McBride, NASA RP-1311, 1994 (source not opened; search did not return it); gas data in the 7-coefficient NASA form, typed from memory and checked here against CoolProp up to 1900 K",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "fresh_gas_bar": 10
+  },
+  "status": "calculated, not tested",
+  "caveat": "Used for the frequencies below. The same solver gives 2391 m/s for the exact-burn mixture at 1 atmosphere; a published thermodynamic study gives about 2383 m/s (search excerpt, not opened). Assumes well-mixed gases at 298 K. Here the oxygen arrives as a cold liquid and the methane as warm gas, so mixing and evaporation are real unknowns."
+ },
+ {
+  "name": "Wave passing frequency, 1 wave",
+  "value": 4.1509,
+  "units": "kHz",
+  "formula": "waves x wave speed / (pi x mean diameter)",
+  "source": "Geometry; speed from the item above; measured fraction from R. D. Smith and S. B. Stanley, Experimental Investigation of Rotating Detonation Rocket Engines for Space Propulsion, Journal of Propulsion and Power, doi 10.2514/1.B37959 (source not opened; search excerpt of the abstract: 60 to 72 % of ideal wave speed, 5 to 8 waves, 68 to 85 % of ideal sea-level rocket performance)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "waves": 1
+  },
+  "status": "calculated, not tested",
+  "caveat": "Upper limit at the ideal speed. At the 60 to 75 % of ideal speed reported in tests: 2.5 to 3.1 kHz. The number of waves cannot be chosen or predicted here."
+ },
+ {
+  "name": "Wave passing frequency, 2 waves",
+  "value": 8.3018,
+  "units": "kHz",
+  "formula": "waves x wave speed / (pi x mean diameter)",
+  "source": "Geometry; speed from the item above; measured fraction from R. D. Smith and S. B. Stanley, Experimental Investigation of Rotating Detonation Rocket Engines for Space Propulsion, Journal of Propulsion and Power, doi 10.2514/1.B37959 (source not opened; search excerpt of the abstract: 60 to 72 % of ideal wave speed, 5 to 8 waves, 68 to 85 % of ideal sea-level rocket performance)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "waves": 2
+  },
+  "status": "calculated, not tested",
+  "caveat": "Upper limit at the ideal speed. At the 60 to 75 % of ideal speed reported in tests: 5.0 to 6.2 kHz. The number of waves cannot be chosen or predicted here."
+ },
+ {
+  "name": "Wave passing frequency, 3 waves",
+  "value": 12.453,
+  "units": "kHz",
+  "formula": "waves x wave speed / (pi x mean diameter)",
+  "source": "Geometry; speed from the item above; measured fraction from R. D. Smith and S. B. Stanley, Experimental Investigation of Rotating Detonation Rocket Engines for Space Propulsion, Journal of Propulsion and Power, doi 10.2514/1.B37959 (source not opened; search excerpt of the abstract: 60 to 72 % of ideal wave speed, 5 to 8 waves, 68 to 85 % of ideal sea-level rocket performance)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "waves": 3
+  },
+  "status": "calculated, not tested",
+  "caveat": "Upper limit at the ideal speed. At the 60 to 75 % of ideal speed reported in tests: 7.5 to 9.3 kHz. The number of waves cannot be chosen or predicted here."
+ },
+ {
+  "name": "Wave passing frequency, 4 waves",
+  "value": 16.604,
+  "units": "kHz",
+  "formula": "waves x wave speed / (pi x mean diameter)",
+  "source": "Geometry; speed from the item above; measured fraction from R. D. Smith and S. B. Stanley, Experimental Investigation of Rotating Detonation Rocket Engines for Space Propulsion, Journal of Propulsion and Power, doi 10.2514/1.B37959 (source not opened; search excerpt of the abstract: 60 to 72 % of ideal wave speed, 5 to 8 waves, 68 to 85 % of ideal sea-level rocket performance)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "waves": 4
+  },
+  "status": "calculated, not tested",
+  "caveat": "Upper limit at the ideal speed. At the 60 to 75 % of ideal speed reported in tests: 10.0 to 12.5 kHz. The number of waves cannot be chosen or predicted here."
+ },
+ {
+  "name": "Wave passing frequency, 5 waves",
+  "value": 20.754,
+  "units": "kHz",
+  "formula": "waves x wave speed / (pi x mean diameter)",
+  "source": "Geometry; speed from the item above; measured fraction from R. D. Smith and S. B. Stanley, Experimental Investigation of Rotating Detonation Rocket Engines for Space Propulsion, Journal of Propulsion and Power, doi 10.2514/1.B37959 (source not opened; search excerpt of the abstract: 60 to 72 % of ideal wave speed, 5 to 8 waves, 68 to 85 % of ideal sea-level rocket performance)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "waves": 5
+  },
+  "status": "calculated, not tested",
+  "caveat": "Upper limit at the ideal speed. At the 60 to 75 % of ideal speed reported in tests: 12.5 to 15.6 kHz. The number of waves cannot be chosen or predicted here."
+ },
+ {
+  "name": "Wave passing frequency, 6 waves",
+  "value": 24.905,
+  "units": "kHz",
+  "formula": "waves x wave speed / (pi x mean diameter)",
+  "source": "Geometry; speed from the item above; measured fraction from R. D. Smith and S. B. Stanley, Experimental Investigation of Rotating Detonation Rocket Engines for Space Propulsion, Journal of Propulsion and Power, doi 10.2514/1.B37959 (source not opened; search excerpt of the abstract: 60 to 72 % of ideal wave speed, 5 to 8 waves, 68 to 85 % of ideal sea-level rocket performance)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "waves": 6
+  },
+  "status": "calculated, not tested",
+  "caveat": "Upper limit at the ideal speed. At the 60 to 75 % of ideal speed reported in tests: 14.9 to 18.7 kHz. The number of waves cannot be chosen or predicted here."
+ },
+ {
+  "name": "Wave passing frequency, 7 waves",
+  "value": 29.056,
+  "units": "kHz",
+  "formula": "waves x wave speed / (pi x mean diameter)",
+  "source": "Geometry; speed from the item above; measured fraction from R. D. Smith and S. B. Stanley, Experimental Investigation of Rotating Detonation Rocket Engines for Space Propulsion, Journal of Propulsion and Power, doi 10.2514/1.B37959 (source not opened; search excerpt of the abstract: 60 to 72 % of ideal wave speed, 5 to 8 waves, 68 to 85 % of ideal sea-level rocket performance)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "waves": 7
+  },
+  "status": "calculated, not tested",
+  "caveat": "Upper limit at the ideal speed. At the 60 to 75 % of ideal speed reported in tests: 17.4 to 21.8 kHz. The number of waves cannot be chosen or predicted here."
+ },
+ {
+  "name": "Wave passing frequency, 8 waves",
+  "value": 33.207,
+  "units": "kHz",
+  "formula": "waves x wave speed / (pi x mean diameter)",
+  "source": "Geometry; speed from the item above; measured fraction from R. D. Smith and S. B. Stanley, Experimental Investigation of Rotating Detonation Rocket Engines for Space Propulsion, Journal of Propulsion and Power, doi 10.2514/1.B37959 (source not opened; search excerpt of the abstract: 60 to 72 % of ideal wave speed, 5 to 8 waves, 68 to 85 % of ideal sea-level rocket performance)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "waves": 8
+  },
+  "status": "calculated, not tested",
+  "caveat": "Upper limit at the ideal speed. At the 60 to 75 % of ideal speed reported in tests: 19.9 to 24.9 kHz. The number of waves cannot be chosen or predicted here."
+ },
+ {
+  "name": "Detonation cell size for methane and oxygen",
+  "value": "not known at these conditions",
+  "units": "mm",
+  "formula": "3.5 (p / 1 atm)^-0.81 through two published points",
+  "source": "S. A. Schumaker, A. M. Knisely, J. L. Hoke, K. D. Rein, Methane-oxygen detonation characteristics at elevated pre-detonation pressures, Proceedings of the Combustion Institute 38, 2021 (source not opened; search excerpt gives about 3.5 mm at 1 atmosphere, 0.9 mm at 540 kPa, tests from 101 to 1013 kPa)",
+  "inputs": {
+   "points": "3.5 mm at 101 kPa; 0.9 mm at 540 kPa"
+  },
+  "status": "calculated, not tested",
+  "caveat": "Extrapolation, for exact-burn gas mixtures only: 0.96 mm at 5 bar, 0.55 mm at 10 bar, 0.31 mm at 20 bar, 0.18 mm at 40 bar. The 20 and 40 bar values lie beyond any test. No value was found for this mixture ratio with liquid oxygen."
+ },
+ {
+  "name": "Fresh gas pressure ahead of the wave",
+  "value": "not known",
+  "units": "bar",
+  "formula": "none",
+  "source": "F. A. Bykovskii, S. A. Zhdan, E. F. Vedernikov, Continuous Spin Detonations, Journal of Propulsion and Power 22(6), 1204-1216, 2006 (existence confirmed; source not opened; the (12 +/- 5) and 0.2 factors were seen only as quoted by later theses, the factor 7 for wave spacing is from memory)",
+  "inputs": {},
+  "status": "calculated, not tested",
+  "caveat": "It is lower than the 40 bar mean and must be assumed; 5 to 40 bar is scanned below."
+ },
+ {
+  "name": "Fill height available with one wave",
+  "value": [
+   54.2,
+   26.8,
+   13.3,
+   6.6
+  ],
+  "units": "mm at 5, 10, 20, 40 bar fresh gas",
+  "formula": "flow / (density x gap x wave speed); divide by the number of waves",
+  "source": "Mass balance; approach of F. A. Bykovskii, S. A. Zhdan, E. F. Vedernikov, Continuous Spin Detonations, Journal of Propulsion and Power 22(6), 1204-1216, 2006 (existence confirmed; source not opened; the (12 +/- 5) and 0.2 factors were seen only as quoted by later theses, the factor 7 for wave spacing is from memory)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "flow": 8.931204782567482,
+   "wave_speed": 1791.233681306707
+  },
+  "status": "calculated, not tested",
+  "caveat": "Wave speed taken as 68 % of ideal. Assumes well-mixed gases at 298 K. Here the oxygen arrives as a cold liquid and the methane as warm gas, so mixing and evaporation are real unknowns."
+ },
+ {
+  "name": "Smallest fill height by the published rule",
+  "value": [
+   11.5,
+   6.55,
+   3.73,
+   2.13
+  ],
+  "units": "mm at 5, 10, 20, 40 bar fresh gas",
+  "formula": "(12 +/- 5) x cell size",
+  "source": "F. A. Bykovskii, S. A. Zhdan, E. F. Vedernikov, Continuous Spin Detonations, Journal of Propulsion and Power 22(6), 1204-1216, 2006 (existence confirmed; source not opened; the (12 +/- 5) and 0.2 factors were seen only as quoted by later theses, the factor 7 for wave spacing is from memory)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0
+  },
+  "status": "calculated, not tested",
+  "caveat": "The +/- 5 is the published scatter. Uses the extrapolated cell size."
+ },
+ {
+  "name": "Most waves the published fill rule allows",
+  "value": [
+   4.7,
+   4.1,
+   3.6,
+   3.1
+  ],
+  "units": "waves at 5, 10, 20, 40 bar fresh gas",
+  "formula": "fill height with one wave / smallest fill height",
+  "source": "F. A. Bykovskii, S. A. Zhdan, E. F. Vedernikov, Continuous Spin Detonations, Journal of Propulsion and Power 22(6), 1204-1216, 2006 (existence confirmed; source not opened; the (12 +/- 5) and 0.2 factors were seen only as quoted by later theses, the factor 7 for wave spacing is from memory)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0
+  },
+  "status": "calculated, not tested",
+  "caveat": "With the published scatter: 3.3 to 8.1 at 5 bar; 2.9 to 7.0 at 10 bar; 2.5 to 6.1 at 20 bar; 2.2 to 5.3 at 40 bar. Below 1 would mean no wave."
+ },
+ {
+  "name": "Smallest ring gap by the published rule",
+  "value": [
+   2.3,
+   1.31,
+   0.75,
+   0.43
+  ],
+  "units": "mm at 5, 10, 20, 40 bar fresh gas",
+  "formula": "0.2 x smallest fill height",
+  "source": "F. A. Bykovskii, S. A. Zhdan, E. F. Vedernikov, Continuous Spin Detonations, Journal of Propulsion and Power 22(6), 1204-1216, 2006 (existence confirmed; source not opened; the (12 +/- 5) and 0.2 factors were seen only as quoted by later theses, the factor 7 for wave spacing is from memory)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "gap_here_mm": 18.0
+  },
+  "status": "calculated, not tested",
+  "caveat": "This ring has 18 mm: satisfied on paper. No maximum gap rule was found. A tested methane/oxygen ring had 5 mm on 76 mm diameter, so ours is wide and the waves may fill it unevenly."
+ },
+ {
+  "name": "Smallest ring diameter by the published rule",
+  "value": [
+   25.6,
+   14.6,
+   8.3,
+   4.7
+  ],
+  "units": "mm at 5, 10, 20, 40 bar fresh gas",
+  "formula": "7 x smallest fill height / pi",
+  "source": "F. A. Bykovskii, S. A. Zhdan, E. F. Vedernikov, Continuous Spin Detonations, Journal of Propulsion and Power 22(6), 1204-1216, 2006 (existence confirmed; source not opened; the (12 +/- 5) and 0.2 factors were seen only as quoted by later theses, the factor 7 for wave spacing is from memory)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0,
+   "outer_diameter_mm": 220.0
+  },
+  "status": "calculated, not tested",
+  "caveat": "This ring is 220 mm across: satisfied on paper. The factor 7 (scatter about 2) is from memory."
+ },
+ {
+  "name": "Does the ring satisfy the published size rules",
+  "value": "yes on paper, only with an extrapolated cell size",
+  "units": "-",
+  "formula": "the three rules above",
+  "source": "F. A. Bykovskii, S. A. Zhdan, E. F. Vedernikov, Continuous Spin Detonations, Journal of Propulsion and Power 22(6), 1204-1216, 2006 (existence confirmed; source not opened; the (12 +/- 5) and 0.2 factors were seen only as quoted by later theses, the factor 7 for wave spacing is from memory)",
+  "inputs": {
+   "oxygen_to_methane": 3.0,
+   "fresh_gas_K": 298,
+   "mean_ring_diameter_mm": 202.0,
+   "gap_mm": 18.0
+  },
+  "status": "calculated, not tested",
+  "caveat": "Honest answer: not known at these conditions. Passing these rules does not show that a detonation would start or keep going."
+ },
+ {
+  "name": "Hottest wall temperature, outer wall",
+  "value": 1562.5,
+  "units": "K",
+  "formula": "wall = gas - q / hg; q = (gas - methane) / (1/hg + t/k + 1/(hc x area ratio))",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory); V. Gnielinski, New equations for heat and mass transfer in turbulent pipe and channel flow, International Chemical Engineering 16, 1976; S. E. Haaland, Journal of Fluids Engineering 105, 1983 (sources not opened, equations written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "WOULD MELT: copper melts near 1350 K. At z = 0 mm, methane-side face 1481 K. Bartz was made for round, steady rocket throats; here twice the ring gap stands in for the diameter. Scatter of 20 to 30 % is normal even where it fits, and a detonation is not steady. Fixed wall conductivity; methane near its critical point can cool worse than this formula says."
+ },
+ {
+  "name": "Heat into the outer wall",
+  "value": 1207.3,
+  "units": "kW",
+  "formula": "sum of q x wall area",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "Bartz was made for round, steady rocket throats; here twice the ring gap stands in for the diameter. Scatter of 20 to 30 % is normal even where it fits, and a detonation is not steady. Fixed wall conductivity; methane near its critical point can cool worse than this formula says."
+ },
+ {
+  "name": "Highest heat flux, outer wall",
+  "value": 26.084,
+  "units": "MW/m2",
+  "formula": "as above",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "Mean 17.0 MW/m2. Published detonation calorimeter values: 5 to 18 MW/m2, at conditions other than ours. Bartz was made for round, steady rocket throats; here twice the ring gap stands in for the diameter. Scatter of 20 to 30 % is normal even where it fits, and a detonation is not steady. Fixed wall conductivity; methane near its critical point can cool worse than this formula says."
+ },
+ {
+  "name": "Methane speed in the channels, outer wall",
+  "value": [
+   4.0,
+   27.4
+  ],
+  "units": "m/s, lowest and highest",
+  "formula": "flow / (density x channel area)",
+  "source": "Continuity; I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "VERY SLOW at the cold end: rocket throats usually need some tens of m/s."
+ },
+ {
+  "name": "Pressure loss, outer wall",
+  "value": 3.1544,
+  "units": "bar",
+  "formula": "friction f L/D rho v^2/2 + acceleration + 1.5 velocity heads at each port",
+  "source": "V. Gnielinski, New equations for heat and mass transfer in turbulent pipe and channel flow, International Chemical Engineering 16, 1976; S. E. Haaland, Journal of Fluids Engineering 105, 1983 (sources not opened, equations written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "Channels 0.54 bar, ports and manifolds 2.62 bar. Loss factors assumed."
+ },
+ {
+  "name": "Methane temperature leaving the outer wall",
+  "value": 325.02,
+  "units": "K",
+  "formula": "enthalpy in + heat / flow",
+  "source": "I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "Follows the heat estimate, so it is as uncertain as Bartz."
+ },
+ {
+  "name": "Hottest wall temperature, plug and inner wall",
+  "value": 2082.6,
+  "units": "K",
+  "formula": "wall = gas - q / hg; q = (gas - methane) / (1/hg + t/k + 1/(hc x area ratio))",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory); V. Gnielinski, New equations for heat and mass transfer in turbulent pipe and channel flow, International Chemical Engineering 16, 1976; S. E. Haaland, Journal of Fluids Engineering 105, 1983 (sources not opened, equations written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "WOULD MELT: copper melts near 1350 K. At z = 6 mm, methane-side face 2029 K. Bartz was made for round, steady rocket throats; here twice the ring gap stands in for the diameter. Scatter of 20 to 30 % is normal even where it fits, and a detonation is not steady. Fixed wall conductivity; methane near its critical point can cool worse than this formula says."
+ },
+ {
+  "name": "Heat into the plug and inner wall",
+  "value": 1497.1,
+  "units": "kW",
+  "formula": "sum of q x wall area",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "Bartz was made for round, steady rocket throats; here twice the ring gap stands in for the diameter. Scatter of 20 to 30 % is normal even where it fits, and a detonation is not steady. Fixed wall conductivity; methane near its critical point can cool worse than this formula says."
+ },
+ {
+  "name": "Highest heat flux, plug and inner wall",
+  "value": 17.493,
+  "units": "MW/m2",
+  "formula": "as above",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "Mean 12.9 MW/m2. Published detonation calorimeter values: 5 to 18 MW/m2, at conditions other than ours. Bartz was made for round, steady rocket throats; here twice the ring gap stands in for the diameter. Scatter of 20 to 30 % is normal even where it fits, and a detonation is not steady. Fixed wall conductivity; methane near its critical point can cool worse than this formula says."
+ },
+ {
+  "name": "Methane speed in the channels, plug and inner wall",
+  "value": [
+   6.6,
+   44.7
+  ],
+  "units": "m/s, lowest and highest",
+  "formula": "flow / (density x channel area)",
+  "source": "Continuity; I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "VERY SLOW at the cold end: rocket throats usually need some tens of m/s."
+ },
+ {
+  "name": "Pressure loss, plug and inner wall",
+  "value": 3.1505,
+  "units": "bar",
+  "formula": "friction f L/D rho v^2/2 + acceleration + 1.5 velocity heads at each port",
+  "source": "V. Gnielinski, New equations for heat and mass transfer in turbulent pipe and channel flow, International Chemical Engineering 16, 1976; S. E. Haaland, Journal of Fluids Engineering 105, 1983 (sources not opened, equations written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "Channels 1.53 bar, ports and manifolds 1.62 bar. Loss factors assumed."
+ },
+ {
+  "name": "Methane temperature leaving the plug and inner wall",
+  "value": 643.58,
+  "units": "K",
+  "formula": "enthalpy in + heat / flow",
+  "source": "I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "Follows the heat estimate, so it is as uncertain as Bartz. Above 625 K, the upper limit of the methane property data, so extrapolated."
+ },
+ {
+  "name": "Methane temperature at the turbine",
+  "value": 451.87,
+  "units": "K",
+  "formula": "mixed enthalpy of both circuits",
+  "source": "I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.49487620134147,
+   "inlet_bar": 92.395863367303,
+   "outer_channels": [
+    160,
+    2.2,
+    2.4
+   ],
+   "inner_channels": [
+    130,
+    2.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.6322462749964787
+  },
+  "status": "calculated, not tested",
+  "caveat": "Total heat 2704 kW; 63 % of the methane takes the outer wall because both paths lose the same pressure."
+ },
+ {
+  "name": "Do the drawn channels keep the walls cool enough",
+  "value": "NO",
+  "units": "-",
+  "formula": "hottest wall against the ceiling",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory)",
+  "inputs": {
+   "ceiling_K": 800.0,
+   "hottest_K": 2083
+  },
+  "status": "calculated, not tested",
+  "caveat": "The drawn channels have too much flow area, so the methane moves slowly and takes up heat poorly."
+ },
+ {
+  "name": "Hottest walls if the estimate is wrong",
+  "value": {
+   "50 % more gas-side heat transfer, drawn channels": [
+    1857,
+    2321
+   ],
+   "50 % more gas-side heat transfer, comparison channels": [
+    1576,
+    1910
+   ],
+   "30 % less methane-side heat transfer, drawn channels": [
+    1797,
+    2311
+   ],
+   "30 % less methane-side heat transfer, comparison channels": [
+    1500,
+    1872
+   ]
+  },
+  "units": "K: outer, inner",
+  "formula": "same method with one factor changed",
+  "source": "T. W. Teasley et al. (NASA), rotating detonation calorimeter papers, AIAA SciTech 2025 and NTRS 20240015029 and 20240016324 (sources not opened; search excerpts: 5-12 MW/m2 straight ring, 6-18 MW/m2 narrowed ring with the peak at the throat; one kerosene test similar to constant-pressure theory; injector-end heat flux about half the Bartz throat value in one methane study)",
+  "inputs": {
+   "pressure_bar": 92.395863367303
+  },
+  "status": "calculated, not tested",
+  "caveat": "Tests disagree on whether detonation chambers run hotter: one paper matched constant-pressure theory, a calorimeter design paper expected clearly more. 50 % more is a what-if, not a prediction."
+ },
+ {
+  "name": "Share of the textbook gas-side heat transfer the walls could stand",
+  "value": {
+   "outer wall, drawn channels": 0.3,
+   "inner wall, drawn channels": 0.23,
+   "outer wall, comparison channels": 0.48,
+   "inner wall, comparison channels": 0.35
+  },
+  "units": "fraction of the Bartz value",
+  "formula": "found so that the hottest wall is at the ceiling",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory)",
+  "inputs": {
+   "ceiling_K": 800.0,
+   "pressure_bar": 92.395863367303
+  },
+  "status": "calculated, not tested",
+  "caveat": "The rest would have to be removed by something this concept does not have: a film of cooler gas, an insulating coating, or a wider throat at lower chamber pressure. Lower pressure alone helps little, because the methane flow falls with it."
+ },
+ {
+  "name": "Reach of the outer cooling ring manifolds",
+  "value": [
+   18.0,
+   64.0
+  ],
+  "units": "mm above the lip: cold ring, warm ring",
+  "formula": "src/layout.py",
+  "source": "src/layout.py",
+  "inputs": {
+   "injector_face_mm": 100.0
+  },
+  "status": "calculated, not tested",
+  "caveat": "The heat estimate assumes channels from the very lip up to the injector face. The manifolds sit at 18 and 64 mm, so the channels must double back at both ends. Otherwise the lip and the top 36 mm, where the detonation runs, have no cooling."
+ },
+ {
+  "name": "Hottest wall temperature, outer wall (comparison: smaller channels)",
+  "value": 1287.7,
+  "units": "K",
+  "formula": "wall = gas - q / hg; q = (gas - methane) / (1/hg + t/k + 1/(hc x area ratio))",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory); V. Gnielinski, New equations for heat and mass transfer in turbulent pipe and channel flow, International Chemical Engineering 16, 1976; S. E. Haaland, Journal of Fluids Engineering 105, 1983 (sources not opened, equations written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "TOO HOT: above the 800 K ceiling used here for copper alloy. At z = 0 mm, methane-side face 1190 K. Bartz was made for round, steady rocket throats; here twice the ring gap stands in for the diameter. Scatter of 20 to 30 % is normal even where it fits, and a detonation is not steady. Fixed wall conductivity; methane near its critical point can cool worse than this formula says."
+ },
+ {
+  "name": "Heat into the outer wall (comparison: smaller channels)",
+  "value": 1328.0,
+  "units": "kW",
+  "formula": "sum of q x wall area",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "Bartz was made for round, steady rocket throats; here twice the ring gap stands in for the diameter. Scatter of 20 to 30 % is normal even where it fits, and a detonation is not steady. Fixed wall conductivity; methane near its critical point can cool worse than this formula says."
+ },
+ {
+  "name": "Highest heat flux, outer wall (comparison: smaller channels)",
+  "value": 31.275,
+  "units": "MW/m2",
+  "formula": "as above",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "Mean 18.7 MW/m2. Published detonation calorimeter values: 5 to 18 MW/m2, at conditions other than ours. Bartz was made for round, steady rocket throats; here twice the ring gap stands in for the diameter. Scatter of 20 to 30 % is normal even where it fits, and a detonation is not steady. Fixed wall conductivity; methane near its critical point can cool worse than this formula says."
+ },
+ {
+  "name": "Methane speed in the channels, outer wall (comparison: smaller channels)",
+  "value": [
+   8.6,
+   95.1
+  ],
+  "units": "m/s, lowest and highest",
+  "formula": "flow / (density x channel area)",
+  "source": "Continuity; I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "VERY SLOW at the cold end: rocket throats usually need some tens of m/s."
+ },
+ {
+  "name": "Pressure loss, outer wall (comparison: smaller channels)",
+  "value": 8.1519,
+  "units": "bar",
+  "formula": "friction f L/D rho v^2/2 + acceleration + 1.5 velocity heads at each port",
+  "source": "V. Gnielinski, New equations for heat and mass transfer in turbulent pipe and channel flow, International Chemical Engineering 16, 1976; S. E. Haaland, Journal of Fluids Engineering 105, 1983 (sources not opened, equations written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "Channels 5.76 bar, ports and manifolds 2.39 bar. Loss factors assumed."
+ },
+ {
+  "name": "Methane temperature leaving the outer wall (comparison: smaller channels)",
+  "value": 434.04,
+  "units": "K",
+  "formula": "enthalpy in + heat / flow",
+  "source": "I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "Follows the heat estimate, so it is as uncertain as Bartz."
+ },
+ {
+  "name": "Hottest wall temperature, plug and inner wall (comparison: smaller channels)",
+  "value": 1646.6,
+  "units": "K",
+  "formula": "wall = gas - q / hg; q = (gas - methane) / (1/hg + t/k + 1/(hc x area ratio))",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory); V. Gnielinski, New equations for heat and mass transfer in turbulent pipe and channel flow, International Chemical Engineering 16, 1976; S. E. Haaland, Journal of Fluids Engineering 105, 1983 (sources not opened, equations written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "WOULD MELT: copper melts near 1350 K. At z = 6 mm, methane-side face 1571 K. Bartz was made for round, steady rocket throats; here twice the ring gap stands in for the diameter. Scatter of 20 to 30 % is normal even where it fits, and a detonation is not steady. Fixed wall conductivity; methane near its critical point can cool worse than this formula says."
+ },
+ {
+  "name": "Heat into the plug and inner wall (comparison: smaller channels)",
+  "value": 1856.4,
+  "units": "kW",
+  "formula": "sum of q x wall area",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "Bartz was made for round, steady rocket throats; here twice the ring gap stands in for the diameter. Scatter of 20 to 30 % is normal even where it fits, and a detonation is not steady. Fixed wall conductivity; methane near its critical point can cool worse than this formula says."
+ },
+ {
+  "name": "Highest heat flux, plug and inner wall (comparison: smaller channels)",
+  "value": 24.809,
+  "units": "MW/m2",
+  "formula": "as above",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "Mean 16.0 MW/m2. Published detonation calorimeter values: 5 to 18 MW/m2, at conditions other than ours. Bartz was made for round, steady rocket throats; here twice the ring gap stands in for the diameter. Scatter of 20 to 30 % is normal even where it fits, and a detonation is not steady. Fixed wall conductivity; methane near its critical point can cool worse than this formula says."
+ },
+ {
+  "name": "Methane speed in the channels, plug and inner wall (comparison: smaller channels)",
+  "value": [
+   9.9,
+   80.5
+  ],
+  "units": "m/s, lowest and highest",
+  "formula": "flow / (density x channel area)",
+  "source": "Continuity; I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "VERY SLOW at the cold end: rocket throats usually need some tens of m/s."
+ },
+ {
+  "name": "Pressure loss, plug and inner wall (comparison: smaller channels)",
+  "value": 8.1448,
+  "units": "bar",
+  "formula": "friction f L/D rho v^2/2 + acceleration + 1.5 velocity heads at each port",
+  "source": "V. Gnielinski, New equations for heat and mass transfer in turbulent pipe and channel flow, International Chemical Engineering 16, 1976; S. E. Haaland, Journal of Fluids Engineering 105, 1983 (sources not opened, equations written from memory)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "Channels 5.23 bar, ports and manifolds 2.91 bar. Loss factors assumed."
+ },
+ {
+  "name": "Methane temperature leaving the plug and inner wall (comparison: smaller channels)",
+  "value": 606.98,
+  "units": "K",
+  "formula": "enthalpy in + heat / flow",
+  "source": "I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "Follows the heat estimate, so it is as uncertain as Bartz."
+ },
+ {
+  "name": "Methane temperature at the turbine (comparison: smaller channels)",
+  "value": 522.24,
+  "units": "K",
+  "formula": "mixed enthalpy of both circuits",
+  "source": "I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "methane_flow": 2.2328011956418705,
+   "inlet_K": 119.20411402909338,
+   "inlet_bar": 88.90167429944825,
+   "outer_channels": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner_channels": [
+    180,
+    1.2,
+    2.4
+   ],
+   "wall_mm": 1.0,
+   "k_wall": 320.0,
+   "roughness_um": 10.0,
+   "share_to_outer": 0.5108963645043799
+  },
+  "status": "calculated, not tested",
+  "caveat": "Total heat 3184 kW; 51 % of the methane takes the outer wall because both paths lose the same pressure."
+ },
+ {
+  "name": "Does the closed expander power balance close with the drawn channels",
+  "value": "yes on paper",
+  "units": "-",
+  "formula": "turbine work = pump work with the injector still fed",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "scan_bar": "65 to 255"
+  },
+  "status": "calculated, not tested",
+  "caveat": "Closes at 94 bar methane pump outlet with 10 % bypass. But it relies on wall temperatures that are NOT acceptable."
+ },
+ {
+  "name": "Does it close with the smaller comparison channels",
+  "value": "yes on paper",
+  "units": "-",
+  "formula": "same",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "outer": [
+    220,
+    1.2,
+    1.2
+   ],
+   "inner": [
+    180,
+    1.2,
+    2.4
+   ]
+  },
+  "status": "calculated, not tested",
+  "caveat": "Closes at 90 bar methane pump outlet."
+ },
+ {
+  "name": "Cool walls and a closed power balance together, drawn channels",
+  "value": "NO",
+  "units": "-",
+  "formula": "heat the turbines need against heat the walls can stand",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory); D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "walls_can_stand": 0.23,
+   "balance_needs_at_least": 0.7
+  },
+  "status": "calculated, not tested",
+  "caveat": "THE MAIN CONFLICT OF THIS CONCEPT. The turbines need about 70 % or more of the textbook heat, but the walls survive only about 23 % of it. At that lower heat the turbines cannot reach the injector pressure at any pump outlet pressure tried (95 to 235 bar)."
+ },
+ {
+  "name": "Cool walls and a closed power balance together, smaller comparison channels",
+  "value": "NO",
+  "units": "-",
+  "formula": "heat the turbines need against heat the walls can stand",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory); D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "walls_can_stand": 0.35,
+   "balance_needs_at_least": 0.6
+  },
+  "status": "calculated, not tested",
+  "caveat": "THE MAIN CONFLICT OF THIS CONCEPT. The turbines need about 60 % or more of the textbook heat, but the walls survive only about 35 % of it. At that lower heat the turbines cannot reach the injector pressure at any pump outlet pressure tried (95 to 235 bar)."
+ },
+ {
+  "name": "Hottest inner wall if ALL the methane went through very fine inner channels",
+  "value": 941.05,
+  "units": "K",
+  "formula": "same method",
+  "source": "D. R. Bartz, A Simple Equation for Rapid Estimation of Rocket Nozzle Convective Heat Transfer Coefficients, Jet Propulsion 27, 49, 1957 (existence confirmed; source not opened, equation written from memory); V. Gnielinski, New equations for heat and mass transfer in turbulent pipe and channel flow, International Chemical Engineering 16, 1976; S. E. Haaland, Journal of Fluids Engineering 105, 1983 (sources not opened, equations written from memory)",
+  "inputs": {
+   "channels": [
+    308,
+    1.0,
+    1.6
+   ],
+   "inlet_bar": 140
+  },
+  "status": "calculated, not tested",
+  "caveat": "Pressure loss 40 bar. Limiting case only. Channel changes alone do not bring the throat below 800 K."
+ },
+ {
+  "name": "Methane pump outlet pressure needed",
+  "value": 93.622,
+  "units": "bar",
+  "formula": "lowest pressure at which turbine work = pump work",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "pump_efficiency_methane": 0.55,
+   "pump_efficiency_oxygen": 0.62,
+   "turbine_efficiency": 0.55,
+   "mechanical": 0.97,
+   "tank_bar": 3.0,
+   "injector_drop": 0.2,
+   "bypass": 0.1
+  },
+  "status": "calculated, not tested",
+  "caveat": "Efficiencies are guesses typical of small machines; nothing here comes from a pump map."
+ },
+ {
+  "name": "Oxygen pump outlet pressure",
+  "value": 53.0,
+  "units": "bar",
+  "formula": "injector pressure + 5 bar",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "pump_efficiency_methane": 0.55,
+   "pump_efficiency_oxygen": 0.62,
+   "turbine_efficiency": 0.55,
+   "mechanical": 0.97,
+   "tank_bar": 3.0,
+   "injector_drop": 0.2,
+   "bypass": 0.1
+  },
+  "status": "calculated, not tested",
+  "caveat": "Efficiencies are guesses typical of small machines; nothing here comes from a pump map."
+ },
+ {
+  "name": "Methane pump power",
+  "value": 87.167,
+  "units": "kW",
+  "formula": "flow x pressure rise / (density x efficiency)",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "pump_efficiency_methane": 0.55,
+   "pump_efficiency_oxygen": 0.62,
+   "turbine_efficiency": 0.55,
+   "mechanical": 0.97,
+   "tank_bar": 3.0,
+   "injector_drop": 0.2,
+   "bypass": 0.1
+  },
+  "status": "calculated, not tested",
+  "caveat": "Second route by enthalpy: 86.7 kW. For scale, Closed expander study, methane/oxygen, 3 tonnes-force, 30 bar: pump powers about 65 and 37 kW (search excerpt; an expander-cycle engine analysis, ResearchGate 268474834 or 389567632; source not opened, which of the two not confirmed)"
+ },
+ {
+  "name": "Oxygen pump power",
+  "value": 47.487,
+  "units": "kW",
+  "formula": "flow x pressure rise / (density x efficiency)",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "pump_efficiency_methane": 0.55,
+   "pump_efficiency_oxygen": 0.62,
+   "turbine_efficiency": 0.55,
+   "mechanical": 0.97,
+   "tank_bar": 3.0,
+   "injector_drop": 0.2,
+   "bypass": 0.1
+  },
+  "status": "calculated, not tested",
+  "caveat": "Second route by enthalpy: 47.4 kW."
+ },
+ {
+  "name": "Turbine pressures",
+  "value": [
+   88.2,
+   61.3,
+   49.1
+  ],
+  "units": "bar: in, between, out",
+  "formula": "isentropic expansion x efficiency, real methane",
+  "source": "I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "pump_efficiency_methane": 0.55,
+   "pump_efficiency_oxygen": 0.62,
+   "turbine_efficiency": 0.55,
+   "mechanical": 0.97,
+   "tank_bar": 3.0,
+   "injector_drop": 0.2,
+   "bypass": 0.1
+  },
+  "status": "calculated, not tested",
+  "caveat": "Overall pressure ratio 1.80. Exit must stay above 49 bar to feed the injector."
+ },
+ {
+  "name": "Turbine temperatures",
+  "value": [
+   452,
+   432,
+   421
+  ],
+  "units": "K: in, between, out",
+  "formula": "energy balance",
+  "source": "I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "pump_efficiency_methane": 0.55,
+   "pump_efficiency_oxygen": 0.62,
+   "turbine_efficiency": 0.55,
+   "mechanical": 0.97,
+   "tank_bar": 3.0,
+   "injector_drop": 0.2,
+   "bypass": 0.1
+  },
+  "status": "calculated, not tested",
+  "caveat": "Warm gas only; nothing on the turbine side runs hot."
+ },
+ {
+  "name": "Methane pump shaft speed",
+  "value": 35000.0,
+  "units": "rev/min",
+  "formula": "tip speed = sqrt(head work per stage / 0.5)",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "diameter_mm": 80.0,
+   "stages": 2,
+   "head_coefficient": 0.5
+  },
+  "status": "calculated, not tested",
+  "caveat": "Set by the impeller size in the brief. Bearing and shaft vibration limits not checked."
+ },
+ {
+  "name": "Methane impeller tip speed",
+  "value": 146.53,
+  "units": "m/s",
+  "formula": "as above",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "diameter_mm": 80.0
+  },
+  "status": "calculated, not tested",
+  "caveat": "Modest: high-strength impellers run at several hundred m/s."
+ },
+ {
+  "name": "Methane pump specific speed",
+  "value": 0.25263,
+  "units": "- (radians)",
+  "formula": "w sqrt(Q) / (work per stage)^0.75",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {},
+  "status": "calculated, not tested",
+  "caveat": "690 in US units. Low: narrow passages and poor efficiency. Impeller outlet width comes out near 1.4 mm."
+ },
+ {
+  "name": "Methane pump suction specific speed",
+  "value": 2.6648,
+  "units": "- (radians)",
+  "formula": "w sqrt(Q) / (inlet pressure margin / density)^0.75",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "inlet_bar": 3.0,
+   "vapour_bar": 1.0413166304718509
+  },
+  "status": "calculated, not tested",
+  "caveat": "7283 in US units; an inducer is needed above roughly 3. The 3 bar inlet pressure is assumed."
+ },
+ {
+  "name": "Methane turbine blade speed over jet speed",
+  "value": 0.36337,
+  "units": "-",
+  "formula": "U / sqrt(2 x ideal work)",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "mean_diameter_mm": 80.0
+  },
+  "status": "calculated, not tested",
+  "caveat": "Best efficiency for a single stage is usually near 0.4 to 0.6. The 80 mm turbine diameter is assumed."
+ },
+ {
+  "name": "Oxygen pump shaft speed",
+  "value": 23900.0,
+  "units": "rev/min",
+  "formula": "tip speed = sqrt(head work per stage / 0.5)",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "diameter_mm": 75.0,
+   "stages": 1,
+   "head_coefficient": 0.5
+  },
+  "status": "calculated, not tested",
+  "caveat": "Set by the impeller size in the brief. Bearing and shaft vibration limits not checked."
+ },
+ {
+  "name": "Oxygen impeller tip speed",
+  "value": 93.759,
+  "units": "m/s",
+  "formula": "as above",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "diameter_mm": 75.0
+  },
+  "status": "calculated, not tested",
+  "caveat": "Modest: high-strength impellers run at several hundred m/s."
+ },
+ {
+  "name": "Oxygen pump specific speed",
+  "value": 0.35541,
+  "units": "- (radians)",
+  "formula": "w sqrt(Q) / (work per stage)^0.75",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {},
+  "status": "calculated, not tested",
+  "caveat": "971 in US units. Within the radial-pump range. Impeller outlet width comes out near 2.7 mm."
+ },
+ {
+  "name": "Oxygen pump suction specific speed",
+  "value": 4.133,
+  "units": "- (radians)",
+  "formula": "w sqrt(Q) / (inlet pressure margin / density)^0.75",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "inlet_bar": 3.0,
+   "vapour_bar": 1.1021587368691423
+  },
+  "status": "calculated, not tested",
+  "caveat": "11295 in US units; an inducer is needed above roughly 3. The 3 bar inlet pressure is assumed."
+ },
+ {
+  "name": "Oxygen turbine blade speed over jet speed",
+  "value": 0.33601,
+  "units": "-",
+  "formula": "U / sqrt(2 x ideal work)",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "mean_diameter_mm": 80.0
+  },
+  "status": "calculated, not tested",
+  "caveat": "Best efficiency for a single stage is usually near 0.4 to 0.6. The 80 mm turbine diameter is assumed."
+ },
+ {
+  "name": "Turbine work margin",
+  "value": 10.0,
+  "units": "%",
+  "formula": "methane sent round the turbines at the balance point",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "bypass": 0.1
+  },
+  "status": "calculated, not tested",
+  "caveat": "By choice: the balance point is defined with 10 % bypassed. Raising the pump outlet by 15 % leaves 5.1 bar spare at the injector, so there is some room."
+ },
+ {
+  "name": "Pump outlet pressure needed if every efficiency is 10 points lower",
+  "value": "does not close",
+  "units": "bar",
+  "formula": "same balance",
+  "source": "D. K. Huzel and D. H. Huang, Design of Liquid Propellant Rocket Engines, NASA SP-125, 1967, and NASA SP-8107, Turbopump Systems for Liquid Rocket Engines, 1974 (both exist; sources not opened, relations written from memory)",
+  "inputs": {
+   "efficiencies": [
+    0.45,
+    0.52,
+    0.45
+   ]
+  },
+  "status": "calculated, not tested",
+  "caveat": "The closed balance depends on efficiencies nobody has shown for this machine."
+ },
+ {
+  "name": "Flow speed at port FP_IN",
+  "value": 3.4792,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 44,
+   "flow": 2.2328011956418705,
+   "density": 422.0558167916217
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (1 to 6 m/s used here)."
+ },
+ {
+  "name": "Flow speed at port OP_IN",
+  "value": 3.8726,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 44,
+   "flow": 6.698403586925611,
+   "density": 1137.5622509550342
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (1 to 6 m/s used here)."
+ },
+ {
+  "name": "Flow speed at port FP_OUT",
+  "value": 13.988,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 22,
+   "flow": 2.2328011956418705,
+   "density": 419.8982367206797
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (3 to 15 m/s used here)."
+ },
+ {
+  "name": "Flow speed at port OP_OUT",
+  "value": 11.107,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 26,
+   "flow": 6.698403586925611,
+   "density": 1135.919387816808
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (3 to 15 m/s used here)."
+ },
+ {
+  "name": "Flow speed at port FT_IN",
+  "value": 74.082,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 30,
+   "flow": 2.0095210760776836,
+   "density": 38.37517538382193
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (10 to 165 m/s used here). Mach 0.13."
+ },
+ {
+  "name": "Flow speed at port FT_OUT",
+  "value": 79.93,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 34,
+   "flow": 2.0095210760776836,
+   "density": 27.69091856439681
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (10 to 160 m/s used here). Mach 0.15."
+ },
+ {
+  "name": "Flow speed at port OT_IN",
+  "value": 79.93,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 34,
+   "flow": 2.0095210760776836,
+   "density": 27.69091856439681
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (10 to 160 m/s used here). Mach 0.15."
+ },
+ {
+  "name": "Flow speed at port OT_OUT",
+  "value": 77.747,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 38,
+   "flow": 2.0095210760776836,
+   "density": 22.79052994650645
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (10 to 158 m/s used here). Mach 0.15."
+ },
+ {
+  "name": "Flow speed at port J_O_IN",
+  "value": 16.721,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 16,
+   "flow": 1.4116802387522565,
+   "density": 419.8982367206797
+  },
+  "status": "calculated, not tested",
+  "caveat": "HIGH: bore small (3 to 15 m/s used here)."
+ },
+ {
+  "name": "Flow speed at port J_O_OUT",
+  "value": 62.276,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 22,
+   "flow": 1.4116802387522565,
+   "density": 59.63174714261162
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (10 to 139 m/s used here). Mach 0.13."
+ },
+ {
+  "name": "Flow speed at port J_I_IN",
+  "value": 9.726,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 16,
+   "flow": 0.8211209568896141,
+   "density": 419.8982367206797
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (3 to 15 m/s used here)."
+ },
+ {
+  "name": "Flow speed at port J_I_OUT",
+  "value": 81.336,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 22,
+   "flow": 0.8211209568896141,
+   "density": 26.557765695901235
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (10 to 194 m/s used here). Mach 0.13."
+ },
+ {
+  "name": "Flow speed at port INJ_F_IN",
+  "value": 77.747,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 38,
+   "flow": 2.0095210760776836,
+   "density": 22.79052994650645
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (10 to 158 m/s used here). Mach 0.15."
+ },
+ {
+  "name": "Flow speed at port INJ_F_BYP",
+  "value": 51.913,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 16,
+   "flow": 0.22328011956418692,
+   "density": 21.391502393556145
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (10 to 162 m/s used here). Mach 0.10."
+ },
+ {
+  "name": "Flow speed at port INJ_OX_IN",
+  "value": 11.107,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 26,
+   "flow": 6.698403586925611,
+   "density": 1135.919387816808
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (3 to 15 m/s used here)."
+ },
+ {
+  "name": "Flow speed at port MFV_IN",
+  "value": 13.988,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 22,
+   "flow": 2.2328011956418705,
+   "density": 419.8982367206797
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (3 to 15 m/s used here)."
+ },
+ {
+  "name": "Flow speed at port MFV_OUT",
+  "value": 13.988,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 22,
+   "flow": 2.2328011956418705,
+   "density": 419.8982367206797
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (3 to 15 m/s used here)."
+ },
+ {
+  "name": "Flow speed at port MOV_IN",
+  "value": 11.107,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 26,
+   "flow": 6.698403586925611,
+   "density": 1135.919387816808
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (3 to 15 m/s used here)."
+ },
+ {
+  "name": "Flow speed at port MOV_OUT",
+  "value": 11.107,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 26,
+   "flow": 6.698403586925611,
+   "density": 1135.919387816808
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (3 to 15 m/s used here)."
+ },
+ {
+  "name": "Flow speed at port TBV_IN",
+  "value": 28.938,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 16,
+   "flow": 0.22328011956418692,
+   "density": 38.37517538382193
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (10 to 165 m/s used here). Mach 0.05."
+ },
+ {
+  "name": "Flow speed at port TBV_OUT",
+  "value": 28.938,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 16,
+   "flow": 0.22328011956418692,
+   "density": 38.37517538382193
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (10 to 165 m/s used here). Mach 0.05."
+ },
+ {
+  "name": "Flow speed at port F_TANK",
+  "value": 3.4792,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 44,
+   "flow": 2.2328011956418705,
+   "density": 422.0558167916217
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (1 to 6 m/s used here)."
+ },
+ {
+  "name": "Flow speed at port OX_TANK",
+  "value": 3.8726,
+  "units": "m/s",
+  "formula": "flow / (density x bore area)",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened); I. H. Bell et al., CoolProp, Industrial and Engineering Chemistry Research 53, 2014 (library run here; paper not opened)",
+  "inputs": {
+   "bore_mm": 44,
+   "flow": 6.698403586925611,
+   "density": 1137.5622509550342
+  },
+  "status": "calculated, not tested",
+  "caveat": "usual range (1 to 6 m/s used here)."
+ },
+ {
+  "name": "Ports outside the usual speed range",
+  "value": [
+   "J_O_IN 16.7 m/s (HIGH: bore small)"
+  ],
+  "units": "-",
+  "formula": "list of the flags above",
+  "source": "Rule-of-thumb ranges, not from an opened document (NASA SP-8123, Liquid Rocket Lines, Bellows, Flexible Hoses, and Filters, 1977 is the proper reference; source not opened)",
+  "inputs": {},
+  "status": "calculated, not tested",
+  "caveat": "Uses the balance with the drawn channels."
+ },
+ {
+  "name": "Mass of the modelled parts",
+  "value": 64.502,
+  "units": "kg",
+  "formula": "sum of volume x density",
+  "source": "out/_cache; densities in common.MATERIALS",
+  "inputs": {
+   "chamber": 8.3,
+   "injector": 11.58,
+   "lines": 8.58,
+   "plug": 8.7,
+   "structure": 12.34,
+   "tp_fuel": 6.27,
+   "tp_lox": 7.18,
+   "valves": 1.55
+  },
+  "status": "calculated, not tested",
+  "caveat": "3356 display parts from modules chamber, injector, lines, plug, structure, tp_fuel, tp_lox, valves. NOT the whole engine yet: run again when every module is stored. Not a flight weight."
+ }
+]

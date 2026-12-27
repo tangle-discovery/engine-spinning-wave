@@ -1,0 +1,4342 @@
+{
+ "counts": {
+  "steps": {
+   "formed in place": 157,
+   "clear": 803,
+   "springs into place": 23,
+   "not proven": 100,
+   "FAULT: does not pass": 17
+  },
+  "parts_by_own_step": {
+   "formed in place": 987,
+   "clear": 3048,
+   "springs into place": 33,
+   "not proven": 551,
+   "FAULT: does not pass": 289
+  },
+  "parts_by_worst_step": {
+   "formed in place": 395,
+   "clear": 3298,
+   "springs into place": 31,
+   "not proven": 895,
+   "FAULT: does not pass": 289
+  },
+  "meaning": "steps: every step once. parts_by_own_step: every part once, by the step in which it is itself put in. parts_by_worst_step: every part once, by the worst step among its own and those that carry it as part of a finished body."
+ },
+ "fault_list": [
+  {
+   "step": 730,
+   "bench": "engine",
+   "title": "Screw in: injector methane inlet joint bolt, 10 pieces",
+   "pieces": 10,
+   "why": "FAULT: does not pass. With the pipe in place it can be drawn out only 3.0 mm before it meets the injector feed second collar; its shank is 20.7 mm long."
+  },
+  {
+   "step": 732,
+   "bench": "engine",
+   "title": "Screw in: injector oxygen inlet joint bolt, 2 pieces",
+   "pieces": 2,
+   "why": "FAULT: does not pass. With the pipe in place it can be drawn out only 16.5 mm before it meets the oxygen valve to injector line; its shank is 17.3 mm long."
+  },
+  {
+   "step": 736,
+   "bench": "engine",
+   "title": "Screw in: oxygen turbine outlet joint bolt, 10 pieces",
+   "pieces": 10,
+   "why": "FAULT: does not pass. With the pipe in place it can be drawn out only 3.0 mm before it meets the injector feed first collar; its shank is 20.7 mm long."
+  },
+  {
+   "step": 747,
+   "bench": "engine",
+   "title": "Screw in: main methane valve outlet joint bolt, 3 pieces",
+   "pieces": 3,
+   "why": "FAULT: does not pass. With the pipe in place it can be drawn out only 7.6 mm before it meets the methane feed branch; its shank is 17.2 mm long."
+  },
+  {
+   "step": 752,
+   "bench": "engine",
+   "title": "Screw in: main oxygen valve outlet joint bolt, 3 pieces",
+   "pieces": 3,
+   "why": "FAULT: does not pass. With the pipe in place it can be drawn out only 6.7 mm before it meets the oxygen valve to injector line; its shank is 17.2 mm long."
+  },
+  {
+   "step": 759,
+   "bench": "engine",
+   "title": "Screw in: methane turbine inlet joint bolt, 2 pieces",
+   "pieces": 2,
+   "why": "FAULT: does not pass. With the pipe in place it can be drawn out only 15.4 mm before it meets the methane turbine inlet line; its shank is 20.7 mm long."
+  },
+  {
+   "step": 765,
+   "bench": "engine",
+   "title": "Screw in: oxygen turbine inlet joint bolt",
+   "pieces": 1,
+   "why": "FAULT: does not pass. With the pipe in place it can be drawn out only 18.2 mm before it meets the turbine crossover duct, second half; its shank is 20.7 mm long."
+  },
+  {
+   "step": 773,
+   "bench": "engine",
+   "title": "Screw in: main methane valve inlet joint bolt, 2 pieces",
+   "pieces": 2,
+   "why": "FAULT: does not pass. With the pipe in place it can be drawn out only 14.9 mm before it meets the methane pump to main valve line; its shank is 17.2 mm long."
+  },
+  {
+   "step": 777,
+   "bench": "engine",
+   "title": "Screw in: main oxygen valve inlet joint bolt, 2 pieces",
+   "pieces": 2,
+   "why": "FAULT: does not pass. With the pipe in place it can be drawn out only 14.2 mm before it meets the oxygen pump to main valve line; its shank is 17.2 mm long."
+  },
+  {
+   "step": 788,
+   "bench": "engine",
+   "title": "Screw in: methane inlet line joint bolt, 10 pieces",
+   "pieces": 10,
+   "why": "FAULT: does not pass. With the pipe in place it can be drawn out only 15.6 mm before it meets the methane inlet line bellows; its shank is 20.7 mm long."
+  },
+  {
+   "step": 789,
+   "bench": "engine",
+   "title": "Screw in: oxygen inlet line joint bolt, 10 pieces",
+   "pieces": 10,
+   "why": "FAULT: does not pass. With the pipe in place it can be drawn out only 15.6 mm before it meets the oxygen inlet line bellows; its shank is 20.7 mm long."
+  },
+  {
+   "step": 42,
+   "bench": "plug",
+   "title": "Screw in: shoulder frame nut, 16 pieces",
+   "pieces": 16,
+   "why": "FAULT: does not pass. The nut catches the cone of the upper transfer gallery by about 0.2 mm."
+  },
+  {
+   "step": 44,
+   "bench": "plug",
+   "title": "Put in: lower plug web, 8 pieces",
+   "pieces": 8,
+   "why": "FAULT: does not pass. The corner of the web catches the plug frame ring by about 0.25 mm."
+  },
+  {
+   "step": 128,
+   "bench": "injector",
+   "title": "Put in: oxygen post, outer row, 70 pieces",
+   "pieces": 70,
+   "why": "FAULT: does not pass. The small fins near its lower end stand out further than the hole in the divider plate and the neck of the cup, and its head stops it from below."
+  },
+  {
+   "step": 129,
+   "bench": "injector",
+   "title": "Put in: oxygen post, middle row, 68 pieces",
+   "pieces": 68,
+   "why": "FAULT: does not pass. The small fins near its lower end stand out further than the hole in the divider plate and the neck of the cup, and its head stops it from below."
+  },
+  {
+   "step": 130,
+   "bench": "injector",
+   "title": "Put in: oxygen post, inner row, 70 pieces",
+   "pieces": 70,
+   "why": "FAULT: does not pass. The small fins near its lower end stand out further than the hole in the divider plate and the neck of the cup, and its head stops it from below."
+  },
+  {
+   "step": 864,
+   "bench": "steering_motor",
+   "title": "Put in: actuator ball screw housing, 2 pieces",
+   "pieces": 2,
+   "why": "FAULT: does not pass. The groove for the sliding key stops 0.9 mm before the lower end of the housing, so the housing cannot slide over the ball nut with its key."
+  }
+ ],
+ "passed": false,
+ "draft": true,
+ "steps_failed": 117,
+ "failed_steps": [
+  {
+   "step": 119,
+   "bench": "engine",
+   "title": "Screw in: injector joint lower nut, 45 pieces",
+   "clear": "not proven: in this order it is blocked by the chamber bolting ring and the bolting ring weld.",
+   "blocked_by": [
+    {
+     "id": "ch_flange",
+     "columns": 888,
+     "mm": 16.8
+    },
+    {
+     "id": "ch_flange_weld",
+     "columns": 56,
+     "mm": 16.5
+    }
+   ]
+  },
+  {
+   "step": 170,
+   "bench": "engine",
+   "title": "Screw in: inner wall flange nut, 36 pieces",
+   "clear": "not proven: in this order it is blocked by the injector closure ring and the inner injector housing.",
+   "blocked_by": [
+    {
+     "id": "in_closure",
+     "columns": 1414,
+     "mm": 43.0
+    },
+    {
+     "id": "in_inner_housing",
+     "columns": 1048,
+     "mm": 27.0
+    },
+    {
+     "id": "in_inner_screw10",
+     "columns": 440,
+     "mm": 41.6
+    },
+    {
+     "id": "in_inner_screw16",
+     "columns": 438,
+     "mm": 41.6
+    },
+    {
+     "id": "in_inner_screw22",
+     "columns": 438,
+     "mm": 41.6
+    },
+    {
+     "id": "in_inner_screw02",
+     "columns": 436,
+     "mm": 41.6
+    }
+   ]
+  },
+  {
+   "step": 171,
+   "bench": "engine",
+   "title": "Screw in: injector joint upper nut, 48 pieces",
+   "clear": "not proven: in this order it is blocked by the oxygen ring manifold and the oxygen ring manifold weld seam.",
+   "blocked_by": [
+    {
+     "id": "in_oxygen_scroll",
+     "columns": 3552,
+     "mm": 87.2
+    },
+    {
+     "id": "in_oxygen_scroll_seam5",
+     "columns": 1278,
+     "mm": 82.7
+    },
+    {
+     "id": "in_oxygen_scroll_seam1",
+     "columns": 1164,
+     "mm": 79.9
+    },
+    {
+     "id": "in_outer_housing",
+     "columns": 774,
+     "mm": 33.0
+    },
+    {
+     "id": "in_f_port",
+     "columns": 632,
+     "mm": 31.0
+    },
+    {
+     "id": "in_f_runner20",
+     "columns": 430,
+     "mm": 21.7
+    }
+   ]
+  },
+  {
+   "step": 185,
+   "bench": "engine",
+   "title": "Screw in: plug return joint nut",
+   "clear": "not proven: in this order it is blocked by the plug web and the plug skin, middle.",
+   "blocked_by": [
+    {
+     "id": "pl_web_plug1",
+     "columns": 1268,
+     "mm": 213.6
+    },
+    {
+     "id": "pl_liner_plug",
+     "columns": 1150,
+     "mm": 254.3
+    },
+    {
+     "id": "pl_riser6",
+     "columns": 966,
+     "mm": 25.2
+    },
+    {
+     "id": "pl_frame_mid",
+     "columns": 890,
+     "mm": 217.9
+    },
+    {
+     "id": "pl_shell_plug",
+     "columns": 876,
+     "mm": 243.6
+    },
+    {
+     "id": "pl_frame_deck",
+     "columns": 876,
+     "mm": 115.2
+    }
+   ]
+  },
+  {
+   "step": 188,
+   "bench": "engine",
+   "title": "Screw in: plug return joint bolt, 3 pieces",
+   "clear": "not proven: in this order it is blocked by the plug return elbow.",
+   "blocked_by": [
+    {
+     "id": "ln_rj_pipe",
+     "columns": 4656,
+     "mm": 66.2
+    }
+   ]
+  },
+  {
+   "step": 190,
+   "bench": "engine",
+   "title": "Screw in: plug feed joint bolt, 2 pieces",
+   "clear": "not proven: in this order it is blocked by the plug feed elbow.",
+   "blocked_by": [
+    {
+     "id": "ln_fj_pipe",
+     "columns": 2728,
+     "mm": 58.7
+    }
+   ]
+  },
+  {
+   "step": 192,
+   "bench": "engine",
+   "title": "Screw in: thrust cone foot bolt, 24 pieces with thrust cone foot bolt washer",
+   "clear": "not proven: in this order it is blocked by the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "st_cone",
+     "columns": 7330,
+     "mm": 138.8
+    }
+   ]
+  },
+  {
+   "step": 212,
+   "bench": "engine",
+   "title": "Put in: igniter box bracket",
+   "clear": "not proven: in this order it is blocked by the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "st_cone",
+     "columns": 402,
+     "mm": 4.0
+    }
+   ]
+  },
+  {
+   "step": 213,
+   "bench": "engine",
+   "title": "Put in: igniter box bracket",
+   "clear": "not proven: in this order it is blocked by the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "st_cone",
+     "columns": 137,
+     "mm": 6.4
+    }
+   ]
+  },
+  {
+   "step": 228,
+   "bench": "engine",
+   "title": "Put in: methane pump lower bracket cross bolt with methane pump lower bracket cross bolt washer",
+   "clear": "not proven: in this order it is blocked by the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "st_cone",
+     "columns": 2448,
+     "mm": 68.0
+    }
+   ]
+  },
+  {
+   "step": 229,
+   "bench": "engine",
+   "title": "Put in: oxygen pump lower bracket cross bolt with oxygen pump lower bracket cross bolt washer",
+   "clear": "not proven: in this order it is blocked by the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "st_cone",
+     "columns": 2508,
+     "mm": 69.7
+    }
+   ]
+  },
+  {
+   "step": 230,
+   "bench": "engine",
+   "title": "Put in: methane pump lower bracket cross bolt with methane pump lower bracket cross bolt washer",
+   "clear": "not proven: in this order it is blocked by the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "st_cone",
+     "columns": 630,
+     "mm": 36.9
+    }
+   ]
+  },
+  {
+   "step": 232,
+   "bench": "engine",
+   "title": "Put in: oxygen pump lower bracket cross bolt with oxygen pump lower bracket cross bolt washer",
+   "clear": "not proven: in this order it is blocked by the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "st_cone",
+     "columns": 1618,
+     "mm": 69.8
+    }
+   ]
+  },
+  {
+   "step": 234,
+   "bench": "engine",
+   "title": "Screw in: methane pump lower bracket bolt, 4 pieces with methane pump lower bracket bolt washer",
+   "clear": "not proven: in this order it is blocked by the methane pump lower bracket.",
+   "blocked_by": [
+    {
+     "id": "st_ftp_lo_bracket",
+     "columns": 3440,
+     "mm": 12.4
+    }
+   ]
+  },
+  {
+   "step": 236,
+   "bench": "engine",
+   "title": "Screw in: oxygen pump lower bracket bolt, 4 pieces with oxygen pump lower bracket bolt washer",
+   "clear": "not proven: in this order it is blocked by the oxygen pump lower bracket.",
+   "blocked_by": [
+    {
+     "id": "st_otp_lo_bracket",
+     "columns": 3438,
+     "mm": 12.4
+    }
+   ]
+  },
+  {
+   "step": 243,
+   "bench": "engine",
+   "title": "Screw in: controller shock mount bolt",
+   "clear": "not proven: in this order it is blocked by the controller mount cross.",
+   "blocked_by": [
+    {
+     "id": "st_box_carrier",
+     "columns": 14,
+     "mm": 10.0
+    }
+   ]
+  },
+  {
+   "step": 244,
+   "bench": "engine",
+   "title": "Screw in: controller shock mount nut, 4 pieces",
+   "clear": "not proven: in this order it is blocked by the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "st_cone",
+     "columns": 6566,
+     "mm": 128.8
+    }
+   ]
+  },
+  {
+   "step": 249,
+   "bench": "engine",
+   "title": "Pump tie rods: 4 finished bodies arrive",
+   "clear": "not proven: in this order it is blocked by the methane pump upper fork and the oxygen pump upper fork.",
+   "blocked_by": [
+    {
+     "id": "st_ftp_up_fork",
+     "columns": 7222,
+     "mm": 35.6
+    },
+    {
+     "id": "st_otp_up_fork",
+     "columns": 7222,
+     "mm": 35.6
+    }
+   ]
+  },
+  {
+   "step": 411,
+   "bench": "engine",
+   "title": "Screw in: methane pump upper fork bolt, 4 pieces with methane pump upper fork bolt washer",
+   "clear": "not proven: in this order it is blocked by the pump inlet housing and the first pump wheel.",
+   "blocked_by": [
+    {
+     "id": "tf_inlet_housing",
+     "columns": 16704,
+     "mm": 113.9
+    },
+    {
+     "id": "tf_impeller1",
+     "columns": 11628,
+     "mm": 102.9
+    },
+    {
+     "id": "tf_crossover",
+     "columns": 7480,
+     "mm": 111.0
+    },
+    {
+     "id": "tf_wear_ring1",
+     "columns": 4924,
+     "mm": 98.9
+    },
+    {
+     "id": "tf_impeller1_cover",
+     "columns": 4312,
+     "mm": 95.6
+    },
+    {
+     "id": "st_ftp_up_fork",
+     "columns": 3434,
+     "mm": 12.4
+    }
+   ]
+  },
+  {
+   "step": 412,
+   "bench": "engine",
+   "title": "Screw in: oxygen pump upper fork bolt, 4 pieces with oxygen pump upper fork bolt washer",
+   "clear": "not proven: in this order it is blocked by the oxygen pump inlet housing and the inducer tunnel liner.",
+   "blocked_by": [
+    {
+     "id": "to_inlet_housing",
+     "columns": 14848,
+     "mm": 102.2
+    },
+    {
+     "id": "to_inducer_liner",
+     "columns": 8784,
+     "mm": 97.2
+    },
+    {
+     "id": "to_straightener",
+     "columns": 7740,
+     "mm": 97.2
+    },
+    {
+     "id": "to_inducer",
+     "columns": 5100,
+     "mm": 92.6
+    },
+    {
+     "id": "to_jacket_felt",
+     "columns": 4436,
+     "mm": 111.0
+    },
+    {
+     "id": "to_jacket_skin",
+     "columns": 4398,
+     "mm": 111.7
+    }
+   ]
+  },
+  {
+   "step": 414,
+   "bench": "engine",
+   "title": "Put in: oxygen valve support arm",
+   "clear": "not proven: in this order it is blocked by the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "st_cone",
+     "columns": 48,
+     "mm": 77.2
+    }
+   ]
+  },
+  {
+   "step": 417,
+   "bench": "engine",
+   "title": "Screw in: bypass valve arm foot bolt, 2 pieces with bypass valve arm foot bolt washer",
+   "clear": "not proven: in this order it is blocked by the bypass valve support arm.",
+   "blocked_by": [
+    {
+     "id": "st_tbv_arm",
+     "columns": 2196,
+     "mm": 47.6
+    }
+   ]
+  },
+  {
+   "step": 419,
+   "bench": "engine",
+   "title": "Screw in: methane valve arm foot bolt, 2 pieces with methane valve arm foot bolt washer",
+   "clear": "not proven: in this order it is blocked by the methane valve support arm and the igniter box bracket.",
+   "blocked_by": [
+    {
+     "id": "st_mfv_arm",
+     "columns": 1146,
+     "mm": 52.7
+    },
+    {
+     "id": "hw_ex1_bracket",
+     "columns": 856,
+     "mm": 30.9
+    },
+    {
+     "id": "hw_ex1_housing",
+     "columns": 556,
+     "mm": 33.4
+    },
+    {
+     "id": "hw_ex1_bolt2",
+     "columns": 418,
+     "mm": 33.6
+    }
+   ]
+  },
+  {
+   "step": 421,
+   "bench": "engine",
+   "title": "Screw in: oxygen valve arm foot bolt, 2 pieces with oxygen valve arm foot bolt washer",
+   "clear": "not proven: in this order it is blocked by the oxygen valve support arm and the igniter box housing.",
+   "blocked_by": [
+    {
+     "id": "st_mov_arm",
+     "columns": 1866,
+     "mm": 54.8
+    },
+    {
+     "id": "hw_ex2_housing",
+     "columns": 1100,
+     "mm": 33.3
+    },
+    {
+     "id": "hw_ex2_bracket",
+     "columns": 684,
+     "mm": 30.4
+    },
+    {
+     "id": "hw_ex2_bolt4",
+     "columns": 508,
+     "mm": 35.8
+    },
+    {
+     "id": "hw_ex2_lid",
+     "columns": 54,
+     "mm": 29.4
+    },
+    {
+     "id": "hw_ex2_socket",
+     "columns": 20,
+     "mm": 21.8
+    }
+   ]
+  },
+  {
+   "step": 426,
+   "bench": "engine",
+   "title": "Valve stays: 2 finished bodies arrive",
+   "clear": "not proven: in this order it is blocked by the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "st_cone",
+     "columns": 1664,
+     "mm": 21.8
+    }
+   ]
+  },
+  {
+   "step": 430,
+   "bench": "engine",
+   "title": "Put in: oxygen valve stay hinge pin",
+   "clear": "not proven: in this order it is blocked by the oxygen pump bearing and seal housing and the helium purge tube.",
+   "blocked_by": [
+    {
+     "id": "to_seal_housing",
+     "columns": 8118,
+     "mm": 140.8
+    },
+    {
+     "id": "to_he_tube",
+     "columns": 1714,
+     "mm": 108.4
+    },
+    {
+     "id": "to_he_fitting",
+     "columns": 1246,
+     "mm": 106.1
+    },
+    {
+     "id": "to_ox_tube",
+     "columns": 1110,
+     "mm": 136.6
+    },
+    {
+     "id": "to_ox_fitting",
+     "columns": 718,
+     "mm": 140.1
+    }
+   ]
+  },
+  {
+   "step": 590,
+   "bench": "engine",
+   "title": "Screw in: bypass valve arm bolt, 2 pieces with bypass valve arm bolt washer",
+   "clear": "not proven: in this order it is blocked by the turbine bypass valve body and the bypass valve support arm.",
+   "blocked_by": [
+    {
+     "id": "vb_body",
+     "columns": 3078,
+     "mm": 57.6
+    },
+    {
+     "id": "st_tbv_arm",
+     "columns": 1306,
+     "mm": 42.6
+    },
+    {
+     "id": "st_shield2_sheet",
+     "columns": 500,
+     "mm": 189.4
+    },
+    {
+     "id": "st_shield2_felt",
+     "columns": 372,
+     "mm": 172.8
+    },
+    {
+     "id": "st_shield2_foil",
+     "columns": 216,
+     "mm": 173.0
+    },
+    {
+     "id": "vb_plug",
+     "columns": 94,
+     "mm": 38.2
+    }
+   ]
+  },
+  {
+   "step": 591,
+   "bench": "engine",
+   "title": "Screw in: methane valve arm bolt, 4 pieces with methane valve arm bolt washer",
+   "clear": "not proven: in this order it is blocked by the methane valve support arm.",
+   "blocked_by": [
+    {
+     "id": "st_mfv_arm",
+     "columns": 2,
+     "mm": 5.8
+    }
+   ]
+  },
+  {
+   "step": 593,
+   "bench": "engine",
+   "title": "Screw in: oxygen valve arm bolt, 2 pieces with oxygen valve arm bolt washer",
+   "clear": "not proven: in this order it is blocked by the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "st_cone",
+     "columns": 1650,
+     "mm": 282.4
+    }
+   ]
+  },
+  {
+   "step": 594,
+   "bench": "engine",
+   "title": "Put in: plug return clamp joint seal ring",
+   "clear": "not proven: in this order it is blocked by the turbine inlet housing.",
+   "blocked_by": [
+    {
+     "id": "tf_turbine_housing",
+     "columns": 1910,
+     "mm": 227.0
+    }
+   ]
+  },
+  {
+   "step": 607,
+   "bench": "engine",
+   "title": "Cold methane feed pipes: arrives as one body",
+   "clear": "not proven: in this order it is blocked by the plug feed clamp joint seal ring.",
+   "blocked_by": [
+    {
+     "id": "ln_vf_seal",
+     "columns": 486,
+     "mm": 1.3
+    }
+   ]
+  },
+  {
+   "step": 680,
+   "bench": "engine",
+   "title": "Put in: plug return clamp joint clamp half",
+   "clear": "not proven: in this order it is blocked by the plug skin, middle and the shoulder frame ring.",
+   "blocked_by": [
+    {
+     "id": "pl_liner_plug",
+     "columns": 15772,
+     "mm": 307.5
+    },
+    {
+     "id": "pl_frame_shoulder",
+     "columns": 12958,
+     "mm": 226.4
+    },
+    {
+     "id": "pl_shell_plug",
+     "columns": 11642,
+     "mm": 297.3
+    },
+    {
+     "id": "pl_frame_mid",
+     "columns": 10456,
+     "mm": 267.6
+    },
+    {
+     "id": "pl_frame_deck",
+     "columns": 10372,
+     "mm": 167.9
+    },
+    {
+     "id": "pl_frame_upper",
+     "columns": 9810,
+     "mm": 198.1
+    }
+   ]
+  },
+  {
+   "step": 681,
+   "bench": "engine",
+   "title": "Put in: plug feed clamp joint clamp half",
+   "clear": "not proven: in this order it is blocked by the plug skin, middle and the plug backing shell, middle.",
+   "blocked_by": [
+    {
+     "id": "pl_liner_plug",
+     "columns": 20600,
+     "mm": 307.5
+    },
+    {
+     "id": "pl_shell_plug",
+     "columns": 15914,
+     "mm": 296.6
+    },
+    {
+     "id": "pl_frame_mid",
+     "columns": 14800,
+     "mm": 267.6
+    },
+    {
+     "id": "pl_frame_deck",
+     "columns": 11994,
+     "mm": 164.9
+    },
+    {
+     "id": "pl_frame_upper",
+     "columns": 11030,
+     "mm": 195.9
+    },
+    {
+     "id": "pl_frame_shoulder",
+     "columns": 8872,
+     "mm": 223.9
+    }
+   ]
+  },
+  {
+   "step": 682,
+   "bench": "engine",
+   "title": "Put in: plug feed clamp joint clamp half",
+   "clear": "not proven: in this order it is blocked by the plug feed clamp joint first lip and the plug feed clamp joint second lip.",
+   "blocked_by": [
+    {
+     "id": "ln_vf_lip1",
+     "columns": 4098,
+     "mm": 42.2
+    },
+    {
+     "id": "ln_vf_lip2",
+     "columns": 3308,
+     "mm": 42.2
+    },
+    {
+     "id": "st_cone",
+     "columns": 1778,
+     "mm": 96.1
+    },
+    {
+     "id": "ln_vf_seal",
+     "columns": 784,
+     "mm": 38.9
+    }
+   ]
+  },
+  {
+   "step": 683,
+   "bench": "engine",
+   "title": "Put in: plug return clamp joint clamp half",
+   "clear": "not proven: in this order it is blocked by the turbine bypass supply line and the plug return clamp joint first lip.",
+   "blocked_by": [
+    {
+     "id": "ln_ba_pipe2",
+     "columns": 8854,
+     "mm": 162.1
+    },
+    {
+     "id": "ln_vr_lip1",
+     "columns": 5432,
+     "mm": 49.0
+    },
+    {
+     "id": "st_cone",
+     "columns": 4984,
+     "mm": 77.1
+    },
+    {
+     "id": "ln_vr_lip2",
+     "columns": 4422,
+     "mm": 49.0
+    },
+    {
+     "id": "ln_vr_seal",
+     "columns": 1014,
+     "mm": 45.3
+    }
+   ]
+  },
+  {
+   "step": 686,
+   "bench": "engine",
+   "title": "Screw in: plug return clamp joint clamp bolt, 2 pieces",
+   "clear": "not proven: in this order it is blocked by the thrust cone and the gimbal post.",
+   "blocked_by": [
+    {
+     "id": "st_cone",
+     "columns": 2640,
+     "mm": 142.5
+    },
+    {
+     "id": "st_gimbal_post",
+     "columns": 1468,
+     "mm": 223.8
+    },
+    {
+     "id": "st_gimbal_socket",
+     "columns": 1466,
+     "mm": 273.7
+    },
+    {
+     "id": "st_liner_up",
+     "columns": 1372,
+     "mm": 255.2
+    },
+    {
+     "id": "st_gimbal_ball",
+     "columns": 1136,
+     "mm": 253.2
+    },
+    {
+     "id": "st_liner_lo",
+     "columns": 1110,
+     "mm": 241.3
+    }
+   ]
+  },
+  {
+   "step": 728,
+   "bench": "engine",
+   "title": "Screw in: injector methane inlet joint nut, 6 pieces",
+   "clear": "not proven: in this order it is blocked by the warm methane ring manifold and the warm methane collector ring, section.",
+   "blocked_by": [
+    {
+     "id": "in_methane_scroll",
+     "columns": 2578,
+     "mm": 34.1
+    },
+    {
+     "id": "ch_ring_out_2",
+     "columns": 2576,
+     "mm": 78.4
+    },
+    {
+     "id": "ch_ring_in_2",
+     "columns": 2324,
+     "mm": 125.1
+    },
+    {
+     "id": "in_outer_housing",
+     "columns": 278,
+     "mm": 33.1
+    },
+    {
+     "id": "ch_flange",
+     "columns": 276,
+     "mm": 45.1
+    },
+    {
+     "id": "ch_nut01",
+     "columns": 148,
+     "mm": 24.1
+    }
+   ]
+  },
+  {
+   "step": 730,
+   "bench": "engine",
+   "title": "Screw in: injector methane inlet joint bolt, 10 pieces",
+   "clear": "FAULT: does not pass. With the pipe in place it can be drawn out only 3.0 mm before it meets the injector feed second collar; its shank is 20.7 mm long.",
+   "blocked_by": [
+    {
+     "id": "ln_io_bellows",
+     "columns": 23444,
+     "mm": 366.1
+    },
+    {
+     "id": "to_seal_housing",
+     "columns": 9352,
+     "mm": 204.8
+    },
+    {
+     "id": "ln_sw_bellows",
+     "columns": 7624,
+     "mm": 53.4
+    },
+    {
+     "id": "to_inlet_housing",
+     "columns": 7344,
+     "mm": 297.8
+    },
+    {
+     "id": "in_methane_scroll",
+     "columns": 6818,
+     "mm": 53.2
+    },
+    {
+     "id": "to_turbine_housing",
+     "columns": 6738,
+     "mm": 146.8
+    }
+   ]
+  },
+  {
+   "step": 732,
+   "bench": "engine",
+   "title": "Screw in: injector oxygen inlet joint bolt, 2 pieces",
+   "clear": "FAULT: does not pass. With the pipe in place it can be drawn out only 16.5 mm before it meets the oxygen valve to injector line; its shank is 17.3 mm long.",
+   "blocked_by": [
+    {
+     "id": "ln_ob_pipe",
+     "columns": 2432,
+     "mm": 73.9
+    }
+   ]
+  },
+  {
+   "step": 735,
+   "bench": "engine",
+   "title": "Screw in: methane turbine outlet joint bolt",
+   "clear": "not proven: in this order it is blocked by the warm methane ring manifold and the warm methane collector ring, section.",
+   "blocked_by": [
+    {
+     "id": "in_methane_scroll",
+     "columns": 1828,
+     "mm": 97.5
+    },
+    {
+     "id": "ch_ring_out_4",
+     "columns": 1524,
+     "mm": 151.4
+    },
+    {
+     "id": "ch_ring_in_4",
+     "columns": 550,
+     "mm": 200.5
+    }
+   ]
+  },
+  {
+   "step": 736,
+   "bench": "engine",
+   "title": "Screw in: oxygen turbine outlet joint bolt, 10 pieces",
+   "clear": "FAULT: does not pass. With the pipe in place it can be drawn out only 3.0 mm before it meets the injector feed first collar; its shank is 20.7 mm long.",
+   "blocked_by": [
+    {
+     "id": "ln_io_bellows",
+     "columns": 23486,
+     "mm": 305.3
+    },
+    {
+     "id": "to_seal_housing",
+     "columns": 13284,
+     "mm": 143.3
+    },
+    {
+     "id": "to_inlet_housing",
+     "columns": 8846,
+     "mm": 236.3
+    },
+    {
+     "id": "to_turbine_housing",
+     "columns": 7924,
+     "mm": 85.3
+    },
+    {
+     "id": "to_exhaust_housing",
+     "columns": 5792,
+     "mm": 29.2
+    },
+    {
+     "id": "to_jacket_felt",
+     "columns": 4434,
+     "mm": 220.9
+    }
+   ]
+  },
+  {
+   "step": 737,
+   "bench": "engine",
+   "title": "Screw in: methane turbine outlet joint nut, 8 pieces",
+   "clear": "not proven: in this order it is blocked by the methane inlet line bellows and the centre bearing housing.",
+   "blocked_by": [
+    {
+     "id": "ln_if_bellows",
+     "columns": 14892,
+     "mm": 286.2
+    },
+    {
+     "id": "tf_centre_housing",
+     "columns": 5068,
+     "mm": 119.1
+    },
+    {
+     "id": "tf_inlet_housing",
+     "columns": 4954,
+     "mm": 217.1
+    },
+    {
+     "id": "tf_exhaust_housing",
+     "columns": 4250,
+     "mm": 19.1
+    },
+    {
+     "id": "tf_nozzle_ring",
+     "columns": 3580,
+     "mm": 50.6
+    },
+    {
+     "id": "tf_impeller1",
+     "columns": 2904,
+     "mm": 178.3
+    }
+   ]
+  },
+  {
+   "step": 738,
+   "bench": "engine",
+   "title": "Screw in: oxygen turbine outlet joint nut, 10 pieces",
+   "clear": "not proven: in this order it is blocked by the oxygen inlet line bellows and the oxygen pump bearing and seal housing.",
+   "blocked_by": [
+    {
+     "id": "ln_io_bellows",
+     "columns": 16208,
+     "mm": 286.2
+    },
+    {
+     "id": "to_seal_housing",
+     "columns": 9902,
+     "mm": 124.1
+    },
+    {
+     "id": "to_inlet_housing",
+     "columns": 6924,
+     "mm": 217.1
+    },
+    {
+     "id": "to_turbine_housing",
+     "columns": 6032,
+     "mm": 66.1
+    },
+    {
+     "id": "to_impeller",
+     "columns": 3476,
+     "mm": 144.1
+    },
+    {
+     "id": "to_jacket_felt",
+     "columns": 2800,
+     "mm": 201.7
+    }
+   ]
+  },
+  {
+   "step": 741,
+   "bench": "engine",
+   "title": "Screw in: bypass valve inlet joint nut, 5 pieces",
+   "clear": "not proven: in this order it is blocked by the turbine bypass valve body and the turbine bypass return line.",
+   "blocked_by": [
+    {
+     "id": "vb_body",
+     "columns": 1716,
+     "mm": 51.4
+    },
+    {
+     "id": "ln_bb_pipe",
+     "columns": 1264,
+     "mm": 102.8
+    },
+    {
+     "id": "ln_j_tbv_out_flange",
+     "columns": 608,
+     "mm": 56.1
+    },
+    {
+     "id": "vb_bonnet",
+     "columns": 502,
+     "mm": 38.0
+    },
+    {
+     "id": "vb_bonnet_seal",
+     "columns": 172,
+     "mm": 35.0
+    },
+    {
+     "id": "vb_motor_bolt1",
+     "columns": 100,
+     "mm": 36.4
+    }
+   ]
+  },
+  {
+   "step": 744,
+   "bench": "engine",
+   "title": "Screw in: bypass valve outlet joint nut, 3 pieces",
+   "clear": "not proven: in this order it is blocked by the bypass valve outlet joint bolt.",
+   "blocked_by": [
+    {
+     "id": "ln_j_tbv_out_bolt01",
+     "columns": 632,
+     "mm": 16.6
+    },
+    {
+     "id": "ln_j_tbv_out_bolt02",
+     "columns": 632,
+     "mm": 16.6
+    },
+    {
+     "id": "ln_j_tbv_out_bolt06",
+     "columns": 632,
+     "mm": 16.6
+    },
+    {
+     "id": "ln_j_tbv_out_flange",
+     "columns": 608,
+     "mm": 13.0
+    },
+    {
+     "id": "vb_body",
+     "columns": 600,
+     "mm": 8.4
+    },
+    {
+     "id": "ln_j_tbv_out_seal",
+     "columns": 22,
+     "mm": 6.6
+    }
+   ]
+  },
+  {
+   "step": 747,
+   "bench": "engine",
+   "title": "Screw in: main methane valve outlet joint bolt, 3 pieces",
+   "clear": "FAULT: does not pass. With the pipe in place it can be drawn out only 7.6 mm before it meets the methane feed branch; its shank is 17.2 mm long.",
+   "blocked_by": [
+    {
+     "id": "ln_tee",
+     "columns": 2430,
+     "mm": 55.7
+    },
+    {
+     "id": "ln_fo_pipe2",
+     "columns": 2414,
+     "mm": 130.5
+    }
+   ]
+  },
+  {
+   "step": 752,
+   "bench": "engine",
+   "title": "Screw in: main oxygen valve outlet joint bolt, 3 pieces",
+   "clear": "FAULT: does not pass. With the pipe in place it can be drawn out only 6.7 mm before it meets the oxygen valve to injector line; its shank is 17.2 mm long.",
+   "blocked_by": [
+    {
+     "id": "ln_ob_pipe",
+     "columns": 3040,
+     "mm": 71.6
+    }
+   ]
+  },
+  {
+   "step": 754,
+   "bench": "engine",
+   "title": "Screw in: main methane valve outlet joint nut, 8 pieces",
+   "clear": "not proven: in this order it is blocked by the main methane valve body and the methane pump to main valve line.",
+   "blocked_by": [
+    {
+     "id": "vf_body",
+     "columns": 5260,
+     "mm": 58.2
+    },
+    {
+     "id": "ln_fa_pipe",
+     "columns": 3552,
+     "mm": 116.1
+    },
+    {
+     "id": "ln_j_mfv_in_flange",
+     "columns": 1760,
+     "mm": 64.0
+    },
+    {
+     "id": "vf_poppet",
+     "columns": 1048,
+     "mm": 38.2
+    },
+    {
+     "id": "st_mfv_pad_bolt02",
+     "columns": 344,
+     "mm": 20.7
+    },
+    {
+     "id": "st_mfv_pad_bolt04",
+     "columns": 344,
+     "mm": 36.7
+    }
+   ]
+  },
+  {
+   "step": 755,
+   "bench": "engine",
+   "title": "Screw in: main oxygen valve outlet joint nut, 8 pieces",
+   "clear": "not proven: in this order it is blocked by the main oxygen valve body and the oxygen pump to main valve line.",
+   "blocked_by": [
+    {
+     "id": "vo_body",
+     "columns": 5288,
+     "mm": 58.2
+    },
+    {
+     "id": "ln_oa_pipe",
+     "columns": 3552,
+     "mm": 118.6
+    },
+    {
+     "id": "vo_bonnet",
+     "columns": 1992,
+     "mm": 43.1
+    },
+    {
+     "id": "ln_j_mov_in_flange",
+     "columns": 1760,
+     "mm": 64.0
+    },
+    {
+     "id": "ln_j_mov_out_flange",
+     "columns": 1760,
+     "mm": 16.2
+    },
+    {
+     "id": "ln_j_mov_out_bolt06",
+     "columns": 1730,
+     "mm": 20.8
+    }
+   ]
+  },
+  {
+   "step": 759,
+   "bench": "engine",
+   "title": "Screw in: methane turbine inlet joint bolt, 2 pieces",
+   "clear": "FAULT: does not pass. With the pipe in place it can be drawn out only 15.4 mm before it meets the methane turbine inlet line; its shank is 20.7 mm long.",
+   "blocked_by": [
+    {
+     "id": "ln_ft_pipe2",
+     "columns": 3456,
+     "mm": 82.1
+    }
+   ]
+  },
+  {
+   "step": 762,
+   "bench": "engine",
+   "title": "Screw in: methane turbine inlet joint nut, 3 pieces",
+   "clear": "not proven: in this order it is blocked by the turbine inlet housing and the turbine outlet housing.",
+   "blocked_by": [
+    {
+     "id": "tf_turbine_housing",
+     "columns": 2664,
+     "mm": 96.9
+    },
+    {
+     "id": "tf_exhaust_housing",
+     "columns": 1882,
+     "mm": 94.8
+    },
+    {
+     "id": "tf_outlet_bolt10",
+     "columns": 554,
+     "mm": 70.0
+    },
+    {
+     "id": "tf_outlet_bolt09",
+     "columns": 550,
+     "mm": 55.0
+    },
+    {
+     "id": "tf_outlet_bolt11",
+     "columns": 550,
+     "mm": 84.1
+    },
+    {
+     "id": "tf_ring_j4",
+     "columns": 26,
+     "mm": 74.7
+    }
+   ]
+  },
+  {
+   "step": 765,
+   "bench": "engine",
+   "title": "Screw in: oxygen turbine inlet joint bolt",
+   "clear": "FAULT: does not pass. With the pipe in place it can be drawn out only 18.2 mm before it meets the turbine crossover duct, second half; its shank is 20.7 mm long.",
+   "blocked_by": [
+    {
+     "id": "ln_xb_pipe2",
+     "columns": 3472,
+     "mm": 92.3
+    }
+   ]
+  },
+  {
+   "step": 767,
+   "bench": "engine",
+   "title": "Screw in: oxygen turbine inlet joint nut, 2 pieces",
+   "clear": "not proven: in this order it is blocked by the turbine crossover duct, second half and the oxygen turbine inlet joint flange.",
+   "blocked_by": [
+    {
+     "id": "ln_xb_pipe2",
+     "columns": 2576,
+     "mm": 91.5
+    },
+    {
+     "id": "ln_j_ot_in_flange",
+     "columns": 1288,
+     "mm": 19.5
+    },
+    {
+     "id": "to_turbine_housing",
+     "columns": 1288,
+     "mm": 12.6
+    },
+    {
+     "id": "ln_j_ot_in_bolt05",
+     "columns": 1280,
+     "mm": 24.9
+    },
+    {
+     "id": "ln_j_ot_in_bolt06",
+     "columns": 1272,
+     "mm": 24.9
+    }
+   ]
+  },
+  {
+   "step": 769,
+   "bench": "engine",
+   "title": "Screw in: main methane valve inlet joint nut, 8 pieces",
+   "clear": "not proven: in this order it is blocked by the methane pump to main valve line and the main methane valve inlet joint flange.",
+   "blocked_by": [
+    {
+     "id": "ln_fa_pipe",
+     "columns": 3540,
+     "mm": 68.1
+    },
+    {
+     "id": "ln_j_mfv_in_flange",
+     "columns": 1760,
+     "mm": 16.2
+    },
+    {
+     "id": "vf_body",
+     "columns": 1708,
+     "mm": 10.5
+    }
+   ]
+  },
+  {
+   "step": 770,
+   "bench": "engine",
+   "title": "Screw in: main oxygen valve inlet joint nut, 8 pieces",
+   "clear": "not proven: in this order it is blocked by the oxygen pump to main valve line and the main oxygen valve inlet joint flange.",
+   "blocked_by": [
+    {
+     "id": "ln_oa_pipe",
+     "columns": 3540,
+     "mm": 70.6
+    },
+    {
+     "id": "ln_j_mov_in_flange",
+     "columns": 1760,
+     "mm": 16.2
+    },
+    {
+     "id": "vo_body",
+     "columns": 1708,
+     "mm": 10.5
+    }
+   ]
+  },
+  {
+   "step": 773,
+   "bench": "engine",
+   "title": "Screw in: main methane valve inlet joint bolt, 2 pieces",
+   "clear": "FAULT: does not pass. With the pipe in place it can be drawn out only 14.9 mm before it meets the methane pump to main valve line; its shank is 17.2 mm long.",
+   "blocked_by": [
+    {
+     "id": "ln_fa_pipe",
+     "columns": 2432,
+     "mm": 68.6
+    }
+   ]
+  },
+  {
+   "step": 777,
+   "bench": "engine",
+   "title": "Screw in: main oxygen valve inlet joint bolt, 2 pieces",
+   "clear": "FAULT: does not pass. With the pipe in place it can be drawn out only 14.2 mm before it meets the oxygen pump to main valve line; its shank is 17.2 mm long.",
+   "blocked_by": [
+    {
+     "id": "ln_oa_pipe",
+     "columns": 2432,
+     "mm": 71.1
+    }
+   ]
+  },
+  {
+   "step": 786,
+   "bench": "engine",
+   "title": "Screw in: methane inlet line joint nut, 5 pieces",
+   "clear": "not proven: in this order it is blocked by the methane inlet line bellows and the methane inlet line joint flange.",
+   "blocked_by": [
+    {
+     "id": "ln_if_bellows",
+     "columns": 5362,
+     "mm": 80.8
+    },
+    {
+     "id": "ln_j_fp_in_flange",
+     "columns": 1288,
+     "mm": 19.5
+    },
+    {
+     "id": "ln_if_tank_flange",
+     "columns": 1288,
+     "mm": 108.6
+    },
+    {
+     "id": "tf_inlet_housing",
+     "columns": 1288,
+     "mm": 12.6
+    },
+    {
+     "id": "ln_if_top_yoke",
+     "columns": 990,
+     "mm": 90.7
+    },
+    {
+     "id": "st_saddle_f_in",
+     "columns": 966,
+     "mm": 92.6
+    }
+   ]
+  },
+  {
+   "step": 787,
+   "bench": "engine",
+   "title": "Screw in: oxygen inlet line joint nut, 10 pieces",
+   "clear": "not proven: in this order it is blocked by the oxygen inlet line bellows and the oxygen inlet line lower swivel yoke.",
+   "blocked_by": [
+    {
+     "id": "ln_io_bellows",
+     "columns": 10710,
+     "mm": 80.8
+    },
+    {
+     "id": "ln_io_low_yoke",
+     "columns": 2592,
+     "mm": 38.7
+    },
+    {
+     "id": "ln_j_op_in_flange",
+     "columns": 2552,
+     "mm": 19.5
+    },
+    {
+     "id": "ln_io_tank_flange",
+     "columns": 2552,
+     "mm": 108.6
+    },
+    {
+     "id": "to_inlet_housing",
+     "columns": 2552,
+     "mm": 12.6
+    },
+    {
+     "id": "ln_io_top_yoke",
+     "columns": 1998,
+     "mm": 90.7
+    }
+   ]
+  },
+  {
+   "step": 788,
+   "bench": "engine",
+   "title": "Screw in: methane inlet line joint bolt, 10 pieces",
+   "clear": "FAULT: does not pass. With the pipe in place it can be drawn out only 15.6 mm before it meets the methane inlet line bellows; its shank is 20.7 mm long.",
+   "blocked_by": [
+    {
+     "id": "ln_if_bellows",
+     "columns": 10822,
+     "mm": 81.0
+    },
+    {
+     "id": "ln_if_low_yoke",
+     "columns": 3384,
+     "mm": 38.2
+    },
+    {
+     "id": "st_saddle_f_in",
+     "columns": 2768,
+     "mm": 93.8
+    },
+    {
+     "id": "ln_if_top_yoke",
+     "columns": 2594,
+     "mm": 91.9
+    },
+    {
+     "id": "ln_if_tank_flange",
+     "columns": 2408,
+     "mm": 89.1
+    },
+    {
+     "id": "ln_if_foil",
+     "columns": 1196,
+     "mm": 85.4
+    }
+   ]
+  },
+  {
+   "step": 789,
+   "bench": "engine",
+   "title": "Screw in: oxygen inlet line joint bolt, 10 pieces",
+   "clear": "FAULT: does not pass. With the pipe in place it can be drawn out only 15.6 mm before it meets the oxygen inlet line bellows; its shank is 20.7 mm long.",
+   "blocked_by": [
+    {
+     "id": "ln_io_bellows",
+     "columns": 10780,
+     "mm": 81.0
+    },
+    {
+     "id": "ln_io_low_yoke",
+     "columns": 3384,
+     "mm": 38.2
+    },
+    {
+     "id": "st_saddle_o_in",
+     "columns": 2768,
+     "mm": 93.8
+    },
+    {
+     "id": "ln_io_top_yoke",
+     "columns": 2594,
+     "mm": 91.9
+    },
+    {
+     "id": "ln_io_tank_flange",
+     "columns": 2408,
+     "mm": 89.1
+    },
+    {
+     "id": "ln_io_jacket",
+     "columns": 2292,
+     "mm": 85.4
+    }
+   ]
+  },
+  {
+   "step": 797,
+   "bench": "engine",
+   "title": "Put in: outer wall methane feed line, methane service plate arm",
+   "clear": "not proven: in this order it is blocked by the outer wall methane feed line and the outer wall methane feed line, methane service plate arm cushion.",
+   "blocked_by": [
+    {
+     "id": "ln_fo_pipe2",
+     "columns": 10948,
+     "mm": 37.1
+    },
+    {
+     "id": "ln_fo_arm_pm_cushion",
+     "columns": 4024,
+     "mm": 14.6
+    }
+   ]
+  },
+  {
+   "step": 798,
+   "bench": "engine",
+   "title": "Put in: turbine crossover duct, second half, rear service plate arm",
+   "clear": "not proven: in this order it is blocked by the turbine crossover duct, second half and the turbine crossover duct, second half, rear service plate arm cushion.",
+   "blocked_by": [
+    {
+     "id": "ln_xb_pipe1",
+     "columns": 21710,
+     "mm": 43.3
+    },
+    {
+     "id": "ln_xb_arm_ps_cushion",
+     "columns": 14087,
+     "mm": 44.5
+    }
+   ]
+  },
+  {
+   "step": 799,
+   "bench": "engine",
+   "title": "Put in: oxygen valve to injector line, oxygen service plate arm",
+   "clear": "not proven: in this order it is blocked by the oxygen valve to injector line and the oxygen valve to injector line, oxygen service plate arm cushion.",
+   "blocked_by": [
+    {
+     "id": "ln_ob_pipe",
+     "columns": 10351,
+     "mm": 52.6
+    },
+    {
+     "id": "ln_ob_arm_po_cushion",
+     "columns": 4400,
+     "mm": 13.6
+    }
+   ]
+  },
+  {
+   "step": 801,
+   "bench": "engine",
+   "title": "Put in: turbine crossover duct, first half, tie to the warm riser",
+   "clear": "not proven: in this order it is blocked by the turbine crossover duct, first half and the outer wall warm methane riser.",
+   "blocked_by": [
+    {
+     "id": "ln_xa_pipe2",
+     "columns": 30506,
+     "mm": 71.2
+    },
+    {
+     "id": "ln_ro_pipe1",
+     "columns": 15492,
+     "mm": 63.0
+    },
+    {
+     "id": "ln_xa_tie_riser_cushion",
+     "columns": 10640,
+     "mm": 36.1
+    },
+    {
+     "id": "ln_xa_tie_riser_cushion2",
+     "columns": 7824,
+     "mm": 17.5
+    }
+   ]
+  },
+  {
+   "step": 802,
+   "bench": "engine",
+   "title": "Put in: turbine bypass return line, tie to the crossover duct",
+   "clear": "not proven: in this order it is blocked by the turbine crossover duct, second half and the turbine bypass return line, tie to the crossover duct second cushion.",
+   "blocked_by": [
+    {
+     "id": "ln_xb_pipe1",
+     "columns": 23270,
+     "mm": 56.8
+    },
+    {
+     "id": "ln_bb_tie_cross_cushion2",
+     "columns": 11652,
+     "mm": 23.3
+    },
+    {
+     "id": "ln_bb_pipe",
+     "columns": 9714,
+     "mm": 24.8
+    },
+    {
+     "id": "ln_bb_tie_cross_cushion",
+     "columns": 6818,
+     "mm": 25.2
+    }
+   ]
+  },
+  {
+   "step": 811,
+   "bench": "engine",
+   "title": "Oxygen line bleed tube tube with its nuts",
+   "clear": "not proven: in this order it is blocked by the oxygen valve to injector line.",
+   "blocked_by": [
+    {
+     "id": "ln_ob_pipe",
+     "columns": 9643,
+     "mm": 65.6
+    }
+   ]
+  },
+  {
+   "step": 815,
+   "bench": "engine",
+   "title": "Put in: methane drain tube clamp, upper half",
+   "clear": "not proven: in this order it is blocked by the methane line drain tube, fitting and the methane branch drain tube, fitting.",
+   "blocked_by": [
+    {
+     "id": "ln_d1_fitting2",
+     "columns": 1080,
+     "mm": 25.0
+    },
+    {
+     "id": "ln_d2_fitting2",
+     "columns": 1078,
+     "mm": 25.0
+    },
+    {
+     "id": "ln_d3_fitting2",
+     "columns": 1070,
+     "mm": 25.0
+    },
+    {
+     "id": "ln_d4_fitting2",
+     "columns": 1068,
+     "mm": 25.0
+    }
+   ]
+  },
+  {
+   "step": 816,
+   "bench": "engine",
+   "title": "Put in: methane drain tube clamp, lower half",
+   "clear": "not proven: in this order it is blocked by the methane line drain tube.",
+   "blocked_by": [
+    {
+     "id": "ln_d1_pipe",
+     "columns": 2586,
+     "mm": 24.7
+    }
+   ]
+  },
+  {
+   "step": 817,
+   "bench": "engine",
+   "title": "Put in: rear tube clamp, upper half",
+   "clear": "not proven: in this order it is blocked by the crossover vent tube, fitting and the riser drain tube, fitting.",
+   "blocked_by": [
+    {
+     "id": "ln_s2_fitting2",
+     "columns": 1082,
+     "mm": 25.0
+    },
+    {
+     "id": "ln_s1_fitting2",
+     "columns": 1076,
+     "mm": 25.0
+    }
+   ]
+  },
+  {
+   "step": 818,
+   "bench": "engine",
+   "title": "Put in: rear tube clamp, lower half",
+   "clear": "not proven: in this order it is blocked by the crossover vent tube.",
+   "blocked_by": [
+    {
+     "id": "ln_s2_pipe",
+     "columns": 1338,
+     "mm": 30.4
+    }
+   ]
+  },
+  {
+   "step": 837,
+   "bench": "engine",
+   "title": "Screw in: rear service plate arm bolt",
+   "clear": "not proven: in this order it is blocked by the crossover first collar and the crossover bellows.",
+   "blocked_by": [
+    {
+     "id": "ln_xw_collar1",
+     "columns": 1748,
+     "mm": 102.0
+    },
+    {
+     "id": "ln_xw_bellows",
+     "columns": 1748,
+     "mm": 109.9
+    },
+    {
+     "id": "ln_xw_rod1_nut2",
+     "columns": 252,
+     "mm": 119.9
+    },
+    {
+     "id": "ln_xw_rod1",
+     "columns": 248,
+     "mm": 118.3
+    },
+    {
+     "id": "ln_xb_arm_ps",
+     "columns": 28,
+     "mm": 8.7
+    }
+   ]
+  },
+  {
+   "step": 839,
+   "bench": "engine",
+   "title": "Screw in: oxygen service plate arm bolt",
+   "clear": "not proven: in this order it is blocked by the oxygen service plate arm nut and the oxygen valve to injector line, oxygen service plate arm.",
+   "blocked_by": [
+    {
+     "id": "ln_po_armnut1",
+     "columns": 632,
+     "mm": 15.4
+    },
+    {
+     "id": "ln_ob_arm_po",
+     "columns": 600,
+     "mm": 8.6
+    },
+    {
+     "id": "ln_po_plate",
+     "columns": 600,
+     "mm": 11.6
+    }
+   ]
+  },
+  {
+   "step": 844,
+   "bench": "engine",
+   "title": "Screw in: turbine bypass return line, tie to the crossover duct second bolt",
+   "clear": "not proven: in this order it is blocked by the bypass valve inlet joint flange and the turbine bypass return line, tie to the crossover duct.",
+   "blocked_by": [
+    {
+     "id": "ln_j_tbv_in_flange",
+     "columns": 2172,
+     "mm": 82.4
+    },
+    {
+     "id": "ln_bb_tie_cross",
+     "columns": 2032,
+     "mm": 12.6
+    },
+    {
+     "id": "vb_body",
+     "columns": 1792,
+     "mm": 83.0
+    },
+    {
+     "id": "ln_j_tbv_in_seal",
+     "columns": 648,
+     "mm": 77.6
+    },
+    {
+     "id": "ln_j_tbv_in_bolt06",
+     "columns": 248,
+     "mm": 78.5
+    },
+    {
+     "id": "ln_j_tbv_in_bolt04",
+     "columns": 210,
+     "mm": 53.4
+    }
+   ]
+  },
+  {
+   "step": 850,
+   "bench": "engine",
+   "title": "Screw in: tank pressure line plate bolt",
+   "clear": "not proven: in this order it is blocked by the methane inlet line swivel ring.",
+   "blocked_by": [
+    {
+     "id": "ln_if_cross_ring",
+     "columns": 38,
+     "mm": 20.3
+    }
+   ]
+  },
+  {
+   "step": 852,
+   "bench": "engine",
+   "title": "Put in: right actuator bracket",
+   "clear": "not proven: in this order it is blocked by the bypass valve support arm.",
+   "blocked_by": [
+    {
+     "id": "st_tbv_arm",
+     "columns": 200,
+     "mm": 65.2
+    }
+   ]
+  },
+  {
+   "step": 856,
+   "bench": "engine",
+   "title": "Screw in: actuator bracket bolt, 2 pieces with actuator bracket bolt washer",
+   "clear": "not proven: in this order it is blocked by the turbine crossover duct, second half and the methane turbine inlet line.",
+   "blocked_by": [
+    {
+     "id": "ln_xb_pipe2",
+     "columns": 2702,
+     "mm": 148.6
+    },
+    {
+     "id": "ln_ft_pipe2",
+     "columns": 1032,
+     "mm": 133.0
+    },
+    {
+     "id": "ln_y",
+     "columns": 364,
+     "mm": 104.0
+    },
+    {
+     "id": "ln_ft_weld2",
+     "columns": 242,
+     "mm": 117.4
+    }
+   ]
+  },
+  {
+   "step": 860,
+   "bench": "engine",
+   "title": "Put in: right actuator upper pivot ball",
+   "clear": "not proven: in this order it is blocked by the vehicle bolt.",
+   "blocked_by": [
+    {
+     "id": "st_veh_bolt101",
+     "columns": 2270,
+     "mm": 40.4
+    }
+   ]
+  },
+  {
+   "step": 861,
+   "bench": "engine",
+   "title": "Put in: left actuator upper pivot ball",
+   "clear": "not proven: in this order it is blocked by the vehicle bolt.",
+   "blocked_by": [
+    {
+     "id": "st_veh_bolt201",
+     "columns": 2276,
+     "mm": 40.5
+    }
+   ]
+  },
+  {
+   "step": 891,
+   "bench": "engine",
+   "title": "Steering actuators: 2 finished bodies arrive",
+   "clear": "not proven: in this order it is blocked by the right actuator lower rod end ball and the left actuator lower rod end ball.",
+   "blocked_by": [
+    {
+     "id": "st_act1_race_lo",
+     "columns": 10054,
+     "mm": 24.9
+    },
+    {
+     "id": "st_act2_race_lo",
+     "columns": 10052,
+     "mm": 24.9
+    },
+    {
+     "id": "st_act1_race_up",
+     "columns": 10048,
+     "mm": 25.0
+    },
+    {
+     "id": "st_act2_race_up",
+     "columns": 10040,
+     "mm": 25.0
+    },
+    {
+     "id": "st_veh_bolt101",
+     "columns": 3678,
+     "mm": 46.1
+    },
+    {
+     "id": "st_veh_bolt201",
+     "columns": 3668,
+     "mm": 46.1
+    }
+   ]
+  },
+  {
+   "step": 894,
+   "bench": "engine",
+   "title": "Put in: right actuator lower hinge pin",
+   "clear": "not proven: in this order it is blocked by the oxygen pump turbine housing and the oxygen pump bearing and seal housing.",
+   "blocked_by": [
+    {
+     "id": "to_turbine_housing",
+     "columns": 16736,
+     "mm": 189.9
+    },
+    {
+     "id": "to_seal_housing",
+     "columns": 2150,
+     "mm": 148.2
+    },
+    {
+     "id": "to_seal_clamp",
+     "columns": 370,
+     "mm": 140.4
+    },
+    {
+     "id": "to_lab_me",
+     "columns": 242,
+     "mm": 115.5
+    },
+    {
+     "id": "to_turbine_screw04",
+     "columns": 54,
+     "mm": 78.1
+    },
+    {
+     "id": "to_turbine_screw13",
+     "columns": 54,
+     "mm": 136.3
+    }
+   ]
+  },
+  {
+   "step": 897,
+   "bench": "engine",
+   "title": "Put in: left actuator upper hinge pin",
+   "clear": "not proven: in this order it is blocked by the gimbal frame.",
+   "blocked_by": [
+    {
+     "id": "st_frame",
+     "columns": 86,
+     "mm": 33.5
+    }
+   ]
+  },
+  {
+   "step": 898,
+   "bench": "engine",
+   "title": "Put in: right actuator upper hinge pin",
+   "clear": "not proven: in this order it is blocked by the oxygen inlet line upper swivel yoke and the oxygen inlet line bellows.",
+   "blocked_by": [
+    {
+     "id": "ln_io_top_yoke",
+     "columns": 11632,
+     "mm": 159.3
+    },
+    {
+     "id": "ln_io_bellows",
+     "columns": 11632,
+     "mm": 166.6
+    },
+    {
+     "id": "ln_io_jacket",
+     "columns": 11632,
+     "mm": 172.0
+    },
+    {
+     "id": "ln_io_cross_ring",
+     "columns": 8788,
+     "mm": 180.6
+    },
+    {
+     "id": "ln_io_band2",
+     "columns": 1864,
+     "mm": 170.6
+    },
+    {
+     "id": "st_frame",
+     "columns": 92,
+     "mm": 33.4
+    }
+   ]
+  },
+  {
+   "step": 917,
+   "bench": "engine",
+   "title": "Screw in: clamp stud, 3 pieces",
+   "clear": "not proven: in this order it is blocked by the oxygen pump scroll housing and the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "to_volute",
+     "columns": 3368,
+     "mm": 163.6
+    },
+    {
+     "id": "st_cone",
+     "columns": 2526,
+     "mm": 185.7
+    },
+    {
+     "id": "to_inlet_housing",
+     "columns": 1276,
+     "mm": 131.3
+    },
+    {
+     "id": "to_impeller_shroud",
+     "columns": 1240,
+     "mm": 126.1
+    },
+    {
+     "id": "hw_ex1_socket",
+     "columns": 842,
+     "mm": 44.8
+    },
+    {
+     "id": "to_impeller",
+     "columns": 592,
+     "mm": 114.0
+    }
+   ]
+  },
+  {
+   "step": 919,
+   "bench": "engine",
+   "title": "Screw in: clamp stud nut, 6 pieces",
+   "clear": "not proven: in this order it is blocked by the pump scroll housing and the thrust cone.",
+   "blocked_by": [
+    {
+     "id": "tf_scroll_housing",
+     "columns": 4798,
+     "mm": 160.9
+    },
+    {
+     "id": "st_cone",
+     "columns": 4544,
+     "mm": 176.8
+    },
+    {
+     "id": "to_volute",
+     "columns": 4084,
+     "mm": 156.5
+    },
+    {
+     "id": "tf_impeller2",
+     "columns": 1748,
+     "mm": 116.2
+    },
+    {
+     "id": "ln_j_op_out_flange",
+     "columns": 1508,
+     "mm": 167.6
+    },
+    {
+     "id": "tf_scroll_vanes",
+     "columns": 1466,
+     "mm": 123.4
+    }
+   ]
+  },
+  {
+   "step": 983,
+   "bench": "engine",
+   "title": "Screw in: engine controller fixing bolt, 2 pieces",
+   "clear": "not proven: in this order it is blocked by the methane pump tie rod hinge pin and the oxygen pump tie rod hinge pin.",
+   "blocked_by": [
+    {
+     "id": "st_ftp_tie2_pin1",
+     "columns": 44,
+     "mm": 139.0
+    },
+    {
+     "id": "st_otp_tie1_pin1",
+     "columns": 40,
+     "mm": 33.9
+    }
+   ]
+  },
+  {
+   "step": 989,
+   "bench": "engine",
+   "title": "Temperature probes: 6 finished bodies arrive",
+   "clear": "not proven: in this order it is blocked by the upper transfer gallery and the plug skin, middle.",
+   "blocked_by": [
+    {
+     "id": "pl_gallery_upper",
+     "columns": 7876,
+     "mm": 64.0
+    },
+    {
+     "id": "pl_liner_plug",
+     "columns": 6792,
+     "mm": 102.8
+    },
+    {
+     "id": "pl_frame_upper",
+     "columns": 6054,
+     "mm": 21.6
+    },
+    {
+     "id": "pl_liner_shoulder",
+     "columns": 4796,
+     "mm": 53.9
+    },
+    {
+     "id": "pl_shell_plug",
+     "columns": 4300,
+     "mm": 172.4
+    },
+    {
+     "id": "pl_frame_shoulder",
+     "columns": 3704,
+     "mm": 53.4
+    }
+   ]
+  },
+  {
+   "step": 999,
+   "bench": "engine",
+   "title": "Pressure sensors: 8 finished bodies arrive",
+   "clear": "not proven: in this order it is blocked by the plug skin, middle and the plug backing shell, middle.",
+   "blocked_by": [
+    {
+     "id": "pl_liner_plug",
+     "columns": 13732,
+     "mm": 221.5
+    },
+    {
+     "id": "pl_shell_plug",
+     "columns": 10874,
+     "mm": 211.7
+    },
+    {
+     "id": "in_outer_housing",
+     "columns": 5692,
+     "mm": 48.2
+    },
+    {
+     "id": "pl_frame_mid",
+     "columns": 5532,
+     "mm": 173.1
+    },
+    {
+     "id": "pl_collector",
+     "columns": 4820,
+     "mm": 24.0
+    },
+    {
+     "id": "pl_frame_deck",
+     "columns": 4408,
+     "mm": 72.1
+    }
+   ]
+  },
+  {
+   "step": 1007,
+   "bench": "engine",
+   "title": "Vibration sensors: 3 finished bodies arrive",
+   "clear": "not proven: in this order it is blocked by the methane turbine inlet line and the warm methane collector.",
+   "blocked_by": [
+    {
+     "id": "ln_ft_pipe2",
+     "columns": 10532,
+     "mm": 149.6
+    },
+    {
+     "id": "ln_y",
+     "columns": 3848,
+     "mm": 114.5
+    },
+    {
+     "id": "ln_ro_pipe1",
+     "columns": 3506,
+     "mm": 71.5
+    },
+    {
+     "id": "hw_press14_nut",
+     "columns": 3158,
+     "mm": 124.9
+    },
+    {
+     "id": "to_inlet_housing",
+     "columns": 3148,
+     "mm": 23.0
+    },
+    {
+     "id": "hw_press14_cover",
+     "columns": 1812,
+     "mm": 118.7
+    }
+   ]
+  },
+  {
+   "step": 1026,
+   "bench": "engine",
+   "title": "Cable plugs for the controller: 5 finished bodies arrive",
+   "clear": "not proven: in this order it is blocked by the controller socket for the bypass valve and the rear sensors and the controller socket for the right steering motor.",
+   "blocked_by": [
+    {
+     "id": "hw_j_back_shell",
+     "columns": 6794,
+     "mm": 19.3
+    },
+    {
+     "id": "hw_j_actr_shell",
+     "columns": 6357,
+     "mm": 17.6
+    },
+    {
+     "id": "hw_j_actl_shell",
+     "columns": 6355,
+     "mm": 17.6
+    },
+    {
+     "id": "ln_tp_pipe",
+     "columns": 4654,
+     "mm": 138.5
+    },
+    {
+     "id": "hw_j_plug_shell",
+     "columns": 4582,
+     "mm": 14.4
+    },
+    {
+     "id": "hw_j_back_pin2",
+     "columns": 226,
+     "mm": 9.7
+    }
+   ]
+  },
+  {
+   "step": 1029,
+   "bench": "engine",
+   "title": "Put in: cable plug of the steering motor, 2 pieces",
+   "clear": "not proven: in this order it is blocked by the left actuator motor plug socket and the right actuator motor plug socket.",
+   "blocked_by": [
+    {
+     "id": "st_act2_plug1",
+     "columns": 605,
+     "mm": 18.0
+    },
+    {
+     "id": "st_act1_plug1",
+     "columns": 593,
+     "mm": 18.2
+    }
+   ]
+  },
+  {
+   "step": 1033,
+   "bench": "engine",
+   "title": "Put in: cable clip foot, 25 pieces",
+   "clear": "not proven: in this order it is blocked by the crossover bellows and the left actuator ball screw housing.",
+   "blocked_by": [
+    {
+     "id": "ln_xw_bellows",
+     "columns": 7828,
+     "mm": 58.3
+    },
+    {
+     "id": "st_act2_housing",
+     "columns": 7322,
+     "mm": 112.2
+    },
+    {
+     "id": "in_methane_scroll",
+     "columns": 5690,
+     "mm": 153.3
+    },
+    {
+     "id": "in_oxygen_scroll",
+     "columns": 5590,
+     "mm": 28.3
+    },
+    {
+     "id": "st_mov_arm",
+     "columns": 5533,
+     "mm": 33.8
+    },
+    {
+     "id": "hw_press19_body",
+     "columns": 4012,
+     "mm": 127.3
+    }
+   ]
+  },
+  {
+   "step": 1035,
+   "bench": "engine",
+   "title": "Put in: cable clip, 10 pieces",
+   "clear": "not proven: in this order it is blocked by the warm methane ring manifold and the left actuator push rod.",
+   "blocked_by": [
+    {
+     "id": "in_methane_scroll",
+     "columns": 4440,
+     "mm": 147.2
+    },
+    {
+     "id": "st_act2_rod",
+     "columns": 2854,
+     "mm": 124.0
+    },
+    {
+     "id": "pl_liner_plug",
+     "columns": 2828,
+     "mm": 148.8
+    },
+    {
+     "id": "pl_liner_tip",
+     "columns": 2748,
+     "mm": 245.1
+    },
+    {
+     "id": "st_act2_housing",
+     "columns": 2554,
+     "mm": 136.5
+    },
+    {
+     "id": "in_outer_housing",
+     "columns": 2506,
+     "mm": 116.8
+    }
+   ]
+  },
+  {
+   "step": 1036,
+   "bench": "engine",
+   "title": "Put in: cable clip cushion, 33 pieces",
+   "clear": "not proven: in this order it is blocked by the cable clip.",
+   "blocked_by": [
+    {
+     "id": "hw_clip004",
+     "columns": 8,
+     "mm": 8.7
+    }
+   ]
+  },
+  {
+   "step": 1037,
+   "bench": "engine",
+   "title": "Put in: cable clip cushion, 39 pieces",
+   "clear": "not proven: in this order it is blocked by the cable clip.",
+   "blocked_by": [
+    {
+     "id": "hw_clip001",
+     "columns": 4624,
+     "mm": 15.4
+    },
+    {
+     "id": "hw_clip006",
+     "columns": 4564,
+     "mm": 15.6
+    },
+    {
+     "id": "hw_clip002",
+     "columns": 4034,
+     "mm": 14.0
+    },
+    {
+     "id": "st_act2_nose",
+     "columns": 3302,
+     "mm": 133.6
+    },
+    {
+     "id": "st_act2_rod",
+     "columns": 3292,
+     "mm": 124.6
+    },
+    {
+     "id": "st_act2_housing",
+     "columns": 3138,
+     "mm": 137.2
+    }
+   ]
+  },
+  {
+   "step": 1039,
+   "bench": "engine",
+   "title": "Screw in: cable clip bolt, 15 pieces",
+   "clear": "not proven: in this order it is blocked by the oxygen pump turbine housing and the oxygen-side comb seal.",
+   "blocked_by": [
+    {
+     "id": "to_turbine_housing",
+     "columns": 3550,
+     "mm": 117.0
+    },
+    {
+     "id": "to_lab_ox",
+     "columns": 2392,
+     "mm": 158.3
+    },
+    {
+     "id": "to_seal_housing",
+     "columns": 1898,
+     "mm": 188.6
+    },
+    {
+     "id": "to_volute",
+     "columns": 1854,
+     "mm": 233.4
+    },
+    {
+     "id": "in_oxygen_scroll",
+     "columns": 1834,
+     "mm": 138.7
+    },
+    {
+     "id": "ln_xa_pipe2",
+     "columns": 1696,
+     "mm": 141.9
+    }
+   ]
+  },
+  {
+   "step": 8,
+   "bench": "chamber",
+   "title": "Put in: warm methane collector ring, section, 2 pieces",
+   "clear": "not proven: in this order it is blocked by the ring support.",
+   "blocked_by": [
+    {
+     "id": "ch_bracket6",
+     "columns": 4,
+     "mm": 1.0
+    }
+   ]
+  },
+  {
+   "step": 42,
+   "bench": "plug",
+   "title": "Screw in: shoulder frame nut, 16 pieces",
+   "clear": "FAULT: does not pass. The nut catches the cone of the upper transfer gallery by about 0.2 mm.",
+   "blocked_by": [
+    {
+     "id": "pl_gallery_upper",
+     "columns": 8,
+     "mm": 3.9
+    }
+   ]
+  },
+  {
+   "step": 44,
+   "bench": "plug",
+   "title": "Put in: lower plug web, 8 pieces",
+   "clear": "FAULT: does not pass. The corner of the web catches the plug frame ring by about 0.25 mm.",
+   "blocked_by": [
+    {
+     "id": "pl_frame_mid",
+     "columns": 10,
+     "mm": 1.7
+    }
+   ]
+  },
+  {
+   "step": 53,
+   "bench": "plug",
+   "title": "Put in: upper web, 8 pieces",
+   "clear": "not proven: in this order it is blocked by the throat frame ring.",
+   "blocked_by": [
+    {
+     "id": "pl_frame_upper",
+     "columns": 8,
+     "mm": 2.7
+    }
+   ]
+  },
+  {
+   "step": 67,
+   "bench": "plug",
+   "title": "Put in: cone web, 4 pieces",
+   "clear": "not proven: in this order it is blocked by the lower plug frame ring.",
+   "blocked_by": [
+    {
+     "id": "pl_frame_lower",
+     "columns": 4,
+     "mm": 1.2
+    }
+   ]
+  },
+  {
+   "step": 128,
+   "bench": "injector",
+   "title": "Put in: oxygen post, outer row, 70 pieces",
+   "clear": "FAULT: does not pass. The small fins near its lower end stand out further than the hole in the divider plate and the neck of the cup, and its head stops it from below.",
+   "blocked_by": [
+    {
+     "id": "in_cup_c03",
+     "columns": 28,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_c13",
+     "columns": 28,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_c14",
+     "columns": 28,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_c20",
+     "columns": 28,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_c26",
+     "columns": 28,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_c32",
+     "columns": 28,
+     "mm": 10.3
+    }
+   ]
+  },
+  {
+   "step": 129,
+   "bench": "injector",
+   "title": "Put in: oxygen post, middle row, 68 pieces",
+   "clear": "FAULT: does not pass. The small fins near its lower end stand out further than the hole in the divider plate and the neck of the cup, and its head stops it from below.",
+   "blocked_by": [
+    {
+     "id": "in_cup_b04",
+     "columns": 30,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_b08",
+     "columns": 30,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_b26",
+     "columns": 30,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_b54",
+     "columns": 30,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_b05",
+     "columns": 28,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_b20",
+     "columns": 28,
+     "mm": 10.3
+    }
+   ]
+  },
+  {
+   "step": 130,
+   "bench": "injector",
+   "title": "Put in: oxygen post, inner row, 70 pieces",
+   "clear": "FAULT: does not pass. The small fins near its lower end stand out further than the hole in the divider plate and the neck of the cup, and its head stops it from below.",
+   "blocked_by": [
+    {
+     "id": "in_cup_a03",
+     "columns": 28,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_a13",
+     "columns": 28,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_a14",
+     "columns": 28,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_a20",
+     "columns": 28,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_a26",
+     "columns": 28,
+     "mm": 10.3
+    },
+    {
+     "id": "in_cup_a32",
+     "columns": 28,
+     "mm": 10.3
+    }
+   ]
+  },
+  {
+   "step": 131,
+   "bench": "injector",
+   "title": "Put in: divider plate",
+   "clear": "not proven: in this order it is blocked by the oxygen post, middle row.",
+   "blocked_by": [
+    {
+     "id": "in_post_b50",
+     "columns": 562,
+     "mm": 11.6
+    },
+    {
+     "id": "in_post_b34",
+     "columns": 560,
+     "mm": 11.6
+    },
+    {
+     "id": "in_post_b02",
+     "columns": 554,
+     "mm": 11.6
+    },
+    {
+     "id": "in_post_b18",
+     "columns": 554,
+     "mm": 11.6
+    },
+    {
+     "id": "in_post_b36",
+     "columns": 554,
+     "mm": 11.6
+    },
+    {
+     "id": "in_post_b52",
+     "columns": 554,
+     "mm": 11.6
+    }
+   ]
+  },
+  {
+   "step": 149,
+   "bench": "injector",
+   "title": "Screw in: bolt of igniter, 8 pieces",
+   "clear": "not proven: in this order it is blocked by the torch body of igniter.",
+   "blocked_by": [
+    {
+     "id": "in_ign1_body",
+     "columns": 46,
+     "mm": 11.0
+    },
+    {
+     "id": "in_ign2_body",
+     "columns": 46,
+     "mm": 11.0
+    }
+   ]
+  },
+  {
+   "step": 495,
+   "bench": "oxygen_valve",
+   "title": "Screw in: oxygen valve seal nut",
+   "clear": "not proven: in this order it is blocked by the oxygen valve shaft inner bearing inner ring and the oxygen valve shaft inner bearing balls and cage.",
+   "blocked_by": [
+    {
+     "id": "vo_brg_a_in",
+     "columns": 3852,
+     "mm": 6.9
+    },
+    {
+     "id": "vo_brg_a_balls",
+     "columns": 2868,
+     "mm": 6.4
+    }
+   ]
+  },
+  {
+   "step": 497,
+   "bench": "oxygen_valve",
+   "title": "Put in: oxygen valve drain ring",
+   "clear": "not proven: in this order it is blocked by the oxygen valve shaft housing and the oxygen valve shaft.",
+   "blocked_by": [
+    {
+     "id": "vo_bonnet",
+     "columns": 3990,
+     "mm": 39.1
+    },
+    {
+     "id": "vo_shaft",
+     "columns": 1590,
+     "mm": 15.9
+    },
+    {
+     "id": "vo_bonnet_seal",
+     "columns": 912,
+     "mm": 31.0
+    }
+   ]
+  },
+  {
+   "step": 506,
+   "bench": "oxygen_valve",
+   "title": "Put in: oxygen valve gearbox housing",
+   "clear": "not proven: in this order it is blocked by the oxygen valve shaft inner bearing outer ring.",
+   "blocked_by": [
+    {
+     "id": "vo_brg_a_out",
+     "columns": 2334,
+     "mm": 7.8
+    }
+   ]
+  },
+  {
+   "step": 511,
+   "bench": "oxygen_valve",
+   "title": "Put in: oxygen valve shaft seal spring, 2 pieces",
+   "clear": "not proven: in this order it is blocked by the oxygen valve first shaft seal and the oxygen valve second shaft seal.",
+   "blocked_by": [
+    {
+     "id": "vo_lip1",
+     "columns": 1822,
+     "mm": 18.7
+    },
+    {
+     "id": "vo_lip2",
+     "columns": 1822,
+     "mm": 18.7
+    },
+    {
+     "id": "vo_body",
+     "columns": 880,
+     "mm": 37.5
+    },
+    {
+     "id": "vo_bonnet",
+     "columns": 712,
+     "mm": 26.0
+    },
+    {
+     "id": "vo_shaft",
+     "columns": 512,
+     "mm": 14.6
+    },
+    {
+     "id": "vo_bonnet_bolt3",
+     "columns": 86,
+     "mm": 31.1
+    }
+   ]
+  },
+  {
+   "step": 512,
+   "bench": "oxygen_valve",
+   "title": "Put in: oxygen valve outer shaft seal spring",
+   "clear": "not proven: in this order it is blocked by the oxygen valve shaft inner bearing inner ring and the oxygen valve outer shaft seal.",
+   "blocked_by": [
+    {
+     "id": "vo_brg_a_in",
+     "columns": 2252,
+     "mm": 9.4
+    },
+    {
+     "id": "vo_lip3",
+     "columns": 1758,
+     "mm": 2.5
+    },
+    {
+     "id": "vo_gland",
+     "columns": 1758,
+     "mm": 4.5
+    },
+    {
+     "id": "vo_brg_a_balls",
+     "columns": 512,
+     "mm": 8.3
+    }
+   ]
+  },
+  {
+   "step": 519,
+   "bench": "oxygen_valve",
+   "title": "Put in: oxygen valve planet pin, 3 pieces",
+   "clear": "not proven: in this order it is blocked by the oxygen valve motor housing.",
+   "blocked_by": [
+    {
+     "id": "vo_motor_case",
+     "columns": 358,
+     "mm": 14.0
+    }
+   ]
+  },
+  {
+   "step": 521,
+   "bench": "oxygen_valve",
+   "title": "Oxygen valve lower motor bearing, bought complete",
+   "clear": "not proven: in this order it is blocked by the oxygen valve motor housing.",
+   "blocked_by": [
+    {
+     "id": "vo_motor_case",
+     "columns": 1240,
+     "mm": 4.6
+    }
+   ]
+  },
+  {
+   "step": 527,
+   "bench": "oxygen_valve",
+   "title": "Put in: oxygen valve worm wheel",
+   "clear": "not proven: it goes in turning along the thread or teeth of its partner, and a straight shift cannot test that.",
+   "blocked_by": [
+    {
+     "id": "vo_worm",
+     "columns": 44,
+     "mm": 7.8
+    }
+   ]
+  },
+  {
+   "step": 551,
+   "bench": "oxygen_valve",
+   "title": "Screw in: oxygen valve motor end screw",
+   "clear": "not proven: in this order it is blocked by the oxygen valve motor electronics cap.",
+   "blocked_by": [
+    {
+     "id": "vo_sensor_cap",
+     "columns": 66,
+     "mm": 16.7
+    }
+   ]
+  },
+  {
+   "step": 575,
+   "bench": "bypass_valve",
+   "title": "Screw in: bypass valve lift screw",
+   "clear": "not proven: it goes in turning along the thread or teeth of its partner, and a straight shift cannot test that.",
+   "blocked_by": [
+    {
+     "id": "vb_nut",
+     "columns": 4282,
+     "mm": 19.9
+    },
+    {
+     "id": "vb_key",
+     "columns": 132,
+     "mm": 3.6
+    }
+   ]
+  },
+  {
+   "step": 864,
+   "bench": "steering_motor",
+   "title": "Put in: actuator ball screw housing, 2 pieces",
+   "clear": "FAULT: does not pass. The groove for the sliding key stops 0.9 mm before the lower end of the housing, so the housing cannot slide over the ball nut with its key.",
+   "blocked_by": [
+    {
+     "id": "st_act2_nut",
+     "columns": 3468,
+     "mm": 52.1
+    },
+    {
+     "id": "st_act1_key",
+     "columns": 272,
+     "mm": 46.0
+    },
+    {
+     "id": "st_act2_key",
+     "columns": 172,
+     "mm": 46.1
+    }
+   ]
+  }
+ ],
+ "parts": 4908,
+ "steps": 1100,
+ "steps_on_the_engine": 379,
+ "subassemblies": 57,
+ "parts_that_move": 4513,
+ "parts_proven_clear": 3298,
+ "how_counted": "each part once; it counts as proven only if its own step and every step that carries it are clear",
+ "share_of_moving_parts_proven_clear": 0.7308,
+ "parts_that_spring_into_place": 31,
+ "parts_blocked": 1184,
+ "parts_formed_in_place": 987,
+ "straight_moves_tested": 3687,
+ "formed_where_nothing_reaches": [
+  {
+   "id": "pl_shell_weld",
+   "open_share": 0.0
+  },
+  {
+   "id": "pl_foil1",
+   "open_share": 0.0
+  },
+  {
+   "id": "pl_foil2",
+   "open_share": 0.0
+  },
+  {
+   "id": "pl_foil3",
+   "open_share": 0.0
+  },
+  {
+   "id": "pl_foil4",
+   "open_share": 0.0
+  },
+  {
+   "id": "pl_foil_band1",
+   "open_share": 0.0
+  },
+  {
+   "id": "pl_foil_band2",
+   "open_share": 0.0
+  },
+  {
+   "id": "pl_foil_band3",
+   "open_share": 0.0
+  },
+  {
+   "id": "pl_foil_band4",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a01",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a02",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a03",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a04",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a05",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a06",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a07",
+   "open_share": 0.016
+  },
+  {
+   "id": "in_braze_a08",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a09",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a10",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a11",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a12",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a13",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a14",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a15",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a16",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a17",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a18",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a19",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a20",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a21",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a22",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a23",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a24",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a25",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a26",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a27",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a28",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a29",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a30",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a31",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a32",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a33",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a34",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a35",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a36",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a37",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a38",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a39",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a40",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a41",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a42",
+   "open_share": 0.016
+  },
+  {
+   "id": "in_braze_a43",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a44",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a45",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a46",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a47",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a48",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a49",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a50",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a51",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a52",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a53",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a54",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a55",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a56",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a57",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a58",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a59",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a60",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a61",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a62",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a63",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a64",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a65",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a66",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a67",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a68",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a69",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_a70",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b01",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b02",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b03",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b04",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b05",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b06",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b07",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b08",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b09",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b10",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b11",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b12",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b13",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b14",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b15",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b16",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b17",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b18",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b19",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b20",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b21",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b22",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b23",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b24",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b25",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b26",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b27",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b28",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b29",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b30",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b31",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b32",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b33",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b34",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b35",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b36",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b37",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b38",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b39",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b40",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b41",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b42",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b43",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b44",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b45",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b46",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b47",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b48",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b49",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b50",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b51",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b52",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b53",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b54",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b55",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b56",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b57",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b58",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b59",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b60",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b61",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b62",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b63",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b64",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b65",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b66",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b67",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_b68",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c01",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c02",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c03",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c04",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c05",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c06",
+   "open_share": 0.008
+  },
+  {
+   "id": "in_braze_c07",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c08",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c09",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c10",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c11",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c12",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c13",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c14",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c15",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c16",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c17",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c18",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c19",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c20",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c21",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c22",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c23",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c24",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c25",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c26",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c27",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c28",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c29",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c30",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c31",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c32",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c33",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c34",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c35",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c36",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c37",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c38",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c39",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c40",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c41",
+   "open_share": 0.008
+  },
+  {
+   "id": "in_braze_c42",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c43",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c44",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c45",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c46",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c47",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c48",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c49",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c50",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c51",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c52",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c53",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c54",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c55",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c56",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c57",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c58",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c59",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c60",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c61",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c62",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c63",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c64",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c65",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c66",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c67",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c68",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c69",
+   "open_share": 0.0
+  },
+  {
+   "id": "in_braze_c70",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_temp06_band",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_temp06_boot",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_temp04_boot",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_temp05_boot",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_temp07_boot",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_c_temp04",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_c_temp05",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_left_core01",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_left_core02",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_left_core03",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_left_core04",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_left_core05",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_left_core06",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_left_core07",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_right_core01",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_right_core02",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_right_core03",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_right_core04",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_right_core05",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_right_core06",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_right_core07",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_joint53",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_left_filler",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_right_filler",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_temp04_label",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_temp05_label",
+   "open_share": 0.0
+  },
+  {
+   "id": "hw_temp07_label",
+   "open_share": 0.0
+  }
+ ],
+ "held_until_next_step": [
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "pl_frame_mid"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "pl_guide1",
+    "pl_guide2",
+    "pl_guide3",
+    "pl_guide4"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "pl_top_bolt01",
+    "pl_top_bolt02",
+    "pl_top_bolt03",
+    "pl_top_bolt04"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "pl_liner_wall",
+    "pl_liner_shoulder",
+    "pl_weld_shoulder",
+    "pl_liner_plug"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "ch_stud01",
+    "ch_stud02",
+    "ch_stud03",
+    "ch_stud04"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "in_inner_housing"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "in_cup_c01",
+    "in_cup_c02",
+    "in_cup_c03",
+    "in_cup_c04"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "in_cup_b01",
+    "in_cup_b02",
+    "in_cup_b03",
+    "in_cup_b04"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "in_cup_a01",
+    "in_cup_a02",
+    "in_cup_a03",
+    "in_cup_a04"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "st_boot_band2"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "st_boot_band1"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "st_ftp_up_fork"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "st_otp_up_fork"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "st_box_cushion1",
+    "st_box_cushion2",
+    "st_box_cushion3",
+    "st_box_cushion4"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "tf_shaft",
+    "tf_seal_runner",
+    "tf_speed_ring"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "tf_brg2_cage"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "tf_brg1_cage"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "tf_brg3_cage"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "vf_pos_magnet"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "vf_lip2"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "vf_seat_soft"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "vf_pilot_seat"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "vo_carrier"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "vo_planet1",
+    "vo_planet2",
+    "vo_planet3"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "vo_carrier_ring"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "vo_sun"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "vo_drive_board"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "vb_plug"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "vb_lip_spring"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "ln_j_mfv_out_flange"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "ln_j_tbv_in_flange"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "ln_j_ft_in_flange"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "hw_box_chip11",
+    "hw_box_chip12",
+    "hw_box_chip13",
+    "hw_box_chip14"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "hw_box_cap11",
+    "hw_box_cap12",
+    "hw_box_cap13",
+    "hw_box_cap14"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "hw_j_spare1_pin1",
+    "hw_j_spare1_pin2",
+    "hw_j_spare1_pin3",
+    "hw_j_spare1_pin4"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "hw_vibra05_nut"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "hw_hv1_cap"
+   ]
+  },
+  {
+   "kind": "nothing to rest on yet",
+   "parts": [
+    "hw_hv2_cap"
+   ]
+  }
+ ],
+ "not_in_any_step": [],
+ "limits": {
+  "method": "Columns along the travel, exact along it; every surface of every part already there is compared with the lowest surface of the moving body, out to free space, so no moment of the travel is left out.",
+  "sideways_shrink_mm": 0.08,
+  "along_travel_mm": 0.1,
+  "footprint_ignored_mm2": 0.2,
+  "cannot_see": [
+   "a clash smaller across than the column spacing and under the ignored footprint",
+   "tilting or turning on the way in: every move is a pure straight shift",
+   "the turning circle of screw heads and spanners, and whether a hand or a tool can reach",
+   "whether soft parts (rings, seals, clips) really stretch far enough",
+   "whether the parts formed in place could really be reached: 244 of them, 208 of these braze rings, cannot be seen from outside once their neighbours are there"
+  ],
+  "first_grid": "0.12 to 0.35 mm, coarser for bodies wider than about 190 mm (up to about 0.8 mm)",
+  "second_grid": "0.25 mm, turned by 24 degrees against the first; for steps with two moves the first grid spacing is used again, turned",
+  "at_rest": "A small overlap two parts already have where they stand is not counted here; tools/check.py judges those."
+ },
+ "seconds": 378.4,
+ "module_hashes": {
+  "chamber": "722a0e689748",
+  "harness": "a6560def7bf8",
+  "injector": "e2cce1270dca",
+  "lines": "23937303a8a1",
+  "plug": "f483679d7e9b",
+  "structure": "efabc65797c5",
+  "tp_fuel": "04986ea7c076",
+  "tp_lox": "4a831a91fc78",
+  "valves": "b2fb921b9edd"
+ },
+ "status": "The order on the engine is a hand order, corrected once by the test; it is not a full search. Steps marked not proven are blocked in this order; another order may free them. Steps marked FAULT were looked at one by one.",
+ "second_opinion": "checks/assembly_crosscheck.json: 40 clear steps sampled with exact solids at random positions, none suspicious",
+ "deterministic_rerun": "a second full run on the same solids gave the same steps"
+}

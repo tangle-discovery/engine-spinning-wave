@@ -1,0 +1,601 @@
+{
+ "version": "v5",
+ "what": "Display concept. Checks are on the finished solids. Performance figures are calculated, not tested.",
+ "modules": {
+  "chamber": "reused",
+  "plug": "reused",
+  "injector": "reused",
+  "tp_fuel": "reused",
+  "tp_lox": "reused",
+  "valves": "reused",
+  "lines": "reused",
+  "structure": "reused",
+  "harness": "reused"
+ },
+ "parts": 4908,
+ "parts_per_group": {
+  "Ring chamber": 484,
+  "Sensors and wiring": 1196,
+  "Injector": 895,
+  "Feed lines and joints": 627,
+  "Plug nozzle": 273,
+  "Structure and gimbal": 605,
+  "Methane turbopump": 321,
+  "Oxygen turbopump": 261,
+  "Valves": 246
+ },
+ "materials": {
+  "Nickel alloy 718, machined": 236,
+  "Nickel alloy 625, printed": 181,
+  "Copper alloy (GRCop-42)": 12,
+  "Cobalt alloy 188": 180,
+  "Silver-plated nickel alloy": 367,
+  "Alloy steel A286, bolts": 1418,
+  "Stainless steel 304L": 634,
+  "Stainless steel 321, tube": 356,
+  "Aluminium 6061, black anodised": 95,
+  "Wire insulation, orange": 112,
+  "Aluminium 7075, clear anodised": 121,
+  "Epoxy circuit board": 35,
+  "Wire loom sleeve, black": 188,
+  "Aluminium casting A357": 8,
+  "Wire insulation, blue": 22,
+  "Glass-filled PTFE": 58,
+  "Copper wire": 141,
+  "Wire insulation, white": 63,
+  "Magnet steel": 29,
+  "Titanium 6Al-4V": 128,
+  "Silicon nitride ceramic": 74,
+  "Gold-coated polyimide foil": 17,
+  "Braided stainless sleeve": 16,
+  "Nickel-copper alloy K-500": 241,
+  "Ceramic fibre blanket": 7,
+  "Carbon graphite": 19,
+  "Bearing steel 440C": 150
+ },
+ "mass_kg": 71.47,
+ "closed_solids": {
+  "not_one_body": [],
+  "passed": true
+ },
+ "overlap_contact": {
+  "parts": 4908,
+  "duplicate_ids": 0,
+  "pairs_with_meeting_boxes": 31288,
+  "pairs_computed_now": 0,
+  "overlaps": [],
+  "untested": [],
+  "floating": [],
+  "declared_but_not_touching": [],
+  "separate_clusters": [],
+  "seconds": 24.7,
+  "passed": true
+ },
+ "leak_test": {
+  "label": "engine",
+  "step_mm": 0.5,
+  "regions": 203604,
+  "odd_lines": {},
+  "probes": {
+   "FP_IN": {
+    "at": [
+     -166.0,
+     0.0,
+     421.0
+    ],
+    "region": 209
+   },
+   "OP_IN": {
+    "at": [
+     166.0,
+     0.0,
+     421.0
+    ],
+    "region": 52479
+   },
+   "FP_OUT": {
+    "at": [
+     -200.0,
+     -69.0,
+     348.0
+    ],
+    "region": 209
+   },
+   "OP_OUT": {
+    "at": [
+     200.0,
+     -69.0,
+     348.0
+    ],
+    "region": 52479
+   },
+   "FT_IN": {
+    "at": [
+     -200.0,
+     69.0,
+     246.0
+    ],
+    "region": 209
+   },
+   "FT_OUT": {
+    "at": [
+     -166.0,
+     0.0,
+     203.0
+    ],
+    "region": 209
+   },
+   "OT_IN": {
+    "at": [
+     200.0,
+     69.0,
+     246.0
+    ],
+    "region": 209
+   },
+   "OT_OUT": {
+    "at": [
+     166.0,
+     0.0,
+     203.0
+    ],
+    "region": 209
+   },
+   "J_O_IN": {
+    "at": [
+     -115.3,
+     -115.3,
+     18.0
+    ],
+    "region": 209
+   },
+   "J_O_OUT": {
+    "at": [
+     -106.1,
+     126.4,
+     64.0
+    ],
+    "region": 209
+   },
+   "J_I_IN": {
+    "at": [
+     0.0,
+     0.0,
+     173.0
+    ],
+    "region": 209
+   },
+   "J_I_OUT": {
+    "at": [
+     34.0,
+     34.0,
+     173.0
+    ],
+    "region": 209
+   },
+   "INJ_F_IN": {
+    "at": [
+     166.0,
+     0.0,
+     137.0
+    ],
+    "region": 209
+   },
+   "INJ_F_BYP": {
+    "at": [
+     83.6,
+     157.2,
+     118.0
+    ],
+    "region": 209
+   },
+   "INJ_OX_IN": {
+    "at": [
+     102.2,
+     -121.8,
+     182.0
+    ],
+    "region": 52479
+   },
+   "MFV_IN": {
+    "at": [
+     -170.0,
+     -132.0,
+     297.0
+    ],
+    "region": 209
+   },
+   "MFV_OUT": {
+    "at": [
+     -170.0,
+     -132.0,
+     239.0
+    ],
+    "region": 209
+   },
+   "MOV_IN": {
+    "at": [
+     170.0,
+     -132.0,
+     297.0
+    ],
+    "region": 52479
+   },
+   "MOV_OUT": {
+    "at": [
+     170.0,
+     -132.0,
+     239.0
+    ],
+    "region": 52479
+   },
+   "TBV_IN": {
+    "at": [
+     59.0,
+     176.0,
+     236.0
+    ],
+    "region": 209
+   },
+   "TBV_OUT": {
+    "at": [
+     109.0,
+     176.0,
+     236.0
+    ],
+    "region": 209
+   },
+   "F_TANK": {
+    "at": [
+     -166.0,
+     0.0,
+     517.0
+    ],
+    "region": 209
+   },
+   "OX_TANK": {
+    "at": [
+     166.0,
+     0.0,
+     517.0
+    ],
+    "region": 52479
+   },
+   "oxygen chamber above the evening plate": {
+    "at": [
+     -17.5,
+     99.5,
+     139.5
+    ],
+    "region": 52479
+   },
+   "oxygen chamber": {
+    "at": [
+     -8.5,
+     97.6,
+     134.2
+    ],
+    "region": 52479
+   },
+   "one oxygen post 5 mm above the face": {
+    "at": [
+     4.4,
+     -100.9,
+     105.0
+    ],
+    "region": 52479
+   },
+   "far end of the oxygen ring manifold": {
+    "at": [
+     -77.4,
+     92.3,
+     177.6
+    ],
+    "region": 52479
+   },
+   "methane chamber": {
+    "at": [
+     4.3,
+     -97.9,
+     118.0
+    ],
+    "region": 209
+   },
+   "one methane passage near the face": {
+    "at": [
+     4.5,
+     -102.9,
+     101.6
+    ],
+    "region": 209
+   },
+   "far end of the methane ring manifold": {
+    "at": [
+     -144.4,
+     20.3,
+     121.6
+    ],
+    "region": 209
+   },
+   "methane pump inlet": {
+    "at": [
+     -151.0,
+     0.0,
+     420.0
+    ],
+    "region": 209
+   },
+   "between the methane pump wheels": {
+    "at": [
+     -126.2,
+     0.0,
+     371.0
+    ],
+    "region": 209
+   },
+   "methane pump scroll": {
+    "at": [
+     -126.7,
+     22.7,
+     348.0
+    ],
+    "region": 209
+   },
+   "methane pump outlet duct": {
+    "at": [
+     -205.0,
+     -45.6,
+     348.0
+    ],
+    "region": 209
+   },
+   "methane turbine manifold": {
+    "at": [
+     -142.8,
+     -40.1,
+     254.4
+    ],
+    "region": 209
+   },
+   "between the methane turbine wheels": {
+    "at": [
+     -137.0,
+     0.0,
+     234.3
+    ],
+    "region": 209
+   },
+   "methane turbine outlet": {
+    "at": [
+     -166.0,
+     0.0,
+     204.0
+    ],
+    "region": 209
+   },
+   "oxygen pump inlet": {
+    "at": [
+     180.0,
+     0.0,
+     412.0
+    ],
+    "region": 52479
+   },
+   "oxygen impeller exit": {
+    "at": [
+     132.2,
+     -12.3,
+     343.0
+    ],
+    "region": 52479
+   },
+   "oxygen pump scroll": {
+    "at": [
+     143.6,
+     40.9,
+     346.5
+    ],
+    "region": 52479
+   },
+   "oxygen turbine scroll": {
+    "at": [
+     147.0,
+     -32.9,
+     251.0
+    ],
+    "region": 209
+   },
+   "oxygen turbine exhaust": {
+    "at": [
+     180.0,
+     0.0,
+     205.0
+    ],
+    "region": 209
+   },
+   "oxygen valve inlet": {
+    "at": [
+     170.0,
+     -132.0,
+     296.0
+    ],
+    "region": 52479
+   },
+   "oxygen valve below the ball": {
+    "at": [
+     170.0,
+     -132.0,
+     246.0
+    ],
+    "region": 52479
+   },
+   "methane valve inlet": {
+    "at": [
+     -170.0,
+     -132.0,
+     295.0
+    ],
+    "region": 209
+   },
+   "methane valve disc room": {
+    "at": [
+     -170.0,
+     -149.0,
+     281.8
+    ],
+    "region": 209
+   },
+   "methane valve behind the seat": {
+    "at": [
+     -170.0,
+     -126.0,
+     262.0
+    ],
+    "region": 209
+   },
+   "bypass valve below the seat": {
+    "at": [
+     84.0,
+     176.0,
+     226.0
+    ],
+    "region": 209
+   },
+   "bypass valve plug room": {
+    "at": [
+     84.0,
+     183.8,
+     244.0
+    ],
+    "region": 209
+   },
+   "bypass valve outlet": {
+    "at": [
+     108.0,
+     176.0,
+     236.0
+    ],
+    "region": 209
+   }
+  },
+  "fluids": {
+   "lox": {
+    "from_": "OX_TANK",
+    "reaches": [
+     "OX_TANK",
+     "OP_IN",
+     "OP_OUT",
+     "MOV_IN",
+     "MOV_OUT",
+     "INJ_OX_IN",
+     "oxygen chamber above the evening plate",
+     "oxygen chamber",
+     "one oxygen post 5 mm above the face",
+     "far end of the oxygen ring manifold",
+     "oxygen pump inlet",
+     "oxygen impeller exit",
+     "oxygen pump scroll",
+     "oxygen valve inlet",
+     "oxygen valve below the ball"
+    ],
+    "not_reached": [],
+    "opens_to_outside": null,
+    "joined_with": {},
+    "volume_cm3": 879.3,
+    "passed": true
+   },
+   "fuel": {
+    "from_": "F_TANK",
+    "reaches": [
+     "F_TANK",
+     "FP_IN",
+     "FP_OUT",
+     "MFV_IN",
+     "MFV_OUT",
+     "J_O_IN",
+     "J_I_IN",
+     "J_O_OUT",
+     "J_I_OUT",
+     "FT_IN",
+     "FT_OUT",
+     "OT_IN",
+     "OT_OUT",
+     "INJ_F_IN",
+     "INJ_F_BYP",
+     "TBV_IN",
+     "TBV_OUT",
+     "methane chamber",
+     "one methane passage near the face",
+     "far end of the methane ring manifold",
+     "methane pump inlet",
+     "between the methane pump wheels",
+     "methane pump scroll",
+     "methane pump outlet duct",
+     "methane turbine manifold",
+     "between the methane turbine wheels",
+     "methane turbine outlet",
+     "oxygen turbine scroll",
+     "oxygen turbine exhaust",
+     "methane valve inlet",
+     "methane valve disc room",
+     "methane valve behind the seat",
+     "bypass valve below the seat",
+     "bypass valve plug room",
+     "bypass valve outlet"
+    ],
+    "not_reached": [],
+    "opens_to_outside": null,
+    "joined_with": {},
+    "volume_cm3": 3103.8,
+    "passed": true
+   }
+  },
+  "passed": true,
+  "flow_lines": {},
+  "closed_on_purpose": [
+   {
+    "module": "tp_lox",
+    "why": "oxygen drain of the oxygen pump seals, open to the air on purpose",
+    "at": [
+     234.6,
+     0.0,
+     296.7
+    ]
+   },
+   {
+    "module": "tp_lox",
+    "why": "methane drain of the oxygen pump seals, open to the air on purpose",
+    "at": [
+     152.8,
+     -66.4,
+     302.6
+    ]
+   },
+   {
+    "why": "ring throat, injector face and the two tank-side ends are closed with virtual plugs"
+   }
+  ]
+ },
+ "wording": {
+  "duplicate_names": [],
+  "jargon": [],
+  "no_text": [],
+  "not_one_sentence": [],
+  "unknown_material": [],
+  "unknown_group": [],
+  "passed": true
+ },
+ "web_model": {
+  "megabytes": 24.06,
+  "stored_triangles": 979496,
+  "named_nodes": 4908,
+  "under_25_MB": true
+ },
+ "seconds": {
+  "build": 0.0,
+  "pairs": 24.8,
+  "flood": 686.0
+ },
+ "calculations": "checks/calcs.json (calculated, not tested)",
+ "passed": true
+}

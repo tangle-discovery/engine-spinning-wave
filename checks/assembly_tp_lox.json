@@ -1,0 +1,426 @@
+{
+ "test": "straight-line assembly, oxygen turbopump",
+ "steps": [
+  {
+   "step": "upper ball set two into its outer ring",
+   "moving": 13,
+   "distance_mm": 20,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "upper ball set one into its outer ring",
+   "moving": 13,
+   "distance_mm": 20,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "carbon segments and coil spring into the upper holder",
+   "moving": 4,
+   "distance_mm": 12,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "carbon segments and coil spring into the lower holder",
+   "moving": 4,
+   "distance_mm": 12,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "oxygen-side comb seal over the sleeve",
+   "moving": 1,
+   "distance_mm": 20,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "oxygen drain ring over the sleeve",
+   "moving": 2,
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "upper carbon ring group over the sleeve",
+   "moving": 5,
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "helium purge ring over the sleeve",
+   "moving": 1,
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "lower carbon ring group over the sleeve",
+   "moving": 5,
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0.0,
+   "at_mm": 7.0,
+   "passed": true
+  },
+  {
+   "step": "methane drain ring over the sleeve",
+   "moving": 2,
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "toothed speed ring over the sleeve",
+   "moving": 1,
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "methane-side comb seal over the sleeve",
+   "moving": 1,
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "whole seal cartridge into its housing",
+   "moving": 19,
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0.011,
+   "at_mm": 17.0,
+   "passed": true
+  },
+  {
+   "step": "clamp ring under the cartridge",
+   "moving": 1,
+   "distance_mm": 20,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "bearing pair into the housing",
+   "moving": 30,
+   "distance_mm": 40,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "retaining plate",
+   "moving": 1,
+   "distance_mm": 20,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "plate screws",
+   "moving": 6,
+   "distance_mm": 20,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "rear wear ring into the scroll housing",
+   "moving": 1,
+   "distance_mm": 50,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "bearing housing up to the scroll housing",
+   "moving": 59,
+   "distance_mm": 40,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "bearing joint screws",
+   "moving": 16,
+   "distance_mm": 14,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "lower ball set into its outer ring",
+   "moving": 13,
+   "distance_mm": 20,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "turbine shaft comb seal",
+   "moving": 1,
+   "distance_mm": 25,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "bearing_c_inner group into the turbine housing",
+   "moving": 14,
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "preload_spring_low group into the turbine housing",
+   "moving": 1,
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "bearing_c_retainer group into the turbine housing",
+   "moving": 1,
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "seal_turbine group into the turbine housing",
+   "moving": 2,
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "pump half on to the turbine half",
+   "moving": 77,
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "turbine joint screws",
+   "moving": 13,
+   "distance_mm": 11,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "nozzle outer ring over the vanes",
+   "moving": 1,
+   "distance_mm": 15,
+   "worst_overlap_mm3": 0.0,
+   "at_mm": 5.0,
+   "passed": true
+  },
+  {
+   "step": "nozzle ring group into the turbine housing",
+   "moving": 26,
+   "distance_mm": 40,
+   "worst_overlap_mm3": 0.0,
+   "at_mm": 0.25,
+   "passed": true
+  },
+  {
+   "step": "blade tip ring",
+   "moving": 1,
+   "distance_mm": 30,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "shaft up through every bore",
+   "moving": 1,
+   "distance_mm": 215,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "one blade along its slot",
+   "moving": 1,
+   "distance_mm": 15,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "bladed wheel on to the shaft",
+   "moving": 49,
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "lower lock washer and nut",
+   "moving": 2,
+   "distance_mm": 30,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "exhaust housing",
+   "moving": 2,
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "exhaust joint screws",
+   "moving": 24,
+   "distance_mm": 20,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "thrust_collar on to the shaft",
+   "moving": 1,
+   "distance_mm": 70,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "impeller on to the shaft",
+   "moving": 2,
+   "distance_mm": 70,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "inducer on to the shaft",
+   "moving": 1,
+   "distance_mm": 70,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "nut_washer on to the shaft",
+   "moving": 2,
+   "distance_mm": 70,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "straightener into the inlet housing",
+   "moving": 1,
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0.004,
+   "at_mm": 7.0,
+   "passed": true
+  },
+  {
+   "step": "inducer liner into the inlet housing",
+   "moving": 1,
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0.002,
+   "at_mm": 0.25,
+   "passed": true
+  },
+  {
+   "step": "front wear ring into the inlet housing",
+   "moving": 1,
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "inlet housing over the rotor",
+   "moving": 5,
+   "distance_mm": 80,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "inlet joint screws",
+   "moving": 16,
+   "distance_mm": 19,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "oxygen drain stub into its boss",
+   "moving": 2,
+   "distance_mm": 30,
+   "worst_overlap_mm3": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "helium purge stub into its boss",
+   "moving": 3,
+   "distance_mm": 30,
+   "worst_overlap_mm3": 0.483,
+   "at_mm": 0.25,
+   "passed": true
+  },
+  {
+   "step": "methane drain stub into its boss",
+   "moving": 2,
+   "distance_mm": 30,
+   "worst_overlap_mm3": 0.568,
+   "at_mm": 0.25,
+   "passed": true
+  },
+  {
+   "step": "spare port plug (volute)",
+   "moving": 1,
+   "distance_mm": 15,
+   "worst_overlap_mm3": 0.278,
+   "at_mm": 0.25,
+   "passed": true
+  },
+  {
+   "step": "spare port plug (turb)",
+   "moving": 1,
+   "distance_mm": 15,
+   "worst_overlap_mm3": 0.294,
+   "at_mm": 0.25,
+   "passed": true
+  }
+ ],
+ "formed_in_place": [
+  "lockwire1",
+  "lockwire2",
+  "lockwire3",
+  "lockwire4",
+  "lockwire5",
+  "lockwire6",
+  "jacket_felt",
+  "jacket_skin",
+  "jacket_strap1",
+  "jacket_strap2"
+ ],
+ "passed": true
+}

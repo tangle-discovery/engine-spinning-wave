@@ -1,0 +1,807 @@
+{
+ "summary": {
+  "unique_parts": 930,
+  "complete": 636,
+  "complete_and_without_fault": 636,
+  "incomplete": 0,
+  "withheld": 294,
+  "faults": 0,
+  "notes": 96,
+  "conditions": 2732,
+  "conditions_calculated": 891,
+  "conditions_not_calculated": 1075,
+  "conditions_do_not_apply": 766,
+  "rejected_standard_only": 476,
+  "rejected_really_considered": 160,
+  "with_assembly_step": 930,
+  "fault_types": {},
+  "note_types": {
+   "jargon": 5,
+   "material not named": 18,
+   "outside size does not match": 1,
+   "one text for several like parts": 72
+  },
+  "written_parts_passed": true,
+  "passed": false,
+  "withheld_reason": "not explained: the write-up for this part was refused by a safety filter and was not worked around"
+ },
+ "faults": [],
+ "notes": [
+  {
+   "kind": "hw_box_gasket",
+   "what": "jargon",
+   "text": "purpose: 'creep' in: Air and moisture would creep through the metal joint between housing"
+  },
+  {
+   "kind": "hw_box_lid_bolt#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: A286 (a stainless iron-nickel-chromium bolt alloy) keeps its clamping force in a soft aluminium wall better than an aluminium screw would."
+  },
+  {
+   "kind": "hw_box_fix#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: The stainless bolt alloy A286, because the bolts carry the whole box when the engine shakes."
+  },
+  {
+   "kind": "hw_socket_shell",
+   "what": "outside size does not match",
+   "text": "outside diameters = S: 12 mm, M: 17 mm, L: 23 mm; measured 16.2 x 29.4 x 29.4 mm"
+  },
+  {
+   "kind": "hw_ex#_bolt#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: The stainless bolt alloy A286, like the other engine bolts."
+  },
+  {
+   "kind": "hw_veh_bolt#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: The stainless bolt alloy A286, because two thin bolts must carry the pull of the vehicle cable."
+  },
+  {
+   "kind": "hw_clip#_nut",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: The same stainless bolt alloy as the stud it turns on, so neither wears the other and both grow equally when warm."
+  },
+  {
+   "kind": "hw_clip#_bolt",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: The stainless bolt alloy A286 holds its thread and its clamping force in so small a size; an aluminium screw this thin would strip or stretch."
+  },
+  {
+   "kind": "pl_top_bolt#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: A286, a stainless iron-nickel-chromium bolt alloy, keeps much of its strength both cold and warm."
+  },
+  {
+   "kind": "pl_top_nut#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: A286, a stainless iron-nickel-chromium bolt alloy, keeps much of its strength both cold and warm."
+  },
+  {
+   "kind": "pl_base_screw#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: A286, a stainless iron-nickel-chromium alloy, is a common choice for small screws near hot parts. How hot these get was not calculated here."
+  },
+  {
+   "kind": "pl_frame_bolt#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: A286, a stainless iron-nickel-chromium bolt alloy, keeps much of its strength both cold and warm."
+  },
+  {
+   "kind": "pl_frame_nut#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: A286, a stainless iron-nickel-chromium bolt alloy, keeps much of its strength both cold and warm."
+  },
+  {
+   "kind": "pl_rod_nut_top#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: A286, a stainless iron-nickel-chromium bolt alloy, keeps much of its strength both cold and warm."
+  },
+  {
+   "kind": "pl_rod_nut_low#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: A286, a stainless iron-nickel-chromium bolt alloy, keeps much of its strength both cold and warm."
+  },
+  {
+   "kind": "pl_leg_stud#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: A286, a stainless iron-nickel-chromium bolt alloy, keeps much of its strength both cold and warm."
+  },
+  {
+   "kind": "pl_leg_bolt#",
+   "what": "material not named",
+   "text": "part is 'Alloy steel A286, bolts'; text: A286, a stainless iron-nickel-chromium bolt alloy, keeps much of its strength both cold and warm."
+  },
+  {
+   "kind": "vo_seat_soft",
+   "what": "jargon",
+   "text": "how_it_fits: 'creep' in:  and presses on the ball. Without it oxygen would creep through the closed valve."
+  },
+  {
+   "kind": "vo_lantern",
+   "what": "material not named",
+   "text": "part is 'Nickel-copper alloy K-500'; text: Same alloy as the housing; it may touch oxygen."
+  },
+  {
+   "kind": "vo_gland",
+   "what": "material not named",
+   "text": "part is 'Nickel-copper alloy K-500'; text: Same alloy as the housing, so the thread does not loosen when both shrink."
+  },
+  {
+   "kind": "vo_worm_clip",
+   "what": "jargon",
+   "text": "purpose: 'creep' in: The upper bearing must not creep upwards when the worm pushes."
+  },
+  {
+   "kind": "vf_lantern",
+   "what": "jargon",
+   "text": "rejected: 'creep' in: ting this up: leaving a bare gap; the seals would creep into it."
+  },
+  {
+   "kind": "vf_piston",
+   "what": "material not named",
+   "text": "part is 'Aluminium 7075, clear anodised'; text: Light, so it moves quickly."
+  },
+  {
+   "kind": "vb_bottom_seal",
+   "what": "jargon",
+   "text": "purpose: 'creep' in: , because the thread alone would let warm methane creep out."
+  },
+  {
+   "kind": "hw_box_guide#l",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (hw_box_guide#l, hw_box_guide#r...): a long thin board would flutter when the engine shakes and its chips need a way to lose heat"
+  },
+  {
+   "kind": "hw_box_guide#l",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (hw_box_guide#l, hw_box_guide#r...): fixed to the side wall of the housing the edge of the board lies in its slot"
+  },
+  {
+   "kind": "ln_j_fp_in_seal",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 21 kinds (ln_j_fp_in_seal, ln_j_op_in_seal, ln_j_fp_out_seal, ln_j_op_out_seal...): it lies flush in the pipe flange s groove and is pressed by the opposite face pressure pushes it outwards against the groove wall"
+  },
+  {
+   "kind": "ln_j_fp_in_bolt#",
+   "what": "one text for several like parts",
+   "text": "purpose, 16 kinds (ln_j_fp_in_bolt#, ln_j_fp_out_bolt#, ln_j_mfv_in_bolt#, ln_j_mfv_out_bolt#...): the bolts press the two flange faces of this joint together harder than the pressure of the methane pushes them apart"
+  },
+  {
+   "kind": "ln_j_fp_in_nut#",
+   "what": "one text for several like parts",
+   "text": "purpose, 21 kinds (ln_j_fp_in_nut#, ln_j_op_in_nut#, ln_j_fp_out_nut#, ln_j_op_out_nut#...): it holds the bolt from the far side so neither flange needs a thread that could wear out"
+  },
+  {
+   "kind": "ln_j_op_in_bolt#",
+   "what": "one text for several like parts",
+   "text": "purpose, 5 kinds (ln_j_op_in_bolt#, ln_j_op_out_bolt#, ln_j_mov_in_bolt#, ln_j_mov_out_bolt#...): the bolts press the two flange faces of this joint together harder than the pressure of the oxygen pushes them apart"
+  },
+  {
+   "kind": "ln_j_mfv_in_flange",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_j_mfv_in_flange, ln_j_mfv_out_flange...): its flat face meets the flange of the main methane valve its neck is welded to the pipe and the seal ring lies in its groove if the face is not held flat methane leaks out"
+  },
+  {
+   "kind": "ln_j_mfv_in_seal",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_j_mfv_in_seal, ln_j_mfv_out_seal...): it closes the thin gap between two flange faces that are never perfectly flat so no methane escapes at the main methane valve"
+  },
+  {
+   "kind": "ln_j_mfv_in_bolt#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_j_mfv_in_bolt#, ln_j_mfv_out_bolt#...): each passes through both flanges and ends in a nut behind the main methane valve s flange if one is missing the face opens next to it and the seal ring leaks there"
+  },
+  {
+   "kind": "ln_j_mfv_in_nut#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_j_mfv_in_nut#, ln_j_mfv_out_nut#...): it sits flat on the back of the main methane valve s flange without it the bolt would only be a loose pin"
+  },
+  {
+   "kind": "ln_j_mov_in_flange",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_j_mov_in_flange, ln_j_mov_out_flange...): its flat face meets the flange of the main oxygen valve its neck is welded to the pipe and the seal ring lies in its groove if the face is not held flat oxygen leaks out"
+  },
+  {
+   "kind": "ln_j_mov_in_seal",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_j_mov_in_seal, ln_j_mov_out_seal...): it closes the thin gap between two flange faces that are never perfectly flat so no oxygen escapes at the main oxygen valve"
+  },
+  {
+   "kind": "ln_j_mov_in_bolt#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_j_mov_in_bolt#, ln_j_mov_out_bolt#...): each passes through both flanges and ends in a nut behind the main oxygen valve s flange if one is missing the face opens next to it and the seal ring leaks there"
+  },
+  {
+   "kind": "ln_j_mov_in_nut#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_j_mov_in_nut#, ln_j_mov_out_nut#...): it sits flat on the back of the main oxygen valve s flange without it the bolt would only be a loose pin"
+  },
+  {
+   "kind": "ln_j_inj_f_flange",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_j_inj_f_flange, ln_j_inj_byp_flange...): its flat face meets the flange of the methane ring manifold of the injector its neck is welded to the pipe and the seal ring lies in its groove if the face is not held flat methane leaks out"
+  },
+  {
+   "kind": "ln_j_inj_f_seal",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_j_inj_f_seal, ln_j_inj_byp_seal...): it closes the thin gap between two flange faces that are never perfectly flat so no methane escapes at the methane ring manifold of the injector"
+  },
+  {
+   "kind": "ln_j_inj_f_bolt#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_j_inj_f_bolt#, ln_j_inj_byp_bolt#...): each passes through both flanges and ends in a nut behind the methane ring manifold of the injector s flange if one is missing the face opens next to it and the seal ring leaks there"
+  },
+  {
+   "kind": "ln_j_inj_f_nut#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_j_inj_f_nut#, ln_j_inj_byp_nut#...): it sits flat on the back of the methane ring manifold of the injector s flange without it the bolt would only be a loose pin"
+  },
+  {
+   "kind": "ln_j_tbv_in_flange",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_j_tbv_in_flange, ln_j_tbv_out_flange...): its flat face meets the flange of the bypass valve its neck is welded to the pipe and the seal ring lies in its groove if the face is not held flat methane leaks out"
+  },
+  {
+   "kind": "ln_j_tbv_in_seal",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_j_tbv_in_seal, ln_j_tbv_out_seal...): it closes the thin gap between two flange faces that are never perfectly flat so no methane escapes at the bypass valve"
+  },
+  {
+   "kind": "ln_j_tbv_in_bolt#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_j_tbv_in_bolt#, ln_j_tbv_out_bolt#...): each passes through both flanges and ends in a nut behind the bypass valve s flange if one is missing the face opens next to it and the seal ring leaks there"
+  },
+  {
+   "kind": "ln_j_tbv_in_nut#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_j_tbv_in_nut#, ln_j_tbv_out_nut#...): it sits flat on the back of the bypass valve s flange without it the bolt would only be a loose pin"
+  },
+  {
+   "kind": "ln_if_low_yoke",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_if_low_yoke, ln_io_low_yoke...): it is the lower half of the swivel that lets the engine tilt under a tank line that does not move"
+  },
+  {
+   "kind": "ln_if_top_yoke",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_if_top_yoke, ln_io_top_yoke...): it is the upper half of the swivel and also protects the bellows from the rushing flow"
+  },
+  {
+   "kind": "ln_if_top_yoke",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_if_top_yoke, ln_io_top_yoke...): it is welded below the tank side flange and carries the other two pins a quarter turn from the lower pair the frame s saddle grips its flat bar"
+  },
+  {
+   "kind": "ln_if_bellows",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_if_bellows, ln_io_bellows...): both ends sit on the flat faces of the two collars if a fold cracks propellant escapes straight before the pump"
+  },
+  {
+   "kind": "ln_if_cross_ring",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_if_cross_ring, ln_io_cross_ring...): it joins the two yokes like the middle piece of a universal joint tilting is free both ways stretching is not"
+  },
+  {
+   "kind": "ln_if_cross_ring",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_if_cross_ring, ln_io_cross_ring...): four pins hold it between the arms of the yokes without it the pressure in the line would pull pump and tank flange apart"
+  },
+  {
+   "kind": "ln_if_pin#",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_if_pin#, ln_io_pin#...): the four pins are the axles the line swivels on"
+  },
+  {
+   "kind": "ln_if_pin#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_if_pin#, ln_io_pin#...): each passes through a yoke arm into the swivel ring if one falls out the line can no longer carry its own pressure pull"
+  },
+  {
+   "kind": "ln_if_pinlock#",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_if_pinlock#, ln_io_pinlock#...): it keeps a swivel pin from creeping out of its hole"
+  },
+  {
+   "kind": "ln_if_pinlock#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_if_pinlock#, ln_io_pinlock#...): its head hooks over the stepped rim of the pin head and its thread sits in the yoke arm without it nothing would hold the pin outwards"
+  },
+  {
+   "kind": "ln_if_straightener",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_if_straightener, ln_io_straightener...): its ring rests in a step in the lower collar without it the flow could arrive turning and the pump would work badly at its inlet"
+  },
+  {
+   "kind": "ln_if_tank_flange",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_if_tank_flange, ln_io_tank_flange...): its neck is welded to the upper yoke the vehicle s tank line would bolt to its open face that line is not part of this model"
+  },
+  {
+   "kind": "ln_if_weld#",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_if_weld#, ln_io_weld#...): the welds make one tight piece of flange yoke and yoke"
+  },
+  {
+   "kind": "ln_if_weld#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_if_weld#, ln_io_weld#...): one bead lies at each end of the swivel piece on the seam between two equal necks a crack here leaks to the outside"
+  },
+  {
+   "kind": "ln_if_foil",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_if_foil, ln_io_jacket...): it stands around the bellows inside the swivel ring and touches only the two collars so the folds stay free to move"
+  },
+  {
+   "kind": "ln_if_band#",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_if_band#, ln_io_band#...): the straps hold the soft sleeve in place around the bellows"
+  },
+  {
+   "kind": "ln_if_band#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_if_band#, ln_io_band#...): they sit on the sleeve only and do not touch the bellows without them the sleeve could slip down and chafe on the folds"
+  },
+  {
+   "kind": "ln_fa_weld#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 14 kinds (ln_fa_weld#, ln_oa_weld#, ln_ob_weld#, ln_fo_weld#...): each lies on a seam between pipe and flange neck body lip or next length the metal melts together there so nothing can leak between the pieces"
+  },
+  {
+   "kind": "ln_ob_blanket#_band#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 3 kinds (ln_ob_blanket#_band#, ln_fo_blanket#_band#, ln_xa_foil#_band#...): they press the wrap into a waist and lock with a small buckle without them it would wander along the pipe in shaking"
+  },
+  {
+   "kind": "ln_xa_tie_riser_nut",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_xa_tie_riser_nut, ln_xa_tie_riser_nut#...): it holds the bolt that closes the band only a drawn up bolt keeps the tie between the crossover duct and the warm riser tight on its pipe"
+  },
+  {
+   "kind": "ln_bb_tie_cross_nut",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_bb_tie_cross_nut, ln_bb_tie_cross_nut#...): it holds the bolt that closes the band only a drawn up bolt keeps the tie between the bypass return line and the crossover duct tight on its pipe"
+  },
+  {
+   "kind": "ln_d#_fitting#",
+   "what": "one text for several like parts",
+   "text": "purpose, 4 kinds (ln_d#_fitting#, ln_o#_fitting#, ln_s#_fitting#, ln_tp_fitting#...): it holds the end of the small tube on its seat and can be opened with a spanner"
+  },
+  {
+   "kind": "ln_d#_fitting#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 4 kinds (ln_d#_fitting#, ln_o#_fitting#, ln_s#_fitting#, ln_tp_fitting#...): its hexagon stands on the pad or connector and its collar grips the tube if it works loose the tube end lifts and leaks"
+  },
+  {
+   "kind": "ln_ga_top",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_ga_top, ln_ga_base...): with its other half it holds the four methane drain tubes side by side"
+  },
+  {
+   "kind": "ln_ga_top",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 4 kinds (ln_ga_top, ln_ga_base, ln_gs_top, ln_gs_base...): it has half a groove for every tube thin tubes shake easily on their own clamped together they hold each other"
+  },
+  {
+   "kind": "ln_ga_bolt#",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_ga_bolt#, ln_gs_bolt#...): they press the two halves of the tube clamp together"
+  },
+  {
+   "kind": "ln_ga_bolt#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_ga_bolt#, ln_gs_bolt#...): one sits at each end of the block outside the tubes"
+  },
+  {
+   "kind": "ln_ga_nut#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_ga_nut#, ln_gs_nut#...): they sit on the lower half of the block"
+  },
+  {
+   "kind": "ln_gs_top",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_gs_top, ln_gs_base...): with its other half it holds the two rear tubes side by side"
+  },
+  {
+   "kind": "ln_po_locknut#",
+   "what": "one text for several like parts",
+   "text": "purpose, 4 kinds (ln_po_locknut#, ln_pm_locknut#, ln_ps_locknut#, ln_pt_locknut#...): it clamps the connector to the plate so that it cannot turn or fall out"
+  },
+  {
+   "kind": "ln_po_locknut#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 4 kinds (ln_po_locknut#, ln_pm_locknut#, ln_ps_locknut#, ln_pt_locknut#...): it is screwed up from the outside against the plate"
+  },
+  {
+   "kind": "ln_po_cap#",
+   "what": "one text for several like parts",
+   "text": "purpose, 4 kinds (ln_po_cap#, ln_pm_cap#, ln_ps_cap#, ln_pt_cap#...): it keeps the line closed and clean while no hose is attached"
+  },
+  {
+   "kind": "ln_po_cap#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 4 kinds (ln_po_cap#, ln_pm_cap#, ln_ps_cap#, ln_pt_cap#...): it covers the open end of the connector without it the line would be open to the air and the leak test of this model would show it"
+  },
+  {
+   "kind": "ln_po_armbolt#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 3 kinds (ln_po_armbolt#, ln_pm_armbolt#, ln_ps_armbolt#...): they go through the arm s foot and the plate if they come loose the plate hangs on the tubes"
+  },
+  {
+   "kind": "ln_po_armnut#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 3 kinds (ln_po_armnut#, ln_pm_armnut#, ln_ps_armnut#...): they sit on the outer side of the plate"
+  },
+  {
+   "kind": "ln_vf_lip#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_vf_lip#, ln_vr_lip#...): they meet face to face and the clamp grips both tapers if they are not pressed together methane leaks into the cone"
+  },
+  {
+   "kind": "ln_vf_seal",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_vf_seal, ln_vr_seal...): it keeps the methane in at the slim clamp joint"
+  },
+  {
+   "kind": "ln_vf_seal",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_vf_seal, ln_vr_seal...): it lies flush in the groove of the first lip and is pressed by the second"
+  },
+  {
+   "kind": "ln_vf_clamp#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_vf_clamp#, ln_vr_clamp#...): their tapered groove sits on the tapered backs of both lips drawing the halves inwards wedges the faces together"
+  },
+  {
+   "kind": "ln_vf_bolt#",
+   "what": "one text for several like parts",
+   "text": "purpose, 2 kinds (ln_vf_bolt#, ln_vr_bolt#...): they draw the two clamp halves together"
+  },
+  {
+   "kind": "ln_vf_bolt#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_vf_bolt#, ln_vr_bolt#...): each crosses the ears of both halves if one lets go the wedge opens on that side and the joint leaks"
+  },
+  {
+   "kind": "ln_vf_nut#",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (ln_vf_nut#, ln_vr_nut#...): each sits on the ear of the second clamp half"
+  },
+  {
+   "kind": "pl_weld_shoulder",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 3 kinds (pl_weld_shoulder, pl_weld_upper, pl_weld_lower...): it fills a groove cut half into each of the two copper edges without it gas would reach the shell behind"
+  },
+  {
+   "kind": "vo_brg_a_balls",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 6 kinds (vo_brg_a_balls, vo_brg_b_balls, vo_brg_c_balls, vo_brg_d_balls...): they run in the two grooves the cage keeps them apart without a cage they would rub on each other"
+  },
+  {
+   "kind": "vo_plug_shell",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 3 kinds (vo_plug_shell, vf_plug_shell, vb_sock_shell...): screwed onto its box the cable plug slides over it and locks on three small studs"
+  },
+  {
+   "kind": "vo_plug_pins",
+   "what": "one text for several like parts",
+   "text": "purpose, 3 kinds (vo_plug_pins, vf_plug_pins, vb_sock_pins...): it keeps the metal pins apart from each other and from the shell"
+  },
+  {
+   "kind": "vo_plug_pins",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 3 kinds (vo_plug_pins, vf_plug_pins, vb_sock_pins...): sits inside the shell a loose insert would let the pins bend"
+  },
+  {
+   "kind": "vb_rotor_a",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (vb_rotor_a, vb_rotor_b...): sits on the nut with the flat magnet between it and its twin"
+  },
+  {
+   "kind": "vb_brg_a_in",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (vb_brg_a_in, vb_brg_b_in...): sits on the rotor nut and turns with it"
+  },
+  {
+   "kind": "vb_brg_a_balls",
+   "what": "one text for several like parts",
+   "text": "how_it_fits, 2 kinds (vb_brg_a_balls, vb_brg_b_balls...): roll between the two tracks kept apart by the cage"
+  }
+ ],
+ "withheld_not_passed": [
+  "in_outer_housing",
+  "in_inner_housing",
+  "in_face_plate",
+  "in_divider",
+  "in_methane_evening_ring",
+  "in_oxygen_evening_plate",
+  "in_closure",
+  "in_post_a#",
+  "in_cup_a#",
+  "in_post_b#",
+  "in_cup_b#",
+  "in_post_c#",
+  "in_cup_c#",
+  "in_seal_ch_out",
+  "in_seal_ch_in",
+  "in_seal_top_out",
+  "in_seal_top_in",
+  "in_oxygen_scroll",
+  "in_methane_scroll",
+  "in_ox_runner#",
+  "in_ox_weld#a",
+  "in_ox_weld#b",
+  "in_f_runner#",
+  "in_f_weld#a",
+  "in_f_weld#b",
+  "in_ox_port",
+  "in_ox_port_weld",
+  "in_f_port",
+  "in_f_port_weld",
+  "in_byp_port",
+  "in_byp_port_weld",
+  "in_braze_a#",
+  "in_braze_b#",
+  "in_braze_c#",
+  "in_oxygen_scroll_seam#",
+  "in_methane_scroll_seam#",
+  "in_strut#",
+  "in_closure_bolt#",
+  "in_inner_screw#",
+  "in_wire#",
+  "in_ign#_body",
+  "in_ign#_seal",
+  "in_ign#_plug",
+  "in_ign#_core",
+  "in_ign#_cap",
+  "in_ign#_bolt#",
+  "in_drain_plug",
+  "st_cone",
+  "st_foot_bolt#w",
+  "st_foot_bolt#",
+  "st_gimbal_post",
+  "st_gpost_bolt#",
+  "st_gimbal_ball",
+  "st_gimbal_nut",
+  "st_gimbal_key#",
+  "st_liner_up",
+  "st_liner_lo",
+  "st_gimbal_socket",
+  "st_gimbal_retainer",
+  "st_gret_bolt#",
+  "st_gimbal_boot",
+  "st_boot_band#",
+  "st_frame",
+  "st_frame_bolt#w",
+  "st_frame_bolt#",
+  "st_veh_bolt#w",
+  "st_veh_bolt#",
+  "st_act#_eye_lo",
+  "st_act#_race_lo",
+  "st_act#_jam",
+  "st_act#_rod",
+  "st_act#_housing",
+  "st_act#_nose",
+  "st_act#_wiper",
+  "st_act#_screw",
+  "st_act#_nut",
+  "st_act#_key",
+  "st_act#_ball#",
+  "st_act#_brg_out",
+  "st_act#_brg_in",
+  "st_act#_bball#",
+  "st_act#_hbolt#",
+  "st_act#_case",
+  "st_act#_gear_big",
+  "st_act#_gear_small",
+  "st_act#_gear_nut",
+  "st_act#_lid",
+  "st_act#_race_up",
+  "st_act#_lid_bolt#w",
+  "st_act#_lid_bolt#",
+  "st_act#_motor",
+  "st_act#_stator",
+  "st_act#_coil#",
+  "st_act#_rotor",
+  "st_act#_shaft",
+  "st_act#_mbrg#",
+  "st_act#_mend#",
+  "st_act#_cover",
+  "st_act#_plug#",
+  "st_act#_lvdt",
+  "st_act#_lvdt_clip",
+  "st_act#_bracket",
+  "st_act#_br_bolt#w",
+  "st_act#_br_bolt#",
+  "st_act#_wire#",
+  "st_act#_pin_lo",
+  "st_act#_pin_lo_w",
+  "st_act#_pin_lo_l",
+  "st_act#_pin_up",
+  "st_act#_pin_up_w",
+  "st_act#_pin_up_l",
+  "st_ftp_lo_bracket",
+  "st_ftp_lo_bolt#w",
+  "st_ftp_lo_bolt#",
+  "st_ftp_lo_cross#w",
+  "st_ftp_lo_cross#",
+  "st_ftp_lo_wire",
+  "st_ftp_lo_nut#",
+  "st_ftp_up_fork",
+  "st_ftp_up_bolt#w",
+  "st_ftp_up_bolt#",
+  "st_ftp_tie#_body",
+  "st_ftp_tie#_end#",
+  "st_ftp_tie#_race#",
+  "st_ftp_tie#_nut#",
+  "st_ftp_tie#_pin#",
+  "st_ftp_tie#_pin#_w",
+  "st_ftp_tie#_pin#_l",
+  "st_ftp_tie_pin",
+  "st_ftp_tie_pin_w",
+  "st_ftp_tie_pin_l",
+  "st_otp_lo_bracket",
+  "st_otp_lo_bolt#w",
+  "st_otp_lo_bolt#",
+  "st_otp_lo_cross#w",
+  "st_otp_lo_cross#",
+  "st_otp_lo_wire",
+  "st_otp_lo_nut#",
+  "st_otp_up_fork",
+  "st_otp_up_bolt#w",
+  "st_otp_up_bolt#",
+  "st_otp_tie#_body",
+  "st_otp_tie#_end#",
+  "st_otp_tie#_race#",
+  "st_otp_tie#_nut#",
+  "st_otp_tie#_pin#",
+  "st_otp_tie#_pin#_w",
+  "st_otp_tie#_pin#_l",
+  "st_otp_tie_pin",
+  "st_otp_tie_pin_w",
+  "st_otp_tie_pin_l",
+  "st_mfv_arm",
+  "st_mfv_pad_bolt#w",
+  "st_mfv_pad_bolt#",
+  "st_mfv_foot#_bolt#w",
+  "st_mfv_foot#_bolt#",
+  "st_mfv_stay_body",
+  "st_mfv_stay_end#",
+  "st_mfv_stay_race#",
+  "st_mfv_stay_nut#",
+  "st_mfv_stay_pin#",
+  "st_mfv_stay_pin#_w",
+  "st_mfv_stay_pin#_l",
+  "st_mov_arm",
+  "st_mov_pad_bolt#w",
+  "st_mov_pad_bolt#",
+  "st_mov_foot#_bolt#w",
+  "st_mov_foot#_bolt#",
+  "st_mov_stay_body",
+  "st_mov_stay_end#",
+  "st_mov_stay_race#",
+  "st_mov_stay_nut#",
+  "st_mov_stay_pin#",
+  "st_mov_stay_pin#_w",
+  "st_mov_stay_pin#_l",
+  "st_tbv_arm",
+  "st_tbv_pad_bolt#w",
+  "st_tbv_pad_bolt#",
+  "st_tbv_foot_bolt#w",
+  "st_tbv_foot_bolt#",
+  "st_box_carrier",
+  "st_box_carrier_bolt#w",
+  "st_box_carrier_bolt#",
+  "st_box_tray",
+  "st_box_cushion#",
+  "st_box_iso_bolt#",
+  "st_box_iso_nut#",
+  "st_shield#_sheet",
+  "st_shield#_felt",
+  "st_shield#_foil",
+  "st_shield#_bolt#w",
+  "st_shield#_bolt#",
+  "st_strap#_lug#",
+  "st_strap#",
+  "st_strap#_bolt#w",
+  "st_strap#_bolt#",
+  "st_clip_stud#",
+  "st_clip_nut#",
+  "st_lift_eye#",
+  "st_saddle_f_in",
+  "st_saddle_f_out",
+  "st_saddle_f_bolt#w",
+  "st_saddle_f_bolt#",
+  "st_saddle_f_nut#",
+  "st_saddle_f_fix#w",
+  "st_saddle_f_fix#",
+  "st_saddle_o_in",
+  "st_saddle_o_out",
+  "st_saddle_o_bolt#w",
+  "st_saddle_o_bolt#",
+  "st_saddle_o_nut#",
+  "st_saddle_o_fix#w",
+  "st_saddle_o_fix#",
+  "to_inlet_housing",
+  "to_volute",
+  "to_seal_housing",
+  "to_turbine_housing",
+  "to_exhaust_housing",
+  "to_seal_inlet",
+  "to_seal_bearing",
+  "to_seal_turbine",
+  "to_seal_exhaust",
+  "to_inlet_screw#",
+  "to_bearing_screw#",
+  "to_turbine_screw#",
+  "to_exhaust_screw#",
+  "to_lockwire#",
+  "to_straightener",
+  "to_inducer_liner",
+  "to_front_wear_ring",
+  "to_rear_wear_ring",
+  "to_shaft",
+  "to_inducer",
+  "to_impeller",
+  "to_impeller_shroud",
+  "to_nut_washer",
+  "to_shaft_nut",
+  "to_thrust_collar",
+  "to_sleeve",
+  "to_speed_wheel",
+  "to_long_spacer",
+  "to_bearing_a_inner",
+  "to_bearing_a_outer",
+  "to_bearing_a_cage",
+  "to_bearing_a_ball#",
+  "to_bearing_b_inner",
+  "to_bearing_b_outer",
+  "to_bearing_b_cage",
+  "to_bearing_b_ball#",
+  "to_bearing_c_inner",
+  "to_bearing_c_outer",
+  "to_bearing_c_cage",
+  "to_bearing_c_ball#",
+  "to_bearing_spacer",
+  "to_preload_spring",
+  "to_preload_spring_low",
+  "to_bearing_c_retainer",
+  "to_bearing_retainer",
+  "to_retainer_screw#",
+  "to_lab_ox",
+  "to_ox_drain_ring",
+  "to_carbon_holder_a",
+  "to_carbon_holder_b",
+  "to_carbon_a#",
+  "to_garter_a",
+  "to_wave_a",
+  "to_carbon_b#",
+  "to_garter_b",
+  "to_wave_b",
+  "to_purge_ring",
+  "to_me_drain_ring",
+  "to_lab_me",
+  "to_seal_clamp",
+  "to_turbine_seal",
+  "to_nozzle_inner",
+  "to_nozzle_outer",
+  "to_nozzle_vane#",
+  "to_tip_seal",
+  "to_turbine_disc",
+  "to_blade#",
+  "to_turbine_washer",
+  "to_turbine_nut",
+  "to_ox_tube",
+  "to_ox_fitting",
+  "to_he_tube",
+  "to_he_fitting",
+  "to_he_cap",
+  "to_me_tube",
+  "to_me_fitting",
+  "to_plug_volute",
+  "to_plug_turb",
+  "to_jacket_felt",
+  "to_jacket_skin",
+  "to_jacket_strap#"
+ ]
+}

@@ -1,0 +1,906 @@
+{
+ "test": "straight-line assembly, plug nozzle group",
+ "steps": [
+  {
+   "step": "frame_tip down over the column",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 190,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "frame_gallery down over the column",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 190,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "eight web_cone pieces on to it",
+   "moving": 8,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "frame_lower down over the column",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 190,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "eight web_lower pieces on to it",
+   "moving": 8,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "frame_mid down over the column",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 190,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "eight web_plug pieces on to it",
+   "moving": 8,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "frame_shoulder down over the column",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 190,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "eight web_shoulder pieces on to it",
+   "moving": 8,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "frame_upper down over the column",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 190,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "eight web_wall pieces on to it",
+   "moving": 8,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 45,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "frame_deck down over the column",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 190,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "column nut",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 20,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "tie rods",
+   "moving": 4,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 165,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "tie rod upper nuts",
+   "moving": 4,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 15,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "tie rod lower nuts",
+   "moving": 4,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 15,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "shoulder shell on to the upper gallery",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 40,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "inner frame down into the shoulder shell",
+   "moving": 61,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "shoulder frame bolts",
+   "moving": 16,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 14,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "shoulder frame nuts",
+   "moving": 16,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 14,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "upper shell down past the deck ring",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 95,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "middle plug shell from below",
+   "moving": 1,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 100,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "lower gallery from below",
+   "moving": 1,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "lower cone shell from below",
+   "moving": 1,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "collector struts on to the deck ring",
+   "moving": 8,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 30,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "flange bolts into the top flange",
+   "moving": 36,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 30,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "collector ring into the top flange",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 40,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "top flange and collector on to the shell",
+   "moving": 38,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "tip distributor from below",
+   "moving": 1,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "metering plug",
+   "moving": 1,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 20,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "inner wall down over the shell and flange",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 120,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "shoulder skin from below",
+   "moving": 1,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 170,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "middle plug skin from below",
+   "moving": 1,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 180,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "lower cone skin from below",
+   "moving": 1,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 90,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "porous base plate",
+   "moving": 1,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 20,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "base plate screws",
+   "moving": 12,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 15,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "spacers into the shield tube",
+   "moving": 5,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 240,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "shield tube end ring",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 10,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "guide ring 1 over the shield tube",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 194,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "guide ring 2 over the shield tube",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 148,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "guide ring 3 over the shield tube",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 102,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "guide ring 4 over the shield tube",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 56,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "shield tube over the feed pipe",
+   "moving": 20,
+   "direction": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "distance_mm": 260,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "feed pipe and shield down the column",
+   "moving": 21,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 270,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "feed_bellows on top",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "feed_upper on top",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "gathering pipe held in place",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 80,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "riser 1 between its two ends",
+   "moving": 1,
+   "direction": [
+    -0.1,
+    0.7,
+    0.7
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "riser 4 between its two ends",
+   "moving": 1,
+   "direction": [
+    0.4,
+    -0.51,
+    0.76
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "riser 2 between its two ends",
+   "moving": 1,
+   "direction": [
+    -0.21,
+    0.22,
+    0.95
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "riser 5 between its two ends",
+   "moving": 1,
+   "direction": [
+    0.2,
+    -0.3,
+    0.93
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "riser 3 between its two ends",
+   "moving": 1,
+   "direction": [
+    -0.21,
+    0.22,
+    0.95
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "riser 6 between its two ends",
+   "moving": 1,
+   "direction": [
+    0.01,
+    -0.29,
+    0.96
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "support studs",
+   "moving": 6,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 12,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "support legs",
+   "moving": 6,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 90,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "support spider down over both pipes",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 60,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "feed pipe collar",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 30,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "support bolts",
+   "moving": 6,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 16,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "inlet_flange",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 40,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "outlet_flange",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 40,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "top seal ring",
+   "moving": 1,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 20,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  },
+  {
+   "step": "top flange nuts",
+   "moving": 36,
+   "direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "distance_mm": 15,
+   "worst_overlap_mm3": 0,
+   "mean_depth_mm": 0,
+   "at_mm": 0.0,
+   "passed": true
+  }
+ ],
+ "formed_in_place": [
+  "weld_shoulder",
+  "weld_upper",
+  "weld_lower",
+  "riser1_weld1",
+  "riser1_weld2",
+  "riser2_weld1",
+  "riser2_weld2",
+  "riser3_weld1",
+  "riser3_weld2",
+  "riser4_weld1",
+  "riser4_weld2",
+  "riser5_weld1",
+  "riser5_weld2",
+  "riser6_weld1",
+  "riser6_weld2",
+  "outlet_weld",
+  "feed_weld1",
+  "feed_weld2",
+  "feed_weld3",
+  "foil1",
+  "foil2",
+  "foil3",
+  "foil4",
+  "foil5",
+  "foil_band1",
+  "foil_band2",
+  "foil_band3",
+  "foil_band4",
+  "shell_weld"
+ ],
+ "in_no_step": [],
+ "passed": true
+}

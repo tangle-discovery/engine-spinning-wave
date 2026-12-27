@@ -1,0 +1,327 @@
+{
+ "what": "Second opinion on out/assembly.json with a different method: exact solids (manifold3d), a sample of the steps marked clear, positions along the way at random.\nReports the largest common volume of the moving body with anything already there, minus what they share at rest. It samples positions, so it can only find mistakes, not prove a step.\npython checks/assembly_crosscheck.py [number of steps]",
+ "steps_sampled": 40,
+ "suspicious": [],
+ "all": [
+  {
+   "step": 428,
+   "bench": "engine",
+   "title": "Put in: methane valve stay hinge pin washer, 2 pieces",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 480,
+   "bench": "methane_valve",
+   "title": "Put in: methane valve terminal box",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 408,
+   "bench": "oxygen_pump",
+   "title": "Put in: oxygen turbine spare port plug",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 235,
+   "bench": "engine",
+   "title": "Screw in: methane pump lower bracket cross nut, 2 pieces",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 626,
+   "bench": "spool_xa_pipe",
+   "title": "Put in: crossover second collar",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 64,
+   "bench": "plug",
+   "title": "Put in: port support spider",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 337,
+   "bench": "methane_pump",
+   "title": "Put in: first turbine tip ring",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 391,
+   "bench": "oxygen_pump",
+   "title": "Screw in: lower shaft nut with lower shaft lock washer",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 909,
+   "bench": "engine",
+   "title": "Screw in: methane saddle fixing bolt with methane saddle fixing bolt washer",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 712,
+   "bench": "oxygen_inlet",
+   "title": "Put in: oxygen inlet line upper swivel yoke",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 813,
+   "bench": "engine",
+   "title": "Screw in: oxygen valve to injector line, oxygen service plate arm nut",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 389,
+   "bench": "oxygen_pump_to_turbine_disc_set",
+   "title": "Put in: oxygen turbine blade, 48 pieces",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 913,
+   "bench": "engine",
+   "title": "Screw in: oxygen saddle fixing bolt with oxygen saddle fixing bolt washer",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 979,
+   "bench": "controller",
+   "title": "Screw in: engine controller lid bolt, 16 pieces",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 75,
+   "bench": "plug",
+   "title": "Put in: inner wall top flange",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 203,
+   "bench": "gimbal",
+   "title": "Put in: anti-twist pin, 2 pieces",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 186,
+   "bench": "engine",
+   "title": "Screw in: plug feed joint nut, 6 pieces",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 548,
+   "bench": "oxygen_valve",
+   "title": "Put in: oxygen valve position sensor cap",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 311,
+   "bench": "methane_pump_tf_inlet_housing_set",
+   "title": "Put in: first pump wheel wear ring",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 272,
+   "bench": "methane_pump",
+   "title": "Methane pump shaft with the parts it carries: arrives as one body",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 982,
+   "bench": "engine",
+   "title": "Screw in: engine controller fixing bolt, 2 pieces",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 694,
+   "bench": "methane_inlet",
+   "title": "Put in: methane inlet line lower swivel yoke",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 820,
+   "bench": "engine",
+   "title": "Screw in: methane drain tube clamp, nut, 2 pieces",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 916,
+   "bench": "engine",
+   "title": "Screw in: clamp stud, 8 pieces",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 893,
+   "bench": "engine",
+   "title": "Put in: left actuator lower hinge pin",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 345,
+   "bench": "methane_pump",
+   "title": "Put in: second turbine tip ring",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 559,
+   "bench": "bypass_valve",
+   "title": "Put in: bypass valve seat ring",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 352,
+   "bench": "methane_pump",
+   "title": "Screw in: turbine end nut",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 964,
+   "bench": "controller",
+   "title": "Put in: controller socket for power and commands from the vehicle, pin, 10 pieces",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 1016,
+   "bench": "engine",
+   "title": "Put in: vehicle socket back nut",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 977,
+   "bench": "controller",
+   "title": "Put in: engine controller gasket",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 806,
+   "bench": "engine",
+   "title": "Screw in: turbine crossover duct, first half, tie to the warm riser bolt",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 517,
+   "bench": "oxygen_valve",
+   "title": "Put in: oxygen valve motor housing",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 94,
+   "bench": "plug",
+   "title": "Put in: tip distributor",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 584,
+   "bench": "bypass_valve",
+   "title": "Put in: bypass valve motor top plate",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 115,
+   "bench": "engine",
+   "title": "Put in: inner chamber seal ring",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 948,
+   "bench": "controller",
+   "title": "Put in: controller socket for igniter box and the top of the oxygen pump",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 851,
+   "bench": "engine",
+   "title": "Screw in: tank pressure line bracket bolt, 2 pieces",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 998,
+   "bench": "engine",
+   "title": "Pressure sensors: 19 finished bodies arrive",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  },
+  {
+   "step": 988,
+   "bench": "engine",
+   "title": "Temperature probes: 11 finished bodies arrive",
+   "extra_common_volume_mm3": 0,
+   "mean_depth_mm": null,
+   "where": null
+  }
+ ]
+}
